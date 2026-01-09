@@ -1,0 +1,28 @@
+{ "namespace": "runeui-warning",
+  // Put those text in a lang by yourself lol
+  "root_panel": {
+    "ignored": true,
+    "type": "stack_panel",
+    "size": [ 320, "100%c" ],
+    "orientation": "vertical",
+    "bindings": [
+      { "binding_name": "#hud_title_text_string" },
+      { "binding_type": "view",
+        "source_property_name": "((#hud_title_text_string - 'Hp:') = #hud_title_text_string)",
+        "target_property_name": "#visible"
+    }],
+    "controls": [
+      { "dialog_box@runeui-common.dialog_box": {
+          "$dialog_text": "WARNING - Your game is incompatible with this version of RuneCraft.\nWhy this might be?"
+      }},
+      { "padding_01": { "type": "panel", "size": [ 2, 16 ]}},
+      { "dialog_box@runeui-common.dialog_box": {
+          "$dialog_text": "1. You are not using the correct version of Minecraft for this add-on (mention current version for the add-on)"
+      }},
+      { "padding_02": { "type": "panel", "size": [ 2, 16 ]}},
+      { "dialog_box@runeui-common.dialog_box": {
+          "$dialog_text": "2. You do not have the following toggles enabled\n  - Custom Biomes\n  - Upcoming Creator Features\n  - Beta-APIs"
+      }}
+    ]
+    // Crashes issue, had to start over for now...
+}}

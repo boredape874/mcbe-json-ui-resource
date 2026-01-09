@@ -1,0 +1,34 @@
+{
+  "settings_content/background": {
+    "alpha": 0.6
+  },
+  "gear_icon@t.i": {
+    "texture": "textures/ui/gear"
+  },
+  "fast_toggles@common_toggles.light_text_toggle": {
+    "$radio_toggle_group": true,
+    "$hover_texture": "textures/ui/button_borderless_light",
+    "$pressed_texture": "textures/ui/button_borderless_lighthover"
+  },
+  "dynamic_dialog_screen": {
+    "$screen_background_control": "common.empty_panel"
+  },
+  "selector_area": {
+    "controls": [
+      {
+        "scrolling_panel@common.not_touch_scrolling_panel": {
+          "$scrolling_content": "settings_common.scrollable_selector_area_content",
+          "$show_background": false,
+          "$scroll_size": [
+            "5px",
+            "100% - 4px"
+          ],
+          "$scroll_bar_left_padding_size": [
+            1,
+            0
+          ]
+        }
+      }
+    ]
+  }
+}

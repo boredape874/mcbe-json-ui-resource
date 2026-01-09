@@ -1,0 +1,51 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "v1.2.8.1 (092) MCBE 1.21.130+ by @§eItzriyo157\n§7Déesse UI Pack is an UI resource pack that adds new features, tweaks and UI designs to make your Minecraft gameplay better!",
+    "name": "Déesse UI Pack",
+    "uuid": "90909a90-90aa-9152-1281-157157157157",
+    "version": [ 1, 2, 8 ],
+    "min_engine_version": [ 1, 21, 100 ]
+  },
+  "modules": [
+    {
+      "description": "v1.2.8.1 (092) MCBE 1.21.130+ by @Itzriyo157",
+      "type": "resources",
+      "uuid": "11709a90-9a21-9050-1281-157157157157",
+      "version": [ 1, 2, 8 ]
+    }
+  ],
+  "subpacks": [
+    {
+      "folder_name": "performance",
+      "name": "§2Performance §r§o§7(BETA)",
+      "memory_tier": 0
+    },
+    {
+      "folder_name": "full_feature",
+      "name": "§cFull Features",
+      "memory_tier": 0
+    },
+    {
+      "folder_name": "default",
+      "name": "Default",
+      "memory_tier": 0
+    }
+  ],
+  "settings": [
+    {
+      "type": "label",
+      "text": "For more information such as subpacks features, pack features or changelog. You can go to About UI screen."
+    },
+    {
+			"type": "input",
+			"default": "https://discord.gg/n35gR2PXMb",
+			"text": "My Discord Server",
+			"name": "dc"
+		}
+  ],
+  "metadata": {
+    "authors": [ "itzriyo157" ],
+    "url": "https://www.curseforge.com/minecraft-bedrock/texture-packs/deesse-ui-pack"
+  }
+}

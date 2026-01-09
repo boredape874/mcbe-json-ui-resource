@@ -1,0 +1,44 @@
+[
+    {
+        "atlas_tile": "group_display_herbs",
+        "flipbook_texture": "textures/items/group_display_herbs",
+        "ticks_per_frame": 20,
+		"blend_frames": false
+    },
+    {
+        "atlas_tile": "group_display_sponges",
+        "flipbook_texture": "textures/items/group_display_sponges",
+        "ticks_per_frame": 20,
+		"blend_frames": false
+    },
+    {
+        "atlas_tile": "group_display_fragments",
+        "flipbook_texture": "textures/items/group_display_fragments",
+        "ticks_per_frame": 20,
+		"blend_frames": false
+    },
+    {
+        "atlas_tile": "group_display_buriables",
+        "flipbook_texture": "textures/items/group_display_buriables",
+        "ticks_per_frame": 20,
+		"blend_frames": false
+    },
+    {
+        "atlas_tile": "group_display_potions",
+        "flipbook_texture": "textures/items/group_display_potions",
+        "ticks_per_frame": 20,
+		"blend_frames": false
+    },
+    {
+        "atlas_tile": "runecraft_furnace_active",
+        "flipbook_texture": "textures/blocks/furnace_active",
+        "ticks_per_frame": 20,
+		"blend_frames": true
+    },
+    {
+        "atlas_tile": "fan_spinning_1",
+        "flipbook_texture": "textures/blocks/fan_spinning_1",
+        "ticks_per_frame": 1,
+		"blend_frames": true
+    }
+]

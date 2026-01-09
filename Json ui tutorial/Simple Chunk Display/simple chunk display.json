@@ -1,0 +1,50 @@
+// The following code breaks apart the player position text to extract the x, y, z coordinates from the string and calculates the player's chunk position based off those values. The binding variable can be modified to perform other operations with the coordinates if desired.
+
+"chunk_position": {
+    "$text_binding": "(('Chunk: ' + (#x_coord - (#x_coord < 0) * 15) / 16) + ', ' + (#z_coord - (#z_coord < 0) * 15) / 16)",
+    
+    "type": "label",
+    "text": "#text",
+    "shadow": true,
+    "layer": 1,
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "player_position_text",   // binding is taken from vanilla text element since
+        "source_property_name": "#text",                 // the global binding is hardcoded to only call once
+        "target_property_name": "#player_position_text"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(#player_position_text - ('%.8s' * #player_position_text))",
+        "target_property_name": "#custom_position_text"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(#custom_position_text - ':')",
+        "target_property_name": "#x_coord"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(#custom_position_text - (': ' + #x_coord + ','))",
+        "target_property_name": "#y_coord"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(#custom_position_text - (': ' + #x_coord + ', ' + #y_coord + ','))",
+        "target_property_name": "#z_coord"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "$text_binding",
+        "target_property_name": "#text"
+      }
+    ]
+  },
+
+//   For an explanation of how it works:
+// 1.Removes the first 8 characters of the string, which removes 'Position', and stores it as a custom position text
+// 2.Removes the : character that came after Position in the original text from the custom position (strings starting with numbers are automatically converted to numerical strings, with text characters and all characters that follow them being terminated)
+// 3.Removes the x coord from the custom position and removes the characters necessary to parse the y coord
+// 4.Removes the x coord and y coord from the custom position and removes the characters necessary to parse the z coord
+// 5.Displays a text string with the x and y coordinates modified to return the chunk position

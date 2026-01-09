@@ -1,0 +1,55 @@
+// I think only few know how to use "draggable": "" property in Minecraft JSON UI as there is only single use case in vanilla files and the docs about it is wrong.
+
+// How to Use:
+// Make sure that your element is a input_panel. Add "draggable": "both" (it accepts vertical, horizontal or both , both is for x and y both). Add button_mappings. They are required to make the cursor hold the click on the element.
+
+// "button_mappings": [
+//       {
+//         "from_button_id": "button.menu_select",
+//         "to_button_id": "button.menu_select",
+//         "mapping_type": "pressed",
+//         "button_up_right_of_first_refusal": true
+//       }
+//     ]
+
+
+{
+  "element": {
+    "type": "input_panel",
+    "draggable": "both", // accepts: "horizontal", "vertical" and "both"
+    "size": [16, 16],
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "controls": [
+      {
+        "image": {
+          "type": "image",
+          "texture": "textures/items/apple",
+          "size": ["100%","100%"]
+        }
+      }
+    ],
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "button.menu_select",
+        "mapping_type": "pressed",
+        "button_up_right_of_first_refusal": true
+      }
+    ]
+  },
+
+  "start_screen_content": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "element@start.element": {}
+          }
+        ]
+      }
+    ]
+  }
+}

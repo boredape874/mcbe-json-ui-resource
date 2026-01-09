@@ -1,0 +1,282 @@
+{
+  "namespace": "runeui-fuel_selection",
+  "element": {
+    "type": "panel",
+    "$runeui:form_condition": "(not((#title_text - 'fuel.title') = #title_text))",
+    "bindings": [
+      { "binding_name": "#title_text" },
+      { "binding_type": "view",
+        "source_property_name": "$runeui:form_condition",
+        "target_property_name": "#visible"
+    }],
+    "controls": [
+      { "gradient@runeui-common.gradient_background": {
+          "$rc_gradient_color1": [ 1.000, 0.333, 0.000, 0 ],
+          "$rc_gradient_color2": [ 1.000, 0.333, 0.000, 0.7 ]
+      }},
+      { "form@runeui-form.main_panel_no_buttons": {
+          "size": [ 236, 200 ],
+          "$title_text_color": [ 1.000, 0.333, 0.000 ],
+          "$panel_indent_size": [ "100% - 6px", "100% - 26px" ],
+          "$panel_indent_offset": [ 0, 23 ],
+          "$pos": "%.7s",
+          "$title_alignment": "left",
+          "$custom_background": "runeui-fuel_selection.dialog",
+          "$rc_template": "runeui-fuel_selection.scrolling_panel",
+          "$rc_custom_background": "runeui-fuel_selection.background",
+          "$rc_custom_background_size": [ "100%", "100%" ],
+          "layer": 4
+      }}
+  ]},
+  "dialog@runeui-form.element_factory": {
+    "size": [ "100%", "100%" ],
+    "$runeui:panel_control": "runeui-fuel_selection.dialog_core",
+    "$runeui:condition": "$runeui:form_condition"
+  },
+  "background@runeui-form.element_factory": {
+    "size": [ "100%", "100%" ],
+    "$runeui:panel_control": "runeui-fuel_selection.background_core",
+    "$runeui:condition": "$runeui:form_condition"
+  },
+  "background_core": {
+    "type": "panel",
+    "size": [ "100%", "100%" ],
+    "controls": [
+      { "background_gradient@runeui-common.gradient_background_black": {
+          "$rc_gradient_color1": [ 1.000, 0.333, 0.000, 0 ],
+          "$rc_gradient_color2": [ 1.000, 0.333, 0.000, 0.7 ]
+      }},
+      { "panel_background": {
+          "type": "image",
+          "texture": "textures/ui/form_body_background",
+          "layer": 1,
+          "color": "$title_text_color",
+          "tiled": true
+      }}
+  ]},
+  "dialog_core": {
+    "type": "panel",
+    "size": [ "100%", "100%" ],
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "controls": [
+      { "toolbar@runeui-form.form_style_toolbar": {
+          "$rc_hover_word": "runeui.help.fuel"
+      }},
+      { "styler@runeui-form.form_style_main": {}},
+      { "debug_text": {
+          "type": "label",
+          "text": "#output",
+          "layer": 4,
+          "shadow": true,
+          "anchor_from": "top_right",
+          "anchor_to": "top_right",
+          "offset": [ -54, 6 ],
+          "bindings": [
+            { "binding_name": "#title_text" },
+            { "binding_type": "view",
+              "source_property_name": "(('§z') + (#title_text - ('%.3s' * #title_text)))",
+              "target_property_name": "#output"
+          }]
+      }},
+      { "fuel_icon": {
+          "type": "image",
+          "texture": "textures/blocks/runecraft_furnace_active",
+          "anchor_from": "top_right",
+          "anchor_to": "top_right",
+          "offset": [ -38, 4.5 ],
+          "size": [ 12, 12 ]
+      }},
+      { "salvage_button@runeui-fuel_selection.salvage_button": {}},
+      { "smelting_button@runeui-fuel_selection.smelting_button": {}},
+      { "selected_tab@runeui-fuel_selection.selected_tab": {}}
+  ]},
+  "selected_tab": {
+    "type": "panel",
+    "size": [ "33.333%", 20 ],
+    "anchor_from": "top_right",
+    "anchor_to": "top_right",
+    "offset": [ 0, -19 ],
+    "controls": [
+      { "locked_button@common_buttons.light_text_button": {
+          "enabled": false,
+          "$button_image_size": [ "100%", "100%" ],
+          "$border_visible": false,
+          "$border_alpha": 0,
+          "$button_image_fill": true,
+          "$button_text": "fuel.title",
+          "$pressed_button_name": "",
+          "$button_text_max_size": [ "100%", 20 ],
+          "$default_button_texture": "textures/ui/form_tab_front",
+          "$hover_button_texture": "textures/ui/form_tab_front_hover",
+          "$pressed_button_texture": "textures/ui/form_tab_front_hover",
+          "$locked_button_texture": "textures/ui/form_tab_front",
+          "$locked_text_color": [ 0.5, 0.5, 0.5 ]
+      }},
+      { "outline": {
+          "type": "image",
+          "texture": "textures/ui/White",
+          "layer": -2,
+          "alpha": 0.5,
+          "size": [ "100% + 2px", "100% - 1px" ],
+          "offset": [ 0, -1.5 ],
+          "color": "$title_text_color",
+          "anims": [ "@runeui-common.outline_fade_starter" ]
+      }}
+  ]},  
+  "smelting_button": {
+    "type": "collection_panel",
+    "size": [ "33.333%", 20 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "offset": [ 0, -16 ],
+    "layer": -8,
+    "factory":{
+      "name": "buttons",
+      "control_name": "runeui-fuel_selection.smelting_button_core"
+    },
+    "collection_name": "form_buttons",
+    "bindings": [
+      { "binding_name": "#form_button_length",
+        "binding_name_override": "#collection_length"
+  }]},
+  "smelting_button_core@common_buttons.light_text_button": {
+    "$pressed_button_name": "button.form_button_click",
+    "$button_text": "smelting.title",
+    "$button_image_size": [ "100%", "100%" ],
+    "$border_visible": false,
+    "$border_alpha": 0,
+    "$button_image_fill": true,
+    "$default_button_texture": "textures/ui/form_tab_back",
+    "$hover_button_texture": "textures/ui/form_tab_back_hover",
+    "$pressed_button_texture": "textures/ui/form_tab_back_hover",
+    "$locked_button_texture": "textures/ui/form_tab_back",
+    "$default_text_color": [ 0.85, 0.85, 0.85 ],
+    "$hover_text_color": "$dark_button_hover_text_color",
+    "$pressed_text_color": "$dark_button_pressed_text_color",
+    "$locked_text_color": "$dark_button_locked_text_color",
+    "$button_offset": [ 0, -1 ],
+    "bindings": [
+      { "binding_type": "collection_details",
+        "binding_collection_name": "form_buttons"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(not ((#form_button_text - 'smelting.title') = #form_button_text))",
+        "target_property_name": "#visible"
+      },
+      { "binding_name": "#form_button_text",
+        "binding_type": "collection",
+        "binding_collection_name": "form_buttons"
+    }]
+  },
+  "salvage_button": {
+    "type": "collection_panel",
+    "size": [ "33.333%", 20 ],
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "offset": [ 0, -16 ],
+    "layer": -8,
+    "factory":{
+      "name": "buttons",
+      "control_name": "runeui-fuel_selection.salvage_button_core"
+    },
+    "collection_name": "form_buttons",
+    "bindings": [
+      { "binding_name": "#form_button_length",
+        "binding_name_override": "#collection_length"
+  }]},
+  "salvage_button_core@common_buttons.light_text_button": {
+    "$pressed_button_name": "button.form_button_click",
+    "$button_text": "salvage.title",
+    "$button_image_size": [ "100%", "100%" ],
+    "$border_visible": false,
+    "$border_alpha": 0,
+    "$button_image_fill": true,
+    "$default_button_texture": "textures/ui/form_tab_back",
+    "$hover_button_texture": "textures/ui/form_tab_back_hover",
+    "$pressed_button_texture": "textures/ui/form_tab_back_hover",
+    "$locked_button_texture": "textures/ui/form_tab_back",
+    "$default_text_color": [ 0.85, 0.85, 0.85 ],
+    "$hover_text_color": "$dark_button_hover_text_color",
+    "$pressed_text_color": "$dark_button_pressed_text_color",
+    "$locked_text_color": "$dark_button_locked_text_color",
+    "$button_offset": [ 0, -1 ],
+    "bindings": [
+      { "binding_type": "collection_details",
+        "binding_collection_name": "form_buttons"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(not ((#form_button_text - 'salvage.title') = #form_button_text))",
+        "target_property_name": "#visible"
+      },
+      { "binding_name": "#form_button_text",
+        "binding_type": "collection",
+        "binding_collection_name": "form_buttons"
+    }]
+  },
+  "scrolling_panel@runeui-form.long_form_scrolling_panel": {
+    "$scrolling_content": "runeui-fuel_selection.scrolling_content"
+  },
+  "scrolling_content": {
+    "type": "stack_panel",
+    "size": [ "100%", "100%c" ],
+    "orientation": "vertical",
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "use_child_anchors": true,
+    "controls": [
+      { "padding_00": { "type": "panel", "size": [ "100%", 3 ]}},
+      { "label_offset_panel": {
+          "type": "panel",
+          "size": [ "100%", "100%c" ],
+          "controls": [
+            { "main_label": {
+                "type": "label",
+                "offset": [ 2, 0 ],
+                "size": [ "100% - 6px", "default" ],
+                "layer": 10,
+                "shadow": true,
+                "text": "#form_text",
+                "bindings": [
+                  { "binding_name": "#form_text" },
+                  { "binding_type": "view",
+                    "source_property_name": "(not (#form_text = ''))",
+                    "target_property_name": "#visible"
+                }],
+                "controls": [
+                  { "background": {
+                      "type": "image",
+                      "size": [ "100% + 6px", "100% + 6px" ],
+                      "layer": -1,
+                      "offset": [ -2, 0 ],
+                      "texture": "textures/ui/solid_textbox"
+                  }}
+            ]}}
+      ]}},
+      { "padding": { "type": "panel", "size": [ "100%", 10 ]}},
+      { "wrapping_panel": {
+          "type": "panel",
+          "size": [ "100% - 12px", "100%c" ],
+          "controls": [
+            { "element@runeui-form.element_factory": {
+                "layer": 30,
+                "size": [ "100%", "100%c" ],
+                "$runeui:panel_control": "runeui-fuel_selection.grid_button_panel_padding",
+                "$runeui:condition": "$runeui:form_condition"
+            }}
+      ]}}
+  ]},
+  "grid_button_panel_padding": {
+    "type": "grid",
+    "size": [ "100%", "100%c" ],
+    "grid_item_template": "runeui-common.grid_button_core",
+		"grid_rescaling_type": "horizontal",
+		"collection_name": "form_buttons",
+		"bindings": [
+			{	"binding_name": "#form_button_length" },
+      { "binding_type": "view",
+        "source_property_name": "(#form_button_length - 2)",
+        "target_property_name": "#maximum_grid_items"
+      }
+	]}
+}

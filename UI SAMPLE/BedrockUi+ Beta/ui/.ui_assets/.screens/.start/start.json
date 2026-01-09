@@ -1,0 +1,790 @@
+{
+  "namespace": "start",
+  "content": {
+    "type": "panel",
+    "controls": [
+      {
+        "buttons_stack@start.play": {
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "tl_view",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "gamertag@start.gmtg_panel": {
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "tl_view",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "bottom@start.bottom_heading": {
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "tl_view",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "vw@start.view": {
+          "anchor_from": "top_right",
+          "anchor_to": "top_right",
+          "offset": [
+            -4,
+            4
+          ]
+        }
+      },
+      {
+        "sign0gwg@start.signingin": {
+          "offset": [
+            16,
+            43
+          ],
+          "bindings": [
+            {
+              "binding_name": "#signingin_visible",
+              "binding_name_override": "#visible"
+            },
+            {
+              "binding_name": "#signingin_text"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "play": {
+    "type": "panel",
+    "size": [
+      80,
+      45
+    ],
+    "controls": [
+      {
+        "bt@start.stack": {}
+      }
+    ],
+    "anchor_from": "bottom_right",
+    "anchor_to": "bottom_right",
+    "offset": [
+      -20,
+      -37
+    ]
+  },
+  "stack": {
+    "type": "stack_panel",
+    "orientation": "vertical",
+    "controls": [
+      {
+        "playbt@common_buttons.light_text_button": {
+          "size": [
+            66,
+            32
+          ],
+          "$pressed_button_name": "button.menu_play",
+          "$button_text": "menu.play",
+          "$default_button_texture": "textures/ui/button_borderless_lighthover",
+          "$hover_button_texture": "textures/ui/recipe_book_button_borderless_lighthover",
+          "$pressed_button_texture": "textures/ui/recipe_book_button_borderless_lightpressed",
+          "$default_text_color": "white"
+        }
+      },
+      {
+        "ext@t.hsp": {
+          "size": [
+            66,
+            32
+          ],
+          "controls": [
+            {
+              "exbt@common_buttons.light_text_button": {
+                "size": [
+                  "fill",
+                  16
+                ],
+                "$pressed_button_name": "button.menu_exit",
+                "$button_text": "gui.exit",
+                "$default_button_texture": "textures/ui/button_red",
+                "$hover_button_texture": "textures/ui/recipe_book_button_borderless_lighthover",
+                "$pressed_button_texture": "textures/ui/button_red_pressed",
+                "$default_text_color": "white",
+                "$hover_text_color": "black"
+              }
+            },
+            {
+              "hdhd@start.hide": {
+                "anchor_from": "top_right",
+                "anchor_to": "top_right",
+                "offset": [
+                  -4,
+                  4
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "size": [
+      "100%cm",
+      "100%cm"
+    ]
+  },
+  "stb_mn@t.hsp": {
+    "controls": [
+      {
+        "pdg@t.p": {
+          "size": [
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "ibx@common_buttons.light_content_button": {
+          "size": [
+            16,
+            16
+          ],
+          "$pressed_button_name": "button.menu_achievements",
+          "$button_content": "start.achv_ix"
+        }
+      },
+      {
+        "pdg1@t.p": {
+          "size": [
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "achv@common_buttons.light_content_button": {
+          "size": [
+            16,
+            16
+          ],
+          "$pressed_button_name": "button.menu_inbox",
+          "$button_content": "start.inbox_mw"
+        }
+      },
+      {
+        "pdg11@t.p": {
+          "size": [
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "fbc@common_buttons.light_content_button": {
+          "$button_content": "start.fedb_ic",
+          "$pressed_button_name": "button.menu_open_uri",
+          "property_bag": "$feedback_property_bag",
+          "$feedback_property_bag": {
+            "#hyperlink": "https://aka.ms/minecraftfbbeta"
+          },
+          "size": [
+            16,
+            16
+          ]
+        }
+      },
+      {
+        "pdgw11@t.p": {
+          "size": [
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "xbl@common_buttons.light_content_button": {
+          "$button_content": "start.xbl_fd",
+          "$pressed_button_name": "button.menu_open_uri",
+          "property_bag": {
+            "#hyperlink": "https://account.xbox.com/Settings"
+          },
+          "bindings": [
+            {
+              "binding_name": "(not #sign_in_visible)",
+              "binding_name_override": "#visible"
+            }
+          ],
+          "size": [
+            16,
+            16
+          ]
+        }
+      },
+      {
+        "xbl@common_buttons.light_content_button": {
+          "$button_content": "start.xbl_si",
+          "$pressed_button_name": "button.signin",
+          "bindings": [
+            {
+              "binding_name": "#sign_in_visible",
+              "binding_name_override": "#visible"
+            }
+          ],
+          "size": [
+            16,
+            16
+          ]
+        }
+      }
+    ],
+    "size": [
+      "100%cm",
+      "100%cm"
+    ],
+    "$ach": "left_middle",
+    "offset": [
+      2,
+      0
+    ]
+  },
+  "gmtg_panel@t.p": {
+    "controls": [
+      {
+        "sbg@t.i": {
+          "texture": "textures/ui/grey_ovr",
+          "alpha": 0.6
+        }
+      },
+      {
+        "sbg2@t.i": {
+          "texture": "textures/ui/grey_ovr",
+          "alpha": 0.8,
+          "size": [
+            "100%",
+            20
+          ],
+          "$ach": "bottom_middle",
+          "offset": [
+            0,
+            20
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "rtc_open",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "ywgsghsh@start.stb_mn": {}
+            }
+          ]
+        }
+      },
+      {
+        "profbt@common_buttons.light_content_button": {
+          "offset": [
+            3,
+            3
+          ],
+          "size": [
+            26,
+            26
+          ],
+          "$pressed_button_name": "button.menu_profile",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$default_button_texture": "textures/ui/null",
+          "$hover_button_texture": "textures/ui/null",
+          "$pressed_button_texture": "textures/ui/null"
+        }
+      },
+      {
+        "gtg@t.l": {
+          "$ach": "top_left",
+          "offset": [
+            32,
+            4
+          ],
+          "bindings": [
+            {
+              "binding_name": "#playername"
+            }
+          ],
+          "text": "#playername"
+        }
+      },
+      {
+        "line@t.i": {
+          "$ach": "top_left",
+          "offset": [
+            32,
+            16
+          ],
+          "texture": "textures/ui/White",
+          "size": [
+            60,
+            2
+          ]
+        }
+      },
+      {
+        "tgl@start.rtc_open": {
+          "$ach": "top_left",
+          "offset": [
+            14,
+            8
+          ],
+          "size": [
+            62,
+            10
+          ]
+        }
+      },
+      {
+        "rtcccclose@start.rtc_close": {
+          "anchor_from": "bottom_right",
+          "anchor_to": "bottom_right",
+          "offset": [
+            -2,
+            18
+          ]
+        }
+      },
+      {
+        "pf_ic@t.p": {
+          "size": [
+            "100%c",
+            "100%c"
+          ],
+          "controls": [
+            {
+              "gamerpic@start.gamerpic": {
+                "$gamerpic_visible": "#show_gamerpic",
+                "size": [
+                  24,
+                  24
+                ]
+              }
+            },
+            {
+              "alex_icon@start.alex_icon": {
+                "bindings": [
+                  {
+                    "binding_name": "(not #show_gamerpic)",
+                    "binding_name_override": "#visible"
+                  }
+                ],
+                "size": [
+                  24,
+                  24
+                ]
+              }
+            }
+          ],
+          "$ach": "top_left",
+          "offset": [
+            4,
+            4
+          ]
+        }
+      }
+    ],
+    "size": [
+      96,
+      32
+    ],
+    "$ach": "top_left",
+    "offset": [
+      16,
+      8
+    ]
+  },
+  "view_ic@t.i": {
+    "texture": "textures/ui/.texture_assets/.start_screen_icons/st_vw"
+  },
+  "hide_ic@t.i": {
+    "texture": "textures/ui/.texture_assets/.start_screen_icons/st_hd"
+  },
+  "inbox_mw@t.i": {
+    "texture": "textures/ui/.texture_assets/.start_screen_icons/inbox_mw",
+    "controls": [
+      {
+        "hover@common.ct_hover": {
+          "$cthvtxt": "menu.inbox",
+          "$hvofs": [
+            4,
+            21
+          ],
+          "anchor_from": "bottom_left",
+          "anchor_to": "bottom_left"
+        }
+      }
+    ]
+  },
+  "achv_ix@t.i": {
+    "texture": "textures/ui/achievements",
+    "controls": [
+      {
+        "hover@common.ct_hover": {
+          "$hvofs": [
+            4,
+            21
+          ],
+          "anchor_from": "bottom_left",
+          "anchor_to": "bottom_left",
+          "$cthvtxt": "menu.achievements"
+        }
+      }
+    ]
+  },
+  "fedb_ic@t.i": {
+    "texture": "textures/ui/Feedback",
+    "controls": [
+      {
+        "hover@common.ct_hover": {
+          "$hvofs": [
+            4,
+            21
+          ],
+          "anchor_from": "bottom_left",
+          "anchor_to": "bottom_left",
+          "$cthvtxt": "options.group.feedback"
+        }
+      }
+    ]
+  },
+  "xbl_fd@t.i": {
+    "texture": "textures/ui/.texture_assets/.start_screen_icons/xb_ma",
+    "controls": [
+      {
+        "hover@common.ct_hover": {
+          "$hvofs": [
+            4,
+            21
+          ],
+          "anchor_from": "bottom_left",
+          "anchor_to": "bottom_left",
+          "$cthvtxt": "options.manageAccount"
+        }
+      }
+    ]
+  },
+  "xbl_si@t.i": {
+    "texture": "textures/ui/.texture_assets/.start_screen_icons/xb_si",
+    "controls": [
+      {
+        "hover@common.ct_hover": {
+          "$hvofs": [
+            4,
+            21
+          ],
+          "anchor_from": "bottom_left",
+          "anchor_to": "bottom_left",
+          "$cthvtxt": "xbox.signin"
+        }
+      }
+    ]
+  },
+  "group_toggle_base@common_toggles.light_content_toggle": {
+    "$radio_toggle_group": true,
+    "$toggle_name": "rtc_mn",
+    "$toggle_group_default_selected": 0,
+    "$default_border_visible": false,
+    "$hover_border_visible": false,
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "$visible_when",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "$button_content": "t.p"
+  },
+  "rtc_close@start.group_toggle_base": {
+    "$toggle_view_binding_name": "rtc_close",
+    "$visible_when": "rtc_open",
+    "$toggle_group_forced_index": 0,
+    "size": [
+      16,
+      16
+    ],
+    "$default_texture": "textures/ui/.texture_assets/.start_screen_icons/st_up",
+    "$hover_texture": "textures/ui/.texture_assets/.start_screen_icons/st_up_hover",
+    "$pressed_texture": "textures/ui/.texture_assets/.start_screen_icons/st_up_hover",
+    "$pressed_no_hover_texture": "textures/ui/.texture_assets/.start_screen_icons/st_up",
+    "$toggle_default_state": true
+  },
+  "rtc_open@start.group_toggle_base": {
+    "$toggle_view_binding_name": "rtc_open",
+    "$toggle_group_forced_index": 1,
+    "$visible_when": "rtc_close",
+    "$default_texture": "textures/ui/.texture_assets/.start_screen_icons/st_down",
+    "$hover_texture": "textures/ui/.texture_assets/.start_screen_icons/st_down_hover",
+    "$pressed_texture": "textures/ui/.texture_assets/.start_screen_icons/st_down_hover",
+    "$pressed_no_hover_texture": "textures/ui/.texture_assets/.start_screen_icons/st_down"
+  },
+  "bottom_heading@t.p": {
+    "$ach": "bottom_middle",
+    "offset": [
+      0,
+      -6
+    ],
+    "controls": [
+      {
+        "white_bar@t.i": {
+          "texture": "textures/ui/White",
+          "alpha": 0.8,
+          "$ach": "center",
+          "layer": -1
+        }
+      },
+      {
+        "btstck@start.bottom_buttons": {}
+      },
+      {
+        "vers@start.sm_version": {}
+      },
+      {
+        "cp@start.sm_copyright": {}
+      }
+    ],
+    "size": [
+      "100%-54px",
+      20
+    ]
+  },
+  "bottom_buttons@t.hsp": {
+    "controls": [
+      {
+        "skin@uvi_buttons.icon_button": {
+          "size": [
+            24,
+            24
+          ],
+          "$pressed_button_name": "button.to_profile_screen",
+          "$button_text": "profileScreen.header",
+          "$icon": "textures/ui/.texture_assets/.start_screen_icons/hg"
+        }
+      },
+      {
+        "pdg@t.p": {
+          "size": "$pdg_size"
+        }
+      },
+      {
+        "storbt@uvi_buttons.icon_button": {
+          "size": [
+            24,
+            24
+          ],
+          "$pressed_button_name": "button.menu_store",
+          "$button_text": "menu.store",
+          "$icon": "textures/ui/.texture_assets/.start_screen_icons/mp"
+        }
+      },
+      {
+        "pdg0@t.p": {
+          "size": "$pdg_size",
+          "bindings": [
+            {
+              "binding_name": "#realms_promo_visible",
+              "binding_name_override": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "rlm@uvi_buttons.icon_button": {
+          "size": [
+            24,
+            24
+          ],
+          "$pressed_button_name": "button.menu_realms",
+          "$button_text": "menu.realms",
+          "bindings": [
+            {
+              "binding_name": "#realms_promo_visible",
+              "binding_name_override": "#visible"
+            }
+          ],
+          "$icon": "textures/ui/.texture_assets/.start_screen_icons/rl"
+        }
+      },
+      {
+        "pdhwhwg0@t.p": {
+          "size": "$pdg_size"
+        }
+      },
+      {
+        "settbt@uvi_buttons.icon_button": {
+          "size": [
+            24,
+            24
+          ],
+          "$pressed_button_name": "button.menu_settings",
+          "$button_text": "menu.settings",
+          "$icon": "textures/ui/.texture_assets/.start_screen_icons/st"
+        }
+      },
+      {
+        "pdhswhwg0@t.p": {
+          "size": "$pdg_size"
+        }
+      },
+      {
+        "event_panel": {
+          "size": [
+            24,
+            24
+          ],
+          "type": "panel",
+          "controls": [
+            {
+              "event@uvi_buttons.icon_button": {
+                "size": [
+                  24,
+                  24
+                ],
+                "$pressed_button_name": "button.gathering",
+                "$button_text": "menu.event",
+                "$icon": "textures/ui/.texture_assets/.start_screen_icons/ev"
+              }
+            },
+            {
+              "caption_and_padding": {
+                "type": "stack_panel",
+                "orientation": "horizontal",
+                "size": [
+                  "100%",
+                  "100%c"
+                ],
+                "layer": 14,
+                "controls": [
+                  {
+                    "pad@common.empty_panel": {
+                      "size": [
+                        12,
+                        1
+                      ]
+                    }
+                  },
+                  {
+                    "caption@start.gathering_caption": {}
+                  }
+                ],
+                "offset": [
+                  -9,
+                  -25
+                ]
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_name": "#gathering_enabled",
+              "binding_name_override": "#visible"
+            }
+          ]
+        }
+      }
+    ],
+    "size": [
+      "100%cm",
+      "100%cm"
+    ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "offset": [
+      24,
+      -18
+    ],
+    "$pdg_size": [
+      48,
+      36
+    ],
+    "$font": "smooth"
+  },
+  "sm_version@t.l": {
+    "text": "#version",
+    "font_type": "smooth",
+    "bindings": [
+      {
+        "binding_name": "#version"
+      }
+    ],
+    "$ach": "top_right",
+    "color": "black"
+  },
+  "sm_copyright@t.l": {
+    "text": "menu.copyright",
+    "font_type": "smooth",
+    "$ach": "bottom_right",
+    "color": "black",
+    "offset": [
+      0,
+      -1
+    ]
+  },
+  "hideh@common_toggles.light_content_toggle": {
+    "$radio_toggle_group": true,
+    "$toggle_name": "hd_hd",
+    "$toggle_group_default_selected": 0,
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "$visible_when",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+  "hide@start.hideh": {
+    "$toggle_view_binding_name": "tl_hide",
+    "$toggle_group_forced_index": 1,
+    "$button_content": "start.hide_ic",
+    "size": [
+      16,
+      16
+    ]
+  },
+  "view@start.hideh": {
+    "$toggle_view_binding_name": "tl_view",
+    "$toggle_group_forced_index": 0,
+    "$button_content": "start.view_ic",
+    "$toggle_default_state": true,
+    "$visible_when": "tl_hide",
+    "size": [
+      18,
+      18
+    ]
+  },
+  "signingin@t.l": {
+    "size": [
+      "default",
+      "100%"
+    ],
+    "max_size": [
+      120,
+      "100%"
+    ],
+    "color": "$main_header_text_color",
+    "text": "#signingin_text",
+    "$ach": "top_left"
+  }
+}

@@ -1,0 +1,444 @@
+{
+  "namespace": "runeui-common",
+  "outline_fade_starter": {
+    "anim_type": "alpha",
+    "easing": "out_cubic",
+    "duration": 1,
+    "from": 0.0,
+    "to": 1.0,
+    "next": "@runeui-common.outline_fade_0"
+  },
+  "outline_fade_0": {
+    "anim_type": "alpha",
+    "duration": 2,
+    "easing": "in_out_sine",
+    "from": 1,
+    "to": 0.6,
+    "next": "@runeui-common.outline_fade_1"
+  },
+  "outline_fade_1": {
+    "anim_type": "alpha",
+    "duration": 2,
+    "easing": "in_out_sine",
+    "from": 0.6,
+    "to": 1,
+    "next": "@runeui-common.outline_fade_0"
+  },
+  "screen_outro_anim_push": {
+    "anim_type": "offset",
+    "easing": "in_cubic",
+    "duration": "$transition_time_push",
+    "from": "$pos_to",
+    "to": "$pos_from",
+    "play_event": "screen.exit_push",
+    "end_event": "screen.exit_end"
+  },
+  "screen_outro_anim_pop": {
+    "anim_type": "offset",
+    "easing": "in_cubic",
+    "duration": "$transition_time_pop",
+    "from": "$pos_to",
+    "to": "$pos_from",
+    "play_event": "screen.exit_pop",
+    "end_event": "screen.exit_end"
+  },
+  "screen_entrance_animation_push_fade": {
+    "anim_type": "alpha",
+    "easing": "out_cubic",
+    "duration": "$transition_time_push",
+    "from": 0.0,
+    "to": 1.0,
+    "play_event": "screen.entrance_push",
+    "end_event": "screen.entrance_end"
+  },
+  "screen_entrance_animation_pop_fade": {
+    "anim_type": "alpha",
+    "easing": "out_cubic",
+    "duration": "$transition_time_pop",
+    "from": 1.0,
+    "to": 0.0,
+    "play_event": "screen.entrance_pop",
+    "end_event": "screen.entrance_end"
+  },
+  "screen_entrance_anim_push": {
+    "anim_type": "offset",
+    "easing": "out_expo",
+    "duration": "$transition_time_push",
+    "from": "$pos_from",
+    "to": "$pos_to",
+    "play_event": "screen.entrance_push",
+    "end_event": "screen.entrance_end"
+  },
+  "screen_entrance_anim_pop": {
+    "anim_type": "offset",
+    "easing": "out_expo",
+    "duration": "$transition_time_pop",
+    "from": "$pos_from",
+    "to": "$pos_to",
+    "play_event": "screen.entrance_pop",
+    "end_event": "screen.entrance_end"
+  },
+  // Can't optimize this so i just fetch it from the forms.
+  // The '$dialog_text' can't be binding.
+  "dialog_box": {
+    "type": "panel",
+    "size": "$dialog_size",
+    "$dialog_text|default": "#form_text",
+    "$dialog_size|default": [ "100%", "100%c" ],
+    "controls": [
+      { "main_label": {
+          "type": "label",
+          "offset": [ 2, 0 ],
+          "size": [ "100% - 6px", "default" ],
+          "layer": 10,
+          "shadow": true,
+          "text": "$dialog_text",
+          "bindings": [
+            { "binding_name": "$dialog_text" },
+            { "binding_type": "view",
+              "source_property_name": "(not ($dialog_text = ''))",
+              "target_property_name": "#visible"
+          }],
+          "controls": [
+            { "background": {
+                "type": "image",
+                "size": [ "100% + 20px", "100% + 6px" ],
+                "layer": -1,
+                "offset": [ -2, 0 ],
+                "texture": "textures/ui/solid_textbox"
+            }}
+      ]}}
+  ]},
+  "gradient_background": {
+    "type": "custom",
+    "renderer": "gradient_renderer",
+    "layer": 1,
+    "size": [ "125%", "125%" ],
+    "$rc_gradient_color1|default": [ 0.756, 0.466, 0.929, 0 ],
+    "$rc_gradient_color2|default": [ 0.756, 0.466, 0.929, 0.7 ],
+    "color1": "$rc_gradient_color1",
+    "color2": "$rc_gradient_color2",
+    "anims": [
+      "@runeui-common.loop_test_1"
+    ]
+  },
+  "loop_test_0": {
+    "anim_type": "alpha",
+    "duration": 2,
+    "easing": "in_out_sine",
+    "from": 1,
+    "to": 0.6,
+    "next": "@runeui-common.loop_test_1"
+  },
+  "loop_test_1": {
+    "anim_type": "alpha",
+    "duration": 2,
+    "easing": "in_out_sine",
+    "from": 0.6,
+    "to": 1,
+    "next": "@runeui-common.loop_test_0"
+  },
+  "gradient_background_black": {
+    "type": "custom",
+    "renderer": "gradient_renderer",
+    "layer": 2,
+    "size": [ "100%", "100%" ],
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "$rc_gradient_color2|default": [ 0.756, 0.466, 0.929, 0 ],
+    "$rc_gradient_color1|default": [ 0.756, 0.466, 0.929, 0.7 ],
+    "color1": "$rc_gradient_color1",
+    "color2": "$rc_gradient_color2"
+  },
+  "background": {
+    "type": "image",
+    "size": [ "150%", "150%" ],
+    "texture": "textures/ui/Black",
+    "alpha": 0.7,
+    "layer": -120
+  },
+  "off_dialog": {
+    "type": "panel",
+    "anchor_from": "top_right",
+    "anchor_to": "top_right",
+    "size": [ 15, 15 ],
+    "layer": 10,
+    "offset": "$rc_offdialog_offset",
+    "$rc_offdialog_offset|default": [ -3, 3 ],
+    "$rc_offdialog_content|default": "",
+    "controls": [
+      { "dialogue_background": {
+          "type": "image",
+          "texture": "textures/ui/general_form",
+          "layer": -2
+      }},
+      { "template@$rc_offdialog_content": {}}
+  ]},
+  "help_button@common_toggles.light_ui_toggle": {
+    "size": [ 15, 15 ],
+    "$button_image_size": [ "100%", "100%" ],
+    "$border_visible": false,
+    "$border_alpha": 0,
+    "$button_image_fill": true,
+    "$default_texture": "textures/ui/form_button",
+    "$hover_texture": "textures/ui/form_button_pressed",
+    "$pressed_texture": "textures/ui/form_button_pressed",
+    "$pressed_no_hover_texture": "textures/ui/form_button_pressed",
+    "$default_border_visible": false,
+    "$hover_border_visible": false,
+    "$button_type_panel": "runeui-common.help_states",
+    "$button_text|default": "%runeui.chat.notification.filter",
+    "$toggle_view_binding_name": "rcui-help_state",
+    "$toggle_name": "help_state"
+  },
+  "help_states": {
+    "type": "panel",
+    "size": [ "100%", 13 ],
+    "controls": [
+      { "label": {
+          "type": "label",
+          "offset": [ 0, 0 ],
+          "text": "?",
+          "$rc_label_color|default": [ 1, 1, 1 ],
+          "color": "$rc_label_color",
+          "variables": [
+            { "requires": "$pressed_state",
+              "$rc_label_color": "$e_color_format"
+          }]
+      }},
+      { "item_details_label": {
+          "ignored": "(not $pressed_state)",
+          "type": "label",
+          "text": "$rc_hover_word",
+          "text_alignment": "left",
+          "max_size": [ 300, "default" ],
+          "layer": 200,
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "offset": [ -92, 25 ],
+          "shadow": true,
+          "controls": [
+            { "background": {
+                "type": "image",
+                "layer": -10,
+                "size": [ "100% + 14px", "100% + 12px" ],
+                "texture": "textures/ui/general_textbox"
+            }},
+            { "shadow": {
+                "type": "image",
+                "layer": -11,
+                "alpha": 0.5,
+                "size": [ "100% + 14px", "100% + 12px" ],
+                "texture": "textures/ui/hud_tip_text_background",
+                "offset": [ 2, 2 ]
+            }}
+      ]}}
+  ]},
+  "help_button_default": {
+    "type": "image",
+    "texture": "textures/ui/form_button",
+    "controls": [
+      { "label": {
+          "type": "label",
+          "offset": [ 0, 0 ],
+          "text": "?"
+      }}
+  ]},
+  "close_button_default": {
+    "type": "image",
+    "texture": "textures/ui/form_button",
+    "controls": [
+      { "image": {
+          "type": "image",
+          "size": [ 16, 16 ],
+          "texture": "textures/ui/close_X_button"
+      }}
+  ]},
+  "close_button_pressed@runeui-common.close_button_default": {
+    "texture": "textures/ui/form_button_pressed",
+    "controls": [
+      { "image": {
+          "type": "image",
+          "size": [ 16, 16 ],
+          "texture": "textures/ui/close_X_button_hover"
+      }}
+  ]},
+  "close_button@common.button": {
+    "$pressed_button_name": "button.menu_exit",
+    "size": [ 15, 15 ],
+    "focus_enabled": false,
+    "controls": [
+      { "default@runeui-common.close_button_default": {} },
+      { "hover@runeui-common.close_button_pressed": {} },
+      { "pressed@runeui-common.close_button_pressed": {} }
+  ]},
+  "grid_button_panel_core": {
+    "type": "grid",
+    "size": [ "100%", "100%c" ],
+    "$grid_dimensions|default": [ 6, 3 ],
+    "grid_dimensions": "$grid_dimensions",
+    "grid_item_template": "runeui-common.grid_button_core",
+		"collection_name": "form_buttons"
+  },
+  "grid_button_panel_padding": {
+    "type": "grid",
+    "size": [ "100%", "100%c" ],
+    "grid_item_template": "runeui-common.grid_button_core",
+		"grid_fill_direction": "horizontal",
+		"grid_rescaling_type": "horizontal",
+		"collection_name": "form_buttons",
+		"bindings": [
+			{	"binding_name": "#form_button_length" },
+      { "binding_type": "view",
+        "source_property_name": "(#form_button_length - 1)",
+        "target_property_name": "#maximum_grid_items"
+      }
+	]},
+  "grid_button_panel": {
+    "type": "grid",
+    "size": [ "100%", "100%c" ],
+    "grid_item_template": "runeui-common.grid_button_core",
+		"grid_fill_direction": "horizontal",
+		"grid_rescaling_type": "horizontal",
+		"collection_name": "form_buttons",
+		"bindings": [
+			{	"binding_name": "#form_button_length",
+				"binding_name_override": "#maximum_grid_items"
+			}
+	]},
+  "grid_button_core": {
+    "type": "panel",
+    "size": [ 34, 34 ],
+    "bindings":[
+      { "binding_name": "#form_button_texture",
+        "binding_type": "collection",
+        "binding_collection_name": "form_buttons"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(not ((#texture = '') or (#texture = 'loading')))",
+        "target_property_name": "#visible"
+    }],
+    "controls": [
+      { "panel": {
+          "type": "panel",
+          "size": [ 32, 32 ],
+          "controls": [
+            { "image": {
+                "type": "image",
+                "layer": 100,
+                "size": [ "100% - 2px", "100% - 2px" ],
+                "bindings":[
+                  { "binding_name": "#form_button_texture",
+                    "binding_name_override": "#texture",
+                    "binding_type": "collection",
+                    "binding_collection_name": "form_buttons"
+                  },
+                  { "binding_name": "#form_button_texture_file_system",
+                    "binding_name_override": "#texture_file_system",
+                    "binding_type": "collection",
+                    "binding_collection_name": "form_buttons"
+                  },
+                  { "binding_type": "view",
+                    "source_property_name": "(not ((#texture = '') or (#texture = 'loading')))",
+                    "target_property_name": "#visible"
+                }]
+            }},
+            { "outline": {
+                "type": "image",
+                "layer": 1,
+                "texture": "textures/ui/Black"
+            }},
+            { "button@common_buttons.light_text_button": {
+                "$pressed_button_name": "button.form_button_click",
+                "$button_text": "#null",
+                "$button_text_binding_type": "collection",
+                "$button_text_grid_collection_name": "form_buttons",
+                "$button_text_max_size": [ "100%", 20 ],
+                "bindings": [
+                  { "binding_type": "collection_details",
+                    "binding_collection_name": "form_buttons"
+                }],
+                "controls": [
+                  { "hover": {
+                      "type": "panel",
+                      "controls": [
+                        { "outline": {
+                            "type": "image",
+                            "layer": 5,
+                            "texture": "textures/ui/White"
+                        }},
+                        { "text_hover": {
+                            "type": "input_panel",
+                            "size": [	"100%c", "100%c" ],
+                            "follows_cursor": true,
+                            "always_handle_pointer": true,
+                            "always_listen_to_input": true,
+                            "allow_clipping": false,
+                            "layer": 120,
+                            "controls": [
+                              { "label_core": {
+                                  "type": "label",
+                                  "text": "#form_button_text",
+                                  "shadow": true,
+                                  "offset": [ "60%", 0 ],
+                                  "max_size": [ 220, "default" ],
+                                  "bindings": [
+                                    { "binding_name": "#form_button_text",
+                                      "binding_type": "collection",
+                                      "binding_collection_name": "form_buttons"
+                                  }],
+                                  "controls": [
+                                    { "background": {
+                                        "type": "image",
+                                        "layer": -10,
+                                        "size": [ "100% + 9px", "100% + 6px" ],
+                                        "texture": "textures/ui/general_textbox"
+                                    }},
+                                    { "shadow": {
+                                        "type": "image",
+                                        "layer": -11,
+                                        "alpha": 0.5,
+                                        "size": [ "100% + 9px", "100% + 6px" ],
+                                        "texture": "textures/ui/hud_tip_text_background",
+                                        "offset": [ 2, 2 ]
+                                    }}
+                              ]}}
+                        ]}}
+                  ]}}
+            ]}}
+      ]}}
+  ]},
+  "standard_title_label": {
+    "type": "label",
+    "size": "$title_size",
+    "offset": "$title_offset",
+    "max_size": "$title_size",
+    "color": "$title_text_color",
+    "text": "$title_text",
+    "layer": 4,
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "shadow": true,
+    "text_alignment": "$title_alignment",
+    "$title_size|default": [ "100%  - 16px", 10 ],
+    "$title_offset|default": [ 0, 6 ],
+    "$title_alignment|default": "left",
+    "$title_text|default": "#output",
+    "$pos|default": "%.0s",
+    "bindings": [
+      { "binding_name": "#title_text" },
+      { "binding_type": "view",
+        "source_property_name": "('§z' + (#title_text - ($pos * #title_text)))",
+        "target_property_name": "#output"
+  }]},
+  "title_bar_divider": {
+    "type": "image",
+    "size": [ 1, 11 ],
+    "offset": [ -37, 5 ],
+    "layer": 10,
+    "anchor_from": "top_right",
+    "anchor_to": "top_right",
+    "color": "$title_text_color",
+    "texture": "textures/ui/White"
+  }
+}

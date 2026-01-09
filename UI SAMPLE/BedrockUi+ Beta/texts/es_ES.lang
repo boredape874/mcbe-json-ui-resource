@@ -1,0 +1,321 @@
+HideHud.TipShow.name=Toque aquí para mostrar el HUD nuevamente!
+smode.debug.name=Modo: Supervivencia
+cmode.debug.name=Modo: Creativo
+wnm.debug.name=Nombre mundial: 
+wld.debug.name=§l§bMundo
+pyr.debug.name=§l§bJugador
+iid.debug.name=§l§bID
+debug.item_name.name=Nombre del artículo: 
+sel.debug.name=Artículo seleccionado: 
+debug.chunk.name=Posición del fragmento: 
+playerlist.players.name: Jugadores
+bt.bg.potion=Poción
+bt.bg.splash.potion=Poción salpicada
+bt.bg.lingering.potion=Poción persistente
+bt.bg.extended.potion=Poción extendida
+bt.bg.level_2.potion=Pociones de nivel II
+bt.bg.effect.potion=Efecto de poción
+tg.hideguihb.name=Hotbar
+tg.hideguitop.name=Arriba
+entity.villager.armor=armorer Armero
+entity.villager.butcher=butcher Carnicero
+entity.villager.cartographer=cartographer Cartógrafo
+entity.villager.cleric=cleric Clérigo
+entity.villager.farmer=farmer Agricultor
+entity.villager.fisherman=fisherman Pescador
+entity.villager.fletcher=fletcher Fletcher
+entity.villager.leather=leather Trabajador del cuero
+entity.villager.librarian=librarian Bibliotecario
+entity.villager.shepherd=shepherd Pastor
+entity.villager.tool=tool Herrero
+entity.villager.weapon=weapon Armero
+entity.villager.mason=mason Cantero
+entity.wandering_trader.name=wandering Comerciante errante
+inv.destroy.name=Destruir objeto
+item.search.placeholder=Buscar...
+menu.event=Evento
+menu.show_coordinate.warning=¡Primero debe habilitar "Mostrar coordenadas" para poder usar esta función!
+quit.confirmation.warning=¿Quieres salir de tu mundo?
+chat.notes.placeholder=Escribe tus notas aquí. §c[Advertencia!] ¡Tus notas se perderán si sales del mundo!
+
+quickMode.default=Mode: Por defecto
+quickMode.move=Modo: Mover
+quickMode.dropOne=Modo: Drop One
+quickMode.dropAll=Modo: Dejar todo
+
+brewing.search_potion=Buscar poción...
+brewing.extend=Extendido
+brewing.setup=Empezando
+
+ui.furnace.label=Horno
+ui.smelter.label=Horno de fusión
+ui.smoker.label=Ahumador
+ui.brewing_stand.label=Soporte para pociones
+ui.enchanting_table.label=Mesa de encantamientos
+
+item.black_bundle=§0§r§fLote Negro
+item.white_bundle=§f§r§fLote blanco
+item.red_bundle=§4§r§fLote rojo
+item.orange_bundle=§6§r§fLote naranja
+item.yellow_bundle=§e§r§fLote amarillo
+item.green_bundle=§a§r§fLote verde
+item.lime_bundle=§a§a§r§fLote de limas
+item.brown_bundle=§0§6§r§fLote marrón
+item.light_gray_bundle=§7§r§fLote gris claro
+item.light_blue_bundle=§b§r§fLote azul claro
+item.blue_bundle=§9§r§fLote azul
+item.gray_bundle=§8§r§fLote gris
+item.pink_bundle=§c§r§fLote rosa
+item.magenta_bundle=§d§r§fLote magenta
+item.purple_bundle=§5§r§fLote morado
+item.cyan_bundle=§9§b§r§fLote cian
+
+entity.ender_dragon.name=§1§rDragona de Ender
+entity.wither.name=§0§rWither
+raid.name=§2§rAsalto
+
+inventory.quick_craft.tip=Haga doble clic
+
+switch.to.nether=Cambiar al Nether
+switch.to.overworld=Cambiar al supramundo
+
+hud.menu.crosshair_section=Punto de mira
+hud.menu.gamma_section=Gama
+hud.menu.hotbar_section=Hotbar
+hud.menu.modules_section=Módulos
+
+menu.mute_chat.switch=Silenciar chat
+menu.hide_item_enchant.switch=Ocultar descripciones de artículos
+menu.hide_oscc.switch=Esconder OSCC
+menu.hide_vignette.switch=Esconder Vignette
+
+potion.potency.1=	#
+potion.potency.2=	#
+potion.potency.3=	#
+potion.potency.4=	#
+potion.potency.5=	#
+enchantment.level.1=	#
+enchantment.level.2=	#
+enchantment.level.3=	#
+enchantment.level.4=	#
+enchantment.level.5=	#
+enchantment.level.6=	#
+
+## light15
+
+tile.sea_pickle.name=Escabeche marino 	#
+item.fireball.name=Descarga de fuego 	#
+item.flint_and_steel.name=Chisquero de pedernal 	#
+tile.conduit.name=Conducto 	#
+tile.beacon.name=Faro 	#
+item.bucketLava.name=Cubo de lava 	#
+tile.campfire.name=Fogata 	#
+tile.lantern.name=Linterna 	#
+tile.lit_pumpkin.name=Calabaza iluminada 	#
+tile.glowstone.name=Piedra brillante 	#
+tile.pearlescent_froglight.name=Ranaluz purpúrea 	#
+tile.verdant_froglight.name=Ranaluz verdeante 	#
+tile.ochre_froglight.name=Ranaluz ocre 	#
+tile.respawn_anchor.name=Ancla de regeneración 	#
+tile.redstone_lamp.name=Lámpara de redstone 	#
+tile.seaLantern.name=Linterna del mar 	#
+tile.shroomlight.name=Champiluz 	#
+
+## light14
+
+item.glow_berries.name=Bayas resplandecientes    	#
+tile.end_rod.name=Vara de End 	#
+tile.torch.name=Antorcha 	#
+
+## light13
+
+tile.blast_furnace.name=Horno de fusión 	#
+tile.furnace.name=Horno 	#
+tile.smoker.name=Ahumador 	#
+
+## light12
+
+tile.candle.name=Vela 	#
+tile.white_candle.name=Vela blanca 	#
+tile.orange_candle.name=Vela naranja 	#
+tile.magenta_candle.name=Vela magenta 	#
+tile.light_blue_candle.name=Vela azul claro 	#
+tile.yellow_candle.name=Vela amarilla 	#
+tile.lime_candle.name=Vela verde lima 	#
+tile.pink_candle.name=Vela rosa 	#
+tile.gray_candle.name=Vela gris 	#
+tile.light_gray_candle.name=Vela gris claro 	#
+tile.cyan_candle.name=Vela cian 	#
+tile.purple_candle.name=Vela morada 	#
+tile.blue_candle.name=Vela azul 	#
+tile.brown_candle.name=Vela marrón 	#
+tile.green_candle.name=Vela verde 	#
+tile.red_candle.name=Vela roja 	#
+tile.black_candle.name=Vela negra 	#
+
+## light11
+
+tile.portal.name=Portal 	#
+
+## light10
+
+tile.soul_torch.name=Antorcha de alma 	#
+tile.soul_campfire.name=Fogata de alma 	#
+tile.soul_lantern.name=Linterna de alma 	#
+tile.crying_obsidian.name=Obsidiana llorosa 	#
+
+## light9
+
+tile.redstone_ore.name=Mineral de redstone 	#
+tile.deepslate_redstone_ore.name=Mineral de redstone de pizarra abismal 	#
+
+## light7
+
+tile.enderChest.name=Cofre de Ender 	#
+tile.glow_lichen.name=Liquen resplandeciente 	#
+tile.enchanting_table.name=Mesa de encantamientos 	#
+tile.redstone_torch.name=Antorcha de redstone 	#
+
+## light6
+
+tile.sculk_catalyst.name=Catalizador sculk 	#
+
+## light5
+
+tile.amethyst_cluster.name=Cúmulo de amatista 	#
+
+## light4
+
+tile.large_amethyst_bud.name=Brote de amatista grande 	#
+
+## light3
+
+tile.magma.name=Bloque de magma 	#
+
+## light2
+
+tile.medium_amethyst_bud.name=Brote de amatista mediano 	#
+
+## light1
+
+tile.small_amethyst_bud.name=Brote de amatista pequeño 	#
+item.brewing_stand.name=Soporte para pociones 	#
+tile.end_portal_frame.name=Estructura de portal de End 	#
+tile.sculk_sensor.name=Sensor sculk 	#
+tile.dragon_egg.name=Huevo de dragón 	#
+tile.brown_mushroom.name=Champiñón marrón 	#
+
+## hgr15
+
+item.cake.name=Pastel   	#
+
+## hgr13
+
+item.suspicious_stew.name=Estofado sospechoso   	#
+
+## hgr10
+
+item.rabbit_stew.name=Estofado de conejo   	#
+
+## hgr8
+
+item.pumpkin_pie.name=Tarta de calabaza   	#
+item.cooked_porkchop.name=Chuleta de cerdo cocinada   	#
+item.cooked_beef.name=Filete   	#
+item.steak.name=Filete   	#
+
+## hgr6
+
+item.muttonCooked.name=Cordero cocinado   	#
+item.cooked_chicken.name=Pollo cocinado   	#
+item.cooked_salmon.name=Salmón cocinado   	#
+item.beetroot_soup.name=Sopa de remolacha   	#
+item.golden_carrot.name=Zanahoria dorada   	#
+item.honey_bottle.name=Bote de miel   	#
+item.mushroom_stew.name=Estofado de champiñones   	#
+
+## hgr5
+
+item.cooked_fish.name=Bacalao cocinado   	#
+item.cooked_rabbit.name=Conejo cocinado   	#
+item.baked_potato.name=Patata asada   	#
+item.bread.name=Pan   	#
+
+## hgr4
+
+item.golden_apple.name=Manzana de oro   	#
+item.appleEnchanted.name=Manzana dorada encantada   	#
+item.apple.name=Manzana   	#
+item.rotten_flesh.name=Carne podrida   	#
+item.chorus_fruit.name=Fruta coral   	#
+
+## hgr3
+
+item.carrot.name=Zanahoria   	#
+item.porkchop.name=Chuleta de cerdo cruda   	#
+item.rabbit.name=Conejo crudo   	#
+item.beef.name=Ternera cruda   	#
+
+## hgr2
+
+item.chicken.name=Pollo crudo   	#
+item.melon.name=Rodaja de sandía   	#
+item.poisonous_potato.name=Patata venenosa   	#
+item.cookie.name=Galleta   	#
+item.muttonRaw.name=Cordero crudo   	#
+item.spider_eye.name=Ojo de araña   	#
+item.salmon.name=Salmón crudo   	#
+item.sweet_berries.name=Bayas dulces   	#
+item.fish.name=Bacalao crudo   	#
+
+## hgr1
+
+item.beetroot.name=Remolacha  	#
+item.dried_kelp.name=Alga marina seca   	#
+item.potato.name=Patata   	#
+item.pufferfish.name=Pez globo   	#
+item.clownfish.name=Pez tropical   	#
+
+## e
+
+enchantment.arrowDamage= Poder	#
+enchantment.arrowFire= Llama	#
+enchantment.arrowInfinite= Infinidad	#
+enchantment.arrowKnockback= Puñetazo	#
+enchantment.crossbowMultishot= Disparo múltiple	#
+enchantment.crossbowPiercing= Penetrante	#
+enchantment.crossbowQuickCharge= Carga rápida	#
+enchantment.curse.binding= Maldición de vinculación	#
+enchantment.curse.vanishing= Maldición de desvanecimiento	#
+enchantment.damage.all= Afilado	#
+enchantment.damage.arthropods= Maldición de los artrópodos	#
+enchantment.damage.undead= Aporrear	#
+enchantment.digging= Eficiencia	#
+enchantment.durability= Irrompible	#
+enchantment.fire= Aspecto ígneo	#
+enchantment.fishingSpeed= Atracción	#
+enchantment.frostwalker= Paso helado	#
+enchantment.heavy_weapon.breach= Incumplimiento	#
+enchantment.heavy_weapon.density= Densidad	#
+enchantment.heavy_weapon.windburst= Ráfaga de viento	#
+enchantment.knockback= Derribar	#
+enchantment.lootBonus= Saqueo	#
+enchantment.lootBonusDigger= Fortuna	#
+enchantment.lootBonusFishing= Suerte marina	#
+enchantment.mending= Reparación	#
+enchantment.oxygen= Respiración	#
+enchantment.protect.all= Protección	#
+enchantment.protect.explosion= Protección de ráfagas	#
+enchantment.protect.fall= Caída de pluma	#
+enchantment.protect.fire= Protección del fuego	#
+enchantment.protect.projectile= Protección contra proyectiles	#
+enchantment.soul_speed= Velocidad de almas	#
+enchantment.swift_sneak= Acecho rápido	#
+enchantment.thorns= Espinas	#
+enchantment.untouching= Toque sedoso	#
+enchantment.waterWalker= Agilidad acuática	#
+enchantment.waterWorker= Afinidad al agua	#
+enchantment.tridentChanneling= Canalización	#
+enchantment.tridentLoyalty= Lealtad	#
+enchantment.tridentRiptide= Corriente	#
+enchantment.tridentImpaling= Empalar	#

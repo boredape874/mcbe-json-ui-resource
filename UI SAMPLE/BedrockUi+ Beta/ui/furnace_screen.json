@@ -1,0 +1,119 @@
+{
+  "furnace_panel/root_panel/common_panel": {
+    "$dialog_background": "furnace.bg_texture",
+    "$show_close_button": false
+  },
+  "furnace_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "close@common.close_button_pl": {
+              "offset": [
+                99,
+                -74
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "bg_texture": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/container/furnace"
+  },
+  "furnace_ingredient_panel/ingredient_item": {
+    "$background_images": "common.empty_panel"
+  },
+  "furnace_fuel_panel/fuel_item": {
+    "$background_images": "common.empty_panel"
+  },
+  "furnace_output_panel/output_item": {
+    "$background_images": "common.empty_panel",
+    "offset": [
+      23,
+      0.5
+    ]
+  },
+  "furnace_ingredient_panel": {
+    "offset": [
+      -15,
+      -17.5
+    ]
+  },
+  "furnace_fuel_panel": {
+    "offset": [
+      -15,
+      18.5
+    ]
+  },
+  "furnace_arrow_empty_image": {
+    "texture": "textures/ui/Black",
+    "controls": [
+      {
+        "progress@ratio_to_percent.main": {
+          "$template": "furnace.arrow_progress",
+          "offset": [
+            11.5,
+            -14
+          ]
+        }
+      }
+    ]
+  },
+  "furnace_arrow_full_image": {
+    "offset": [
+      3,
+      0
+    ]
+  },
+  "furnace_label": {
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text": "ui.furnace.label"
+  },
+  "flame_panel": {
+    "offset": [
+      -16.5,
+      1
+    ]
+  },
+  "flame_empty_image": {
+    "texture": "textures/ui/Black",
+    "controls": [
+      {
+        "progress@ratio_to_percent.main": {
+          "$template": "furnace.flame_progress",
+          "offset": [
+            -18,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  "flame_progress@ratio_to_percent.template": {
+    "$ratio_binding_name": "#furnace_flame_ratio",
+    "shadow": true,
+    "color": [
+      1.0,
+      0.713,
+      0.0
+    ]
+  },
+  "arrow_progress@ratio_to_percent.template": {
+    "$ratio_binding_name": "#furnace_arrow_ratio",
+    "shadow": true,
+    "color": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  }
+}

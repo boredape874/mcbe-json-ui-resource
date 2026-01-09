@@ -1,0 +1,289 @@
+{
+  "bg_texture": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/container/brewing_stand"
+  },
+  "brewingstand_output_item": {
+    "$background_images": "common.empty_panel",
+    "$cell_overlay_ref": "common.empty_panel"
+  },
+  "brewing_fuel_slot/fuel_grid_item": {
+    "$background_images": "common.empty_panel",
+    "$cell_overlay_ref": "common.empty_panel"
+  },
+  "brewing_input_slot/input_grid_item": {
+    "$background_images": "common.empty_panel"
+  },
+  "brewing_arrow_empty_image": {
+    "offset": [
+      14,
+      -12
+    ]
+  },
+  "brewing_pipes": {
+    "texture": "textures/ui/Black"
+  },
+  "bubbles_empty_image": {
+    "offset": [
+      -23,
+      -15.5
+    ]
+  },
+  "brewing_fuel_bar_empty_image": {
+    "texture": "textures/ui/Black"
+  },
+  "brewing_output_slots": {
+    "offset": [
+      -1,
+      23.5
+    ]
+  },
+  "brewing_input_slot": {
+    "offset": [
+      -1,
+      -17.5
+    ]
+  },
+  "brewing_fuel_slot": {
+    "offset": [
+      -63,
+      -17.5
+    ]
+  },
+  "brewing_arrow_full_image": {
+    "offset": [
+      14,
+      -12
+    ],
+    "controls": [
+      {
+        "progress@ratio_to_percent.main": {
+          "offset": [
+            14,
+            0
+          ],
+          "$template": "brewing_stand.arrow_ratio",
+          "allow_clipping": false
+        }
+      }
+    ]
+  },
+  "brewing_label": {
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text": "ui.brewing_stand.label"
+  },
+  "brewing_fuel_bar_full_image": {
+    "offset": [
+      -22,
+      2.5
+    ]
+  },
+  "bubbles_full_image": {
+    "offset": [
+      -23,
+      -15.5
+    ]
+  },
+  "brewing_stand_pictogram": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "brewing_liquid@brewing_liquid": {}
+          }
+        ]
+      }
+    ]
+  },
+  "brewing_liquid": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/container/sprites/brewing_liquid",
+    "layer": 3,
+    "offset": [
+      -1,
+      4
+    ],
+    "size": [
+      8,
+      17
+    ],
+    "clip_direction": "up",
+    "bindings": [
+      {
+        "binding_name": "#brewing_bubbles_ratio",
+        "binding_name_override": "#clip_ratio",
+        "binding_condition": "always"
+      }
+    ]
+  },
+  "arrow_ratio@ratio_to_percent.template": {
+    "$ratio_binding_name": "#brewing_arrow_ratio"
+  },
+  "brewing_fuel_pipes": {
+    "controls": [
+      {
+        "cur": {
+          "type": "label",
+          "text": "#text",
+          "layer": 99,
+          "shadow": true,
+          "bindings": [
+            {
+              "binding_type": "global",
+              "binding_name": "#brewing_fuel_ratio",
+              "binding_condition": "always"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(100 - (#brewing_fuel_ratio * 100))",
+              "target_property_name": "#r"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "((#r>8)+(#r>12)+(#r>17)+(#r>21)+(#r>26)+(#r>30)+(#r>35)+(#r>39)+(#r>44)+(#r>49)+(#r>58)+(#r>62)+(#r>67)+(#r>71)+(#r>76)+(#r>80)+(#r>85)+(#r>89)+(#r>94)+(#r>99))",
+              "target_property_name": "#bfr"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "('§z' + #bfr + '/20')",
+              "target_property_name": "#text"
+            }
+          ],
+          "offset": [
+            8,
+            -15.5
+          ],
+          "color": [
+            1.0,
+            0.55,
+            0
+          ],
+          "font_scale_factor": 0.8
+        }
+      }
+    ]
+  },
+  "brewing_stand_stack_panel": {
+    "type": "stack_panel",
+    "size": [
+      "100%c",
+      166
+    ],
+    "orientation": "horizontal",
+    "controls": [
+      {
+        "brewing_recipe_panel@bt_brewing_guide.brewing_recipe_panel": {}
+      },
+      {
+        "pad": {
+          "type": "panel",
+          "size": [
+            6,
+            166
+          ],
+          "controls": [
+            {
+              "bcf": {
+                "layer": 10,
+                "texture": "textures/ui/.texture_assets/.brewing_guide/book_connector_front",
+                "size": [
+                  "100%+14px",
+                  86
+                ],
+                "type": "image",
+                "anchor_from": "bottom_middle",
+                "anchor_to": "bottom_middle",
+                "offset": [
+                  0,
+                  -4
+                ]
+              }
+            },
+            {
+              "bcb": {
+                "layer": 1,
+                "texture": "textures/ui/.texture_assets/.brewing_guide/book_connector_back",
+                "size": [
+                  "100%+14px",
+                  86
+                ],
+                "type": "image",
+                "anchor_from": "bottom_middle",
+                "anchor_to": "bottom_middle",
+                "offset": [
+                  0,
+                  -4
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "brewing_stand_panel_root@brewing_stand.brewing_stand_panel_wrapper": {}
+      }
+    ]
+  },
+  "brewing_stand_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "close@common.close_button_pl": {
+              "offset": [
+                78,
+                -72
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "$ql_anchor": "bottom_middle",
+    "$ql_offset": [
+      319468349754364,
+      319468349754364
+    ]
+  },
+  "brewing_stand_panel_wrapper": {
+    "type": "panel",
+    "size": [
+      176,
+      166
+    ],
+    "controls": [
+      {
+        "brewing_stand_panel@brewing_stand.brewing_stand_panel": {}
+      }
+    ]
+  },
+  "brewing_stand_panel/root_panel/common_panel": {
+    "$dialog_background": "brewing_stand.bg_texture",
+    "$show_close_button": false
+  },
+  "brewing_stand_screen@common.inventory_screen_common": {
+    "$close_on_player_hurt|default": false,
+    "variables": [
+      {
+        "requires": "$desktop_screen",
+        "$screen_content": "brewing_stand.brewing_stand_stack_panel",
+        "$screen_bg_content": "common.screen_background",
+        "$screen_background_alpha": 0.4
+      },
+      {
+        "requires": "$pocket_screen",
+        "$screen_content": "brewing_stand_pocket.brewing_stand_panel",
+        "$screen_bg_content": "common.screen_background",
+        "$screen_background_alpha": 0.4
+      }
+    ]
+  }
+}

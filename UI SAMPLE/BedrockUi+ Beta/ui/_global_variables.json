@@ -1,0 +1,20 @@
+{
+  "$treasure_map_id_aux": 29229061,
+  "$ic_size": [
+    "100% - 18px",
+    "100% - 18px"
+  ],
+  "$f1_position": false,
+  "$is_bedrock_ui": true,
+  "$xpofs": [
+    0,
+    3
+  ],
+  "$custom_hotbar_texture_default_value": 0,
+  "$custom_crosshair_default_value": 0,
+  "$custom_hotbar_selected_texture_default_value": 0,
+  "$hide_item_description_default": true,
+  "$hide_chat_default": false,
+  "$hide_oscc_default": false,
+  "$hide_vignette_default": true
+}

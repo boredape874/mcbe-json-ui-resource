@@ -1,0 +1,105 @@
+{
+  "enchanting_image": {
+    "type": "image"
+  },
+  "lapis_image": {
+    "texture": "textures/ui/Black"
+  },
+  "dark_background@enchanting.enchanting_image": {
+    "texture": "textures/ui/Black"
+  },
+  "dark_background_with_hover_text@enchanting.background_with_hover_text": {
+    "texture": "textures/ui/.texture_assets/container/sprites/enchantment_slot_disabled"
+  },
+  "active_background@enchanting.enchanting_image": {
+    "texture": "textures/ui/.texture_assets/container/sprites/enchantment_slot"
+  },
+  "active_background_with_hover_text@enchanting.background_with_hover_text": {
+    "texture": "textures/ui/.texture_assets/container/sprites/enchantment_slot_highlighted"
+  },
+  "enchant_cost": {
+    "type": "label",
+    "color": "$enchanting_cost_success_color",
+    "shadow": true,
+    "offset": [
+      -2,
+      -2
+    ],
+    "layer": 1,
+    "anchor_from": "bottom_right",
+    "anchor_to": "bottom_right",
+    "text": "#cost",
+    "bindings": [
+      {
+        "binding_name": "#cost",
+        "binding_collection_name": "#enchant_buttons",
+        "binding_type": "collection"
+      }
+    ]
+  },
+  "enchanting_label": {
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "offset": [
+      12,
+      -4.5
+    ],
+    "text": "ui.enchanting_table.label"
+  },
+  "enchanting_panel/root_panel/common_panel": {
+    "$dialog_background": "enchanting.bg_texture",
+    "$show_close_button": false
+  },
+  "bg_texture": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/container/enchanting_table"
+  },
+  "enchanting_panel_top_half/item_grid/item_slot": {
+    "$background_images": "common.empty_panel"
+  },
+  "enchanting_panel_top_half/item_grid": {
+    "offset": [
+      14,
+      12.5
+    ]
+  },
+  "enchanting_panel_top_half/lapis_grid/lapis": {
+    "$background_images": "common.empty_panel"
+  },
+  "enchanting_panel_top_half/lapis_grid": {
+    "offset": [
+      34,
+      12.5
+    ]
+  },
+  "enchanting_panel_top_half/grid_panel": {
+    "offset": [
+      -9,
+      0
+    ]
+  },
+  "enchanting_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "close@common.close_button_pl": {
+              "offset": [
+                99,
+                -74
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "enchanting_panel_top_half/grid_panel/indent": {
+    "ignored": true
+  }
+}

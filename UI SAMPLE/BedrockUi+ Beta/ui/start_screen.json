@@ -1,0 +1,47 @@
+{
+  "start_screen": {
+    "$screen_content": "start.content",
+    "$additional_screen_content": "start.start_screen_content"
+  },
+  "start_screen_content": {
+    "type": "panel",
+    "controls": [
+      {
+        "skin_panel@start.skin_panel": {
+          "layer": 1,
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "tl_view",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "popup_dialog_factory": {
+          "type": "factory",
+          "control_ids": {
+            "cloud_upload_prompt": "@start.cloud_upload_prompt"
+          }
+        }
+      }
+    ]
+  },
+  "skin_panel/change_profile_or_skin": {
+    "ignored": true
+  },
+  "skin_viewer_panel": {
+    "anchor_from": "bottom_right",
+    "anchor_to": "bottom_right",
+    "offset": [
+      37,
+      -34
+    ],
+    "layer": -1
+  },
+  "skin_viewer_panel/paper_doll_name_tag": {
+    "ignored": true
+  }
+}

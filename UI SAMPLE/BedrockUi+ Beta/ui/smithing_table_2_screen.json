@@ -1,0 +1,41 @@
+{
+  "upgrade_label": {
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "toolbar_panel/toolbar_background/toolbar_stack_panel/help_button_panel/help_button": {
+    "ignored": true
+  },
+  "smithing_table_panel/root_panel/common_panel": {
+    "$dialog_background": "smithing_table_2.bg_texture"
+  },
+  "bg_texture": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/container/smithing"
+  },
+  "smithing_table_item_slot/container_item": {
+    "$custom_cell_texture": "textures/ui/Black",
+    "$background_images": "common.custom_cell_image_panel"
+  },
+  "smithing_icon": {
+    "texture": "textures/ui/Black"
+  },
+  "arrow_icon": {
+    "texture": "textures/ui/Black"
+  },
+  "result_item_preview_inner": {
+    "offset": [
+      "2px",
+      -2
+    ]
+  },
+  "recipe_panel": {
+    "offset": [
+      0,
+      "40% + 0.5px"
+    ]
+  }
+}

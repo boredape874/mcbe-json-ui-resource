@@ -1,0 +1,416 @@
+{
+  "hopper_screen": {
+    "variables": [
+      {
+        "requires": "$desktop_screen",
+        "$screen_content": "redstone.hopper_panel",
+        "$screen_bg_content": "common.screen_background",
+        "$screen_background_alpha": 0.4,
+        "$screen_label": "redstone.hopper_label",
+        "$grid_dimensions": [
+          5,
+          1
+        ],
+        "$grid_offset": [
+          0,
+          -7
+        ],
+        "$screen_dimensions": [
+          176,
+          133
+        ]
+      },
+      {
+        "requires": "$pocket_screen",
+        "$screen_content": "pocket_containers.hopper_panel"
+      }
+    ]
+  },
+  "dispenser_screen": {
+    "variables": [
+      {
+        "requires": "$desktop_screen",
+        "$screen_content": "redstone.dispenser_panel",
+        "$screen_bg_content": "common.screen_background",
+        "$screen_background_alpha": 0.4,
+        "$screen_label": "redstone.dispenser_label",
+        "$grid_dimensions": [
+          3,
+          3
+        ],
+        "$grid_offset": [
+          0,
+          0
+        ],
+        "$screen_dimensions": [
+          176,
+          166
+        ]
+      },
+      {
+        "requires": "$pocket_screen",
+        "$screen_content": "pocket_containers.dispenser_panel"
+      }
+    ]
+  },
+  "dropper_screen": {
+    "variables": [
+      {
+        "requires": "$desktop_screen",
+        "$screen_content": "redstone.dropper_panel",
+        "$screen_bg_content": "common.screen_background",
+        "$screen_background_alpha": 0.4,
+        "$screen_label": "redstone.dropper_label",
+        "$grid_dimensions": [
+          3,
+          3
+        ],
+        "$grid_offset": [
+          0,
+          0
+        ],
+        "$screen_dimensions": [
+          176,
+          166
+        ]
+      },
+      {
+        "requires": "$pocket_screen",
+        "$screen_content": "pocket_containers.dropper_panel"
+      }
+    ]
+  },
+  "hopper_panel": {
+    "type": "panel",
+    "controls": [
+      {
+        "container_gamepad_helpers@common.container_gamepad_helpers": {}
+      },
+      {
+        "flying_item_renderer@common.flying_item_renderer": {
+          "layer": 11
+        }
+      },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {}
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {}
+      },
+      {
+        "root_panel@common.root_panel": {
+          "layer": 1,
+          "controls": [
+            {
+              "common_panel@common.common_panel": {
+                "$dialog_background": "redstone.hopper_bg",
+                "$show_close_button": false
+              }
+            },
+            {
+              "redstone_screen_inventory": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  {
+                    "red_panel@redstone.hopper_panel_top_half": {}
+                  },
+                  {
+                    "red_bottom_half@common.inventory_panel_bottom_half_with_label": {}
+                  },
+                  {
+                    "hotbar_grid@common.hotbar_grid_template": {}
+                  },
+                  {
+                    "red_hold_icon@common.inventory_take_progress_icon_button": {}
+                  }
+                ]
+              }
+            },
+            {
+              "red_icon@common.inventory_selected_icon_button": {}
+            },
+            {
+              "gamepad_cursor@common.gamepad_cursor_button": {}
+            },
+            {
+              "screen_label@$screen_label": {
+                "color": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              }
+            }
+          ],
+          "size": "$screen_dimensions"
+        }
+      },
+      {
+        "close@common.close_button_pl": {
+          "offset": [
+            99,
+            -74
+          ]
+        }
+      }
+    ]
+  },
+  "dispenser_panel": {
+    "type": "panel",
+    "controls": [
+      {
+        "container_gamepad_helpers@common.container_gamepad_helpers": {}
+      },
+      {
+        "flying_item_renderer@common.flying_item_renderer": {
+          "layer": 11
+        }
+      },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {}
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {}
+      },
+      {
+        "root_panel@common.root_panel": {
+          "layer": 1,
+          "controls": [
+            {
+              "common_panel@common.common_panel": {
+                "$dialog_background": "redstone.dispenser_bg",
+                "$show_close_button": false
+              }
+            },
+            {
+              "redstone_screen_inventory": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  {
+                    "red_panel@redstone.dispenser_panel_top_half": {}
+                  },
+                  {
+                    "red_bottom_half@common.inventory_panel_bottom_half_with_label": {}
+                  },
+                  {
+                    "hotbar_grid@common.hotbar_grid_template": {}
+                  },
+                  {
+                    "red_hold_icon@common.inventory_take_progress_icon_button": {}
+                  }
+                ]
+              }
+            },
+            {
+              "red_icon@common.inventory_selected_icon_button": {}
+            },
+            {
+              "gamepad_cursor@common.gamepad_cursor_button": {}
+            },
+            {
+              "screen_label@$screen_label": {
+                "color": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              }
+            }
+          ],
+          "size": "$screen_dimensions"
+        }
+      },
+      {
+        "close@common.close_button_pl": {
+          "offset": [
+            99,
+            -74
+          ]
+        }
+      }
+    ]
+  },
+  "dropper_panel": {
+    "type": "panel",
+    "controls": [
+      {
+        "container_gamepad_helpers@common.container_gamepad_helpers": {}
+      },
+      {
+        "flying_item_renderer@common.flying_item_renderer": {
+          "layer": 11
+        }
+      },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {}
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {}
+      },
+      {
+        "root_panel@common.root_panel": {
+          "layer": 1,
+          "controls": [
+            {
+              "common_panel@common.common_panel": {
+                "$dialog_background": "redstone.dropper_bg",
+                "$show_close_button": false
+              }
+            },
+            {
+              "redstone_screen_inventory": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  {
+                    "red_panel@redstone.dropper_panel_top_half": {}
+                  },
+                  {
+                    "red_bottom_half@common.inventory_panel_bottom_half_with_label": {}
+                  },
+                  {
+                    "hotbar_grid@common.hotbar_grid_template": {}
+                  },
+                  {
+                    "red_hold_icon@common.inventory_take_progress_icon_button": {}
+                  }
+                ]
+              }
+            },
+            {
+              "red_icon@common.inventory_selected_icon_button": {}
+            },
+            {
+              "gamepad_cursor@common.gamepad_cursor_button": {}
+            },
+            {
+              "screen_label@$screen_label": {
+                "color": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              }
+            }
+          ],
+          "size": "$screen_dimensions"
+        }
+      },
+      {
+        "close@common.close_button_pl": {
+          "offset": [
+            99,
+            -74
+          ]
+        }
+      }
+    ]
+  },
+  "hopper_bg": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/container/hopper"
+  },
+  "dispenser_bg": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/container/dispenser"
+  },
+  "dropper_bg": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/container/dropper"
+  },
+  "hopper_panel_top_half": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "50% - 12px"
+    ],
+    "offset": [
+      0,
+      1
+    ],
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "controls": [
+      {
+        "redstone_input_grid@hopper_input_grid": {}
+      }
+    ]
+  },
+  "dispenser_panel_top_half": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "50% - 12px"
+    ],
+    "offset": [
+      0,
+      7
+    ],
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "controls": [
+      {
+        "redstone_input_grid@dispenser_input_grid": {}
+      }
+    ]
+  },
+  "dropper_panel_top_half": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "50% - 12px"
+    ],
+    "offset": [
+      0,
+      7
+    ],
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "controls": [
+      {
+        "redstone_input_grid@dropper_input_grid": {}
+      }
+    ]
+  },
+  "hopper_input_grid": {
+    "type": "grid",
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "grid_dimensions": "$grid_dimensions",
+    "grid_offset": "$grid_offset",
+    "collection_name": "container_items",
+    "grid_item_template": "redstone.hopper_grid_item",
+    "$item_collection_name": "container_items"
+  },
+  "dispenser_input_grid": {
+    "type": "grid",
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "grid_dimensions": "$grid_dimensions",
+    "grid_offset": "$grid_offset",
+    "collection_name": "container_items",
+    "grid_item_template": "redstone.dispenser_grid_item",
+    "$item_collection_name": "container_items"
+  },
+  "dropper_input_grid": {
+    "type": "grid",
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "grid_dimensions": "$grid_dimensions",
+    "grid_offset": "$grid_offset",
+    "collection_name": "container_items",
+    "grid_item_template": "redstone.dropper_grid_item",
+    "$item_collection_name": "container_items"
+  },
+  "hopper_grid_item@common.container_item": {
+    "$background_images": "common.empty_panel"
+  },
+  "dispenser_grid_item@common.container_item": {
+    "$background_images": "common.empty_panel"
+  },
+  "dropper_grid_item@common.container_item": {
+    "$background_images": "common.empty_panel"
+  }
+}

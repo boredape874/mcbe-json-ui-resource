@@ -1,0 +1,163 @@
+## Comments can be added anywhere on a valid line by starting with '##'
+##
+## Note, trailing spaces will NOT be trimmed. If you want room between the end of the string and the start of a
+## comment on the same line, use TABs.
+
+rainbowpie.ui.global.title=Rainbow Pie UI
+
+rainbowpie.ui.theme.default_name=Rainbow Pie UI Default Theme
+rainbowpie.ui.theme.default_auther=MintCoolMC
+rainbowpie.ui.theme.default_description=Rainbow Pie UI
+
+rainbowpie.ui.themesystem.background.title=Information
+rainbowpie.ui.themesystem.background.name=Name:
+rainbowpie.ui.themesystem.background.description=Description:
+
+rainbowpie.ui.themesystem.description.title=Description:
+rainbowpie.ui.themesystem.version_toolow=This theme version is too low! please update!
+rainbowpie.ui.themesystem.version_toohight=This theme version is too hight!
+
+rainbowpie.ui.server_infomation.website=Website:
+rainbowpie.ui.server_infomation.support=Support:
+
+rainbowpie.ui.about.version.branch=Branch
+rainbowpie.ui.about.version.commit=Commit
+rainbowpie.ui.about.version.version=Version
+rainbowpie.ui.about.version.codename=Codename
+rainbowpie.ui.about.compatibility=Compatibility
+rainbowpie.ui.about.compatibility.subpacks=Subpacks
+rainbowpie.ui.about.compatibility.target=Target
+rainbowpie.ui.about.compatibility.compatible=Compatible
+rainbowpie.ui.about.compatibility.target_code=Target Code
+rainbowpie.ui.about.compatibility.max_code=MAX Code
+rainbowpie.ui.about.compatibility.min_code=MIN Code
+rainbowpie.ui.about.compatibility.resource_pack_id=Resource Pack ID
+rainbowpie.ui.about.compatibility.resource_pack_displayname=Resource Pack Name
+
+rainbowpie.ui.notification.features_disabled.server=You are playing
+rainbowpie.ui.notification.features_disabled.resourcepack=You are using
+rainbowpie.ui.notification.features_disabled.text=Some features are disabled
+
+rainbowpie.ui.host_options.time_title=Time:
+rainbowpie.ui.host_options.days_played=Days Played
+rainbowpie.ui.host_options.time_note=If you use this tweak, the number of days played will be reset
+
+rainbowpie.ui.host_options.color_picker=Color Picker
+rainbowpie.ui.host_options.color_picker.tip=(Click)
+
+rainbowpie.ui.serverform.vanilla_tip=Back to Vanilla style ServerFormUI
+rainbowpie.ui.serverform.serverformui_tip=Switch to Rainbow Pie UI style ServerFormUI
+
+rainbowpie.ui.module.moduleVariables=Variables
+
+rainbowpie.ui.start.vanilla_tip=Have you encountered a BUG? If you encounter a bug, please report it to us via Github
+rainbowpie.ui.start.startui_tip=Back to Rainbow Pie UI style StartUI
+rainbowpie.ui.start.vanilla=Vanilla
+rainbowpie.ui.start.startui=StartUI
+
+rainbowpie.ui.trade2.tradeAll=Trade All
+
+rainbowpie.ui.inventory.actions.destroy_selection=Destroy
+rainbowpie.ui.inventory.actions.destroy_inventory=Destroy all items from inventory
+rainbowpie.ui.inventory.actions.quick_craft=Quick Craft
+rainbowpie.ui.inventory.actions.drop_selection=Drop
+rainbowpie.ui.inventory.actions.drop_inventory=Drop all items from inventory
+rainbowpie.ui.inventory.crafting_helper.title=After all crafting, you will get:
+
+rainbowpie.ui.inventory.durability=Durability:
+rainbowpie.ui.inventory.durability_remaining=Remaining durability:
+
+rainbowpie.ui.inventory.search_button=Click to search
+
+rainbowpie.ui.chest.fastpick.dropall=Drop all items from this container
+rainbowpie.ui.chest.fastpick.pickall=Pick all items from this container
+rainbowpie.ui.chest.fastpick.putall=Place all items from the inventory intro this container 
+
+rainbowpie.ui.screenshot.screenshotPathButton=IMAGE PATH
+rainbowpie.ui.screenshot.screenshotPathTitle=The screenshot has been saved to:
+
+rainbowpie.ui.settings.graphics=Graphics
+rainbowpie.ui.settings.graphics.title=Graphics Settings
+
+rainbowpie.ui.settings.raytracing.title=Ray Tracing Settings
+
+rainbowpie.ui.settings.theme.title=Theme
+rainbowpie.ui.settings.module.title=Module
+rainbowpie.ui.settings.about.title=About
+
+rainbowpie.ui.storage_management.tab.management=Management
+rainbowpie.ui.storage_management.tab.settings=Settings
+
+rainbowpie.ui.manifest_validation.verifiedPack=Verified Pack:
+rainbowpie.ui.manifest_validation.verifiedDetail=Detail
+rainbowpie.ui.manifest_validation.verifiedDetail.title=Verified Pack
+rainbowpie.ui.manifest_validation.verifiedDetail.warn=This information may be modified by third-party packs, so please use it as a reference only
+rainbowpie.ui.manifest_validation.verifiedDetail.description=Information provided by the verifier:
+
+rainbowpie.ui.music.button=Music
+rainbowpie.ui.music.title=Music Player
+rainbowpie.ui.music.button.seeAll=See All
+rainbowpie.ui.music.section.home=Home
+rainbowpie.ui.music.section.record=Music Disc
+rainbowpie.ui.music.category.single=Minecraft Music
+
+rainbowpie.ui.book.tab.title=Book Title
+rainbowpie.ui.book.tab.auther=Auther
+
+rainbowpie.ui.chat.tab.chat=Messages
+rainbowpie.ui.chat.tab.playerlist=Players
+
+rainbowpie.ui.resource_packs.tab.selected_packs=Selected
+rainbowpie.ui.resource_packs.tab.available_packs=Available
+rainbowpie.ui.resource_packs.search.placeholder.resource=Search resource packs
+rainbowpie.ui.resource_packs.search.placeholder.behavior=Search behavior packs
+rainbowpie.ui.resource_packs.tag.module=[Module]
+rainbowpie.ui.resource_packs.tag.package=[Package]
+rainbowpie.ui.resource_packs.tag.theme=[Theme]
+
+rainbowpie.ui.toast.gamepad_connected=Controller connected!
+
+rainbowpie.ui.pause.tab.pause=Pause
+rainbowpie.ui.pause.tab.playerlist=Players
+rainbowpie.ui.pause.tab.scoreboard=Score
+rainbowpie.ui.pause.tab.persona=My Profile
+rainbowpie.ui.pause.title.unscored_players=Unscored players
+rainbowpie.ui.pause.title.player_total=Total:
+rainbowpie.ui.pause.quit.tiptext=Double click to Save & Quit
+rainbowpie.ui.pause.quit.tiptext.disconnect=Double click to Disconnect
+
+rainbowpie.ui.pause.permissions.custom=Custom
+rainbowpie.ui.pause.permissions.member=Member
+rainbowpie.ui.pause.permissions.op=Operator
+rainbowpie.ui.pause.permissions.visitor=Visitor
+
+rainbowpie.ui.pause.vanilla_tip=Switch to Vanilla style PauseUI
+rainbowpie.ui.pause.pauseui_tip=Back to Rainbow Pie UI style PauseUI
+rainbowpie.ui.pause.vanilla=Vanilla
+rainbowpie.ui.pause.pauseui=PauseUI
+
+rainbowpie.ui.warning.text.error=A serious error has been detected, which may affect your normal use. If you are not using any other resource packs and are using a supported game version, please report this error to issues.
+rainbowpie.ui.warning.text.warning=An error has been detected. If you are not using any other resource packs and are using a supported game version, please report this error to issues.
+rainbowpie.ui.warning.button.check=Check error
+rainbowpie.ui.warning.button.deactivate=Deactivate Pack
+
+rainbowpie.ui.warning.3rdparty.title=Error from third-party pack
+rainbowpie.ui.warning.3rdparty.text=There is an error in this resource pack, If this pack doesn't work, please deactivate it.
+
+rainbowpie.ui.version.warn=Warning!
+rainbowpie.ui.version.supported=Compatible Versions:
+rainbowpie.ui.version.warn_unsupport=This version may have bugs or problems
+rainbowpie.ui.version.dev.err_variable=[ForDEV]Please check variables about version!
+rainbowpie.ui.version.subpacks=If the version you are using is in the subpack compatible version, you can go to the pack settings and select the current version
+rainbowpie.ui.version.subpacks_supported=Subpack Compatible Versions:
+
+rainbowpie.ui.hud.tablist.maxplayers=Only 22 players can be shown here!
+rainbowpie.ui.hud.tablist.player_count=PLAYERS
+rainbowpie.ui.hud.tablist.player_count.single=PLAYER
+rainbowpie.ui.hud.tablist.playertag.self=[ME]
+rainbowpie.ui.hud.tablist.playertag.offline=[OFFLINE]
+rainbowpie.ui.hud.clickspace.tiptext=Click this space to show HUD
+
+rainbowpie.ui.dialog.title_default=Alert
+
+rainbowpie.ui.symbols.percentage=%

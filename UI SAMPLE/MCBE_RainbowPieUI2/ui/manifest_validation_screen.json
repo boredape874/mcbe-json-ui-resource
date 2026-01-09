@@ -1,0 +1,12 @@
+// VERSION: 2.11.10550.1 (v1.21.113)
+{
+  "namespace": "manifest_validation",
+
+  "manifest_validation_screen": {
+    "$rainbowpie_localui_modified": true,
+    "$rainbowpie_localui_screenbackground_blur": true,
+    "$rainbowpie_localui_screen_alias": "manifest_validation",
+    "force_render_below": false,
+    "$screen_content": "rainbowpieui_manifest_validation.manifest_validation_screen_content"
+  }
+}

@@ -1,0 +1,29 @@
+{ "ui_defs": [
+  // Server Forms related.
+  "ui/.runeui/forms/brewing_table.json",
+  "ui/.runeui/forms/smelting.json",
+  "ui/.runeui/forms/salvaging.json",
+  "ui/.runeui/forms/smithing.json",
+  "ui/.runeui/forms/fuel_selection.json",
+  "ui/.runeui/forms/prayer_menu.json",
+  "ui/.runeui/forms/fletching_table.json",
+  "ui/.runeui/forms/repair.json",
+  "ui/.runeui/forms/noting.json",
+  "ui/.runeui/forms/noting_amount.json",
+  "ui/.runeui/forms/unnoting.json",
+  "ui/.runeui/forms/runecraft_form.json",
+
+  // Gameplay
+  "ui/.runeui/gameplay/skill_interface.json",
+  "ui/.runeui/gameplay/exp_toast.json",
+  "ui/.runeui/gameplay/notif_toast.json",
+  "ui/.runeui/gameplay/chat_filter.json",
+  "ui/.runeui/gameplay/warning.json",
+  "ui/.runeui/gameplay/gameplay.json",
+
+  // Misc
+  "ui/.runeui/misc/preload.json",
+  
+  // Commons
+  "ui/.runeui/common.json"
+]}

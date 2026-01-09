@@ -1,0 +1,272 @@
+{
+  "namespace": "item_rarity",
+  "item_rarity_highlight": {
+    "type": "panel",
+    "controls": [
+      {
+        "uncommon@item_highlight_template": {
+          "$codec": "§e",
+          "color": [
+            1.0,
+            1.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "rare@item_highlight_template": {
+          "$codec": "§b",
+          "color": [
+            0.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      {
+        "epic@item_highlight_template": {
+          "$codec": "§d",
+          "color": [
+            1.0,
+            0.0,
+            1.0
+          ]
+        }
+      },
+      {
+        "favorite@item_highlight_template": {
+          "$codec": "§f§a§r",
+          "texture": "textures/ui/filledStar",
+          "$h_size": [
+            8,
+            8
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            1.5,
+            1.5
+          ],
+          "layer": 10
+        }
+      },
+      {
+        "favorite_h@item_highlight_template": {
+          "$codec": "§f§a§r",
+          "color": [
+            1.0,
+            1.0,
+            0.0
+          ]
+        }
+      }
+    ]
+  },
+  "item_highlight_template": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/item_name_bg/highlight_bg/highlight",
+    "bindings": [
+      {
+        "binding_name": "#hover_text",
+        "binding_type": "collection",
+        "binding_collection_name": "$item_collection_name"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(not((#hover_text-$codec)=#hover_text))",
+        "target_property_name": "#visible"
+      }
+    ],
+    "$h_size|default": [
+      "100% - 2px",
+      "100% - 2px"
+    ],
+    "size": "$h_size",
+    "alpha": "$h_alpha",
+    "$h_alpha|default": 1.0
+  },
+  "slote@common.slot_selected": {
+    "texture": "textures/ui/Black",
+    "controls": [
+      {
+        "selslotbg@item_rarity.selected_slot_ct": {}
+      }
+    ]
+  },
+  "selected_slot_ct": {
+    "type": "panel",
+    "controls": [
+      {
+        "default": {
+          "texture": "textures/ui/pocket_ui_highlight_selected_slot",
+          "type": "image",
+          "bindings": [
+            {
+              "binding_name": "#hover_text",
+              "binding_type": "collection",
+              "binding_collection_name": "$item_collection_name"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "((#hover_text-'§e'-'§b'-'§d')=#hover_text)",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "uncommon@slot_selected_template": {
+          "$bg_index": "uncommon",
+          "$codec": "§e"
+        }
+      },
+      {
+        "rare@slot_selected_template": {
+          "$bg_index": "rare",
+          "$codec": "§b"
+        }
+      },
+      {
+        "epic@slot_selected_template": {
+          "$bg_index": "epic",
+          "$codec": "§d"
+        }
+      }
+    ]
+  },
+  "slot_selected_template": {
+    "type": "image",
+    "texture": "('textures/ui/.texture_assets/item_name_bg/slot_selected/'+$bg_index)",
+    "bindings": [
+      {
+        "binding_name": "#hover_text",
+        "binding_type": "collection",
+        "binding_collection_name": "$item_collection_name"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(not((#hover_text-$codec)=#hover_text))",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+  "item_name_bg": {
+    "type": "panel",
+    "controls": [
+      {
+        "default": {
+          "type": "image",
+          "texture": "textures/ui/purpleBorder",
+          "bindings": [
+            {
+              "binding_name": "#hover_text",
+              "binding_type": "collection",
+              "binding_collection_name": "$item_collection_name"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "((#hover_text-'§e'-'§b'-'§d')=#hover_text)",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "uncommon@item_name_bg_template": {
+          "$bg_index": "uncommon",
+          "$codec": "§e"
+        }
+      },
+      {
+        "rare@item_name_bg_template": {
+          "$bg_index": "rare",
+          "$codec": "§b"
+        }
+      },
+      {
+        "epic@item_name_bg_template": {
+          "$bg_index": "epic",
+          "$codec": "§d"
+        }
+      },
+      {
+        "quartz@item_name_bg_template": {
+          "$codec": "§h",
+          "$bg_index": "quartz"
+        }
+      },
+      {
+        "iron@item_name_bg_template": {
+          "$codec": "§i",
+          "$bg_index": "iron"
+        }
+      },
+      {
+        "netherite@item_name_bg_template": {
+          "$codec": "§j",
+          "$bg_index": "netherite"
+        }
+      },
+      {
+        "redstone@item_name_bg_template": {
+          "$codec": "§m",
+          "$bg_index": "redstone"
+        }
+      },
+      {
+        "copper@item_name_bg_template": {
+          "$codec": "§n",
+          "$bg_index": "copper"
+        }
+      },
+      {
+        "gold@item_name_bg_template": {
+          "$codec": "§p",
+          "$bg_index": "gold"
+        }
+      },
+      {
+        "emerald@item_name_bg_template": {
+          "$codec": "§q",
+          "$bg_index": "emerald"
+        }
+      },
+      {
+        "diamond@item_name_bg_template": {
+          "$codec": "§s",
+          "$bg_index": "diamond"
+        }
+      },
+      {
+        "lapis@item_name_bg_template": {
+          "$codec": "§t",
+          "$bg_index": "lapis"
+        }
+      },
+      {
+        "amethyst@item_name_bg_template": {
+          "$codec": "§u",
+          "$bg_index": "amethyst"
+        }
+      }
+    ],
+    "allow_clipping": false,
+    "layer": 1001
+  },
+  "item_name_bg_template": {
+    "type": "image",
+    "texture": "('textures/ui/.texture_assets/item_name_bg/'+$bg_index)",
+    "bindings": [
+      {
+        "binding_name": "#hover_text",
+        "binding_type": "collection",
+        "binding_collection_name": "$item_collection_name"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(not((#hover_text-$codec)=#hover_text))",
+        "target_property_name": "#visible"
+      }
+    ]
+  }
+}

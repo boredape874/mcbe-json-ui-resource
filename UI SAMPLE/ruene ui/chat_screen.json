@@ -1,0 +1,116 @@
+{ "messages_scrolling_panel": {
+    "size": [ "100%-2px", "100%-70px" ],
+    "offset": [ 2, -47 ]
+  },
+  "commands_panel": {
+    "size": [ "100%-2px", "100%-70px" ],
+    "offset": [ 0, -47 ]
+  },
+  "messages_text": {
+    "controls": [
+      { "normal_label": {
+          "type": "panel",
+          "size": [ "100%", "100%c" ],
+          "bindings": [
+            { "binding_type": "view",
+              "source_control_name": "rcui-normal_chat",
+              "source_property_name": "(not #toggle_state)",
+              "target_property_name": "#visible"
+          }],
+          "controls": [
+            { "text@runeui-chat_filter.messages_text_core": {
+                "bindings": [
+                  { "binding_type": "view",
+                    "source_property_name": "(#text - '<' - '>')",
+                    "target_property_name": "#output"
+                  },
+                  { "binding_type": "view",
+                    "source_property_name": "('§z' + #text)",
+                    "target_property_name": "#output_display"
+                  },
+                  { "binding_type": "view",
+                    "source_property_name": "((#output - '\ue1fd' - '\ue1fe' - '\ue1ff') = #output)",
+                    "target_property_name": "#visible"
+                }]
+            }}
+      ]}},
+      { "exp_label": {
+          "type": "panel",
+          "size": [ "100%", "100%c" ],
+          "bindings": [
+            { "binding_type": "view",
+              "source_control_name": "rcui-exp_chat",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#visible"
+          }],
+          "controls": [
+            { "text@runeui-chat_filter.messages_text_core": {
+                "$runeui:text_offset": [ 0, 0 ],
+                "bindings": [
+                  { "binding_type": "view",
+                    "source_property_name": "(#text - '<' - '>')",
+                    "target_property_name": "#output"
+                  },
+                  { "binding_type": "view",
+                    "source_property_name": "('§z' + (#text - '\ue1fd'))",
+                    "target_property_name": "#output_display"
+                  },
+                  { "binding_type": "view",
+                    "source_property_name": "(not((#output - '\ue1fd') = #output))",
+                    "target_property_name": "#visible"
+                }]
+            }}
+      ]}},
+      { "notif_label": {
+          "type": "panel",
+          "size": [ "100%", "100%c" ],
+          "bindings": [
+            { "binding_type": "view",
+              "source_control_name": "rcui-notif_chat",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#visible"
+          }],
+          "controls": [
+            { "text@runeui-chat_filter.messages_text_core": {
+                "$runeui:text_offset": [ 0, 0 ],
+                "bindings": [
+                  { "binding_type": "view",
+                    "source_property_name": "('§z' + #text)",
+                    "target_property_name": "#output"
+                  },
+                  { "binding_type": "view",
+                    "source_property_name": "(#search + 1 * (not (('%.'+#search+'s') * #output = #output)) and (('%.'+#search+'s') * #output = ('%.'+#search+'s') * #output - ';')))",
+                    "target_property_name": "#search"
+                  },
+                  { "binding_type": "view",
+                    "source_property_name": "((('%.'+#search+'s') * #output) - '§z')",
+                    "target_property_name": "#texture_path"
+                  },
+                  { "binding_type": "view",
+                    "source_property_name": "(#text - #texture_path - \ue1ff)",
+                    "target_property_name": "#output_display"
+                  },
+                  { "binding_type": "view",
+                    "source_property_name": "(not((#output - '\ue1ff') = #output))",
+                    "target_property_name": "#visible"
+                }]
+            }}
+      ]}}
+    ],
+    "bindings": [
+      { "binding_name": "#chat_visible",
+        "binding_name_override": "#visible"
+      }
+  ]},
+  "chat_screen_content": {
+    "type": "panel",
+    "controls": [
+      { "messages_panel@chat.messages_scrolling_panel": {} },
+      { "chat_bottom_panel@chat.chat_bottom_panel": { "layer": 2 } },
+      { "chat_bottom_panel_filter@runeui-chat_filter.chat_bottom_panel_filter": { "layer": 2 } },
+      { "chat_top_panel@chat.chat_header": { "layer": 2 } },
+      { "autocomplete_commands_panel@chat.commands_panel": { "layer": 3 } },
+      { "host_main_panel@host_options.host_panel": { "layer": 4 } },
+      { "popup_factory@chat_settings.popup_factory": {} }
+  ]}
+}

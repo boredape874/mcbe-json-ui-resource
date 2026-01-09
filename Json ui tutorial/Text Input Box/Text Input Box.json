@@ -1,0 +1,10 @@
+{
+  "input_box@common.text_edit_box": {
+    "size": [ "100%", 28 ],
+    "max_length": 99,
+    // "$text_edit_box_text_type": "NumberChars", (If you want only numbers)
+    "$text_edit_text_control": "input_text_control",
+    "$place_holder_text": "Input here..",
+    "$text_alignment": "center"
+  }
+}

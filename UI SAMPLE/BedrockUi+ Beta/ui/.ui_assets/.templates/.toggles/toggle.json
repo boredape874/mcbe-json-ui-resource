@@ -1,0 +1,71 @@
+{
+  "namespace": "uvi_toggles",
+  "light_text_hud_toggle": {
+    "type": "input_panel",
+    "prevent_touch_input": true,
+    "controls": [
+      {
+        "tg@common_toggles.light_text_toggle": {}
+      }
+    ]
+  },
+  "light_content_hud_toggle": {
+    "type": "input_panel",
+    "prevent_touch_input": true,
+    "controls": [
+      {
+        "tg@common_toggles.light_content_toggle": {}
+      }
+    ]
+  },
+  "menu_switch_toggle": {
+    "type": "stack_panel",
+    "controls": [
+      {
+        "sw@common_toggles.switch_toggle": {
+          "size": [
+            32,
+            19
+          ],
+          "$border_visible": false,
+          "$default_border_visible": false,
+          "$hover_border_visible": false
+        }
+      },
+      {
+        "label": {
+          "type": "panel",
+          "size": [
+            195,
+            19
+          ],
+          "controls": [
+            {
+              "toggle_label": {
+                "type": "label",
+                "text": "$switch_label",
+                "color": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "text_alignment": "left",
+                "anchor_from": "left_middle",
+                "anchor_to": "left_middle",
+                "offset": [
+                  5,
+                  0
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "orientation": "horizontal",
+    "size": [
+      "100%cm",
+      "100%cm"
+    ]
+  }
+}

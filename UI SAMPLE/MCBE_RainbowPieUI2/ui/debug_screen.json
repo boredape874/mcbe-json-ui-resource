@@ -1,0 +1,9 @@
+// VERSION: 2.11.10550.1 (v1.21.113)
+{
+  "namespace": "debug_screen",
+
+  "debug_screen": {
+    "$rainbowpie_localui_screenbackground_ignored": true,
+    "$rainbowpie_localui_screen_alias": "debug_screen"
+  }
+}

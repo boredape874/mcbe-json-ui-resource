@@ -1,0 +1,863 @@
+{
+  "hover_button": {
+    "modifications": [
+      {
+        "array_name": "bindings",
+        "operation": "remove",
+        "where": {
+          "binding_name": "(not #using_touch)"
+        }
+      }
+    ],
+    "layer": 99
+  },
+  "trade_icons@trade2.toggle_content": {
+    "layer": 11,
+    "offset": [
+      0,
+      4
+    ],
+    "$template_toggle": "trade2.toggle_content"
+  },
+  "trade_toggle_holder": {
+    "size": [
+      "100%",
+      "60%c - 1px"
+    ],
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_back",
+        "value": [
+          {
+            "trade_icons@trade2.trade_icons": {
+              "anchor_from": "top_middle",
+              "anchor_to": "top_middle"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "tier_stack_panel": {
+    "modifications": [
+      {
+        "array_name": "bindings",
+        "operation": "remove",
+        "where": {
+          "binding_name": "#tier_visible"
+        }
+      }
+    ]
+  },
+  "top_half_stack_panel/how_to_play_button_holder/how_to_play_button": {
+    "ignored": true
+  },
+  "right_panel/common_panel": {
+    "$dialog_background": "trade2.bg_texture"
+  },
+  "bg_texture": {
+    "type": "panel",
+    "controls": [
+      {
+        "default": {
+          "type": "image",
+          "texture": "textures/ui/.texture_assets/container/villager/right_panel/default",
+          "bindings": [
+            {
+              "binding_name": "#name_label"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "((#name_label-'armorer '-'butcher '-'cartographer '-'cleric '-'farmer '-'fisherman '-'fletcher '-'leather '-'librarian '- 'shepherd '-'tool '-'weapon '-'mason '-'wandering ')=#name_label)",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "farmer@bg_template": {
+          "$villager_name": "farmer",
+          "$panel_section": "right_panel"
+        }
+      },
+      {
+        "cartographer@bg_template": {
+          "$villager_name": "cartographer",
+          "$panel_section": "right_panel"
+        }
+      },
+      {
+        "fletcher@bg_template": {
+          "$villager_name": "fletcher",
+          "$panel_section": "right_panel"
+        }
+      },
+      {
+        "armorer@bg_template": {
+          "$villager_name": "armorer",
+          "$panel_section": "right_panel"
+        }
+      },
+      {
+        "tool@bg_template": {
+          "$villager_name": "tool",
+          "$panel_section": "right_panel"
+        }
+      },
+      {
+        "butcher@bg_template": {
+          "$villager_name": "butcher",
+          "$panel_section": "right_panel"
+        }
+      },
+      {
+        "cleric@bg_template": {
+          "$villager_name": "cleric",
+          "$panel_section": "right_panel"
+        }
+      },
+      {
+        "fisherman@bg_template": {
+          "$villager_name": "fisherman",
+          "$panel_section": "right_panel"
+        }
+      },
+      {
+        "leather@bg_template": {
+          "$villager_name": "leather",
+          "$panel_section": "right_panel"
+        }
+      },
+      {
+        "librarian@bg_template": {
+          "$villager_name": "librarian",
+          "$panel_section": "right_panel"
+        }
+      },
+      {
+        "shepherd@bg_template": {
+          "$villager_name": "shepherd",
+          "$panel_section": "right_panel"
+        }
+      },
+      {
+        "weapon@bg_template": {
+          "$villager_name": "weapon",
+          "$panel_section": "right_panel"
+        }
+      },
+      {
+        "mason@bg_template": {
+          "$villager_name": "mason",
+          "$panel_section": "right_panel"
+        }
+      },
+      {
+        "wandering@bg_template": {
+          "$villager_name": "wandering",
+          "$panel_section": "right_panel"
+        }
+      }
+    ]
+  },
+  "checked_bt_tx": {
+    "type": "panel",
+    "controls": [
+      {
+        "default": {
+          "type": "image",
+          "texture": "textures/ui/.texture_assets/container/villager/buttons_checked/default",
+          "bindings": [
+            {
+              "binding_name": "#name_label"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "((#name_label-'armorer '-'butcher '-'cartographer '-'cleric '-'farmer '-'fisherman '-'fletcher '-'leather '-'librarian '- 'shepherd '-'tool '-'weapon '-'mason '-'wandering ')=#name_label)",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "farmer@bg_template": {
+          "$villager_name": "farmer",
+          "$panel_section": "buttons_checked"
+        }
+      },
+      {
+        "cartographer@bg_template": {
+          "$villager_name": "cartographer",
+          "$panel_section": "buttons_checked"
+        }
+      },
+      {
+        "fletcher@bg_template": {
+          "$villager_name": "fletcher",
+          "$panel_section": "buttons_checked"
+        }
+      },
+      {
+        "armorer@bg_template": {
+          "$villager_name": "armorer",
+          "$panel_section": "buttons_checked"
+        }
+      },
+      {
+        "tool@bg_template": {
+          "$villager_name": "tool",
+          "$panel_section": "buttons_checked"
+        }
+      },
+      {
+        "butcher@bg_template": {
+          "$villager_name": "butcher",
+          "$panel_section": "buttons_checked"
+        }
+      },
+      {
+        "cleric@bg_template": {
+          "$villager_name": "cleric",
+          "$panel_section": "buttons_checked"
+        }
+      },
+      {
+        "fisherman@bg_template": {
+          "$villager_name": "fisherman",
+          "$panel_section": "buttons_checked"
+        }
+      },
+      {
+        "leather@bg_template": {
+          "$villager_name": "leather",
+          "$panel_section": "buttons_checked"
+        }
+      },
+      {
+        "librarian@bg_template": {
+          "$villager_name": "librarian",
+          "$panel_section": "buttons_checked"
+        }
+      },
+      {
+        "shepherd@bg_template": {
+          "$villager_name": "shepherd",
+          "$panel_section": "buttons_checked"
+        }
+      },
+      {
+        "weapon@bg_template": {
+          "$villager_name": "weapon",
+          "$panel_section": "buttons_checked"
+        }
+      },
+      {
+        "mason@bg_template": {
+          "$villager_name": "mason",
+          "$panel_section": "buttons_checked"
+        }
+      },
+      {
+        "wandering@bg_template": {
+          "$villager_name": "wandering",
+          "$panel_section": "buttons_checked"
+        }
+      }
+    ]
+  },
+  "unchecked_bt_tx": {
+    "type": "panel",
+    "controls": [
+      {
+        "default": {
+          "type": "image",
+          "texture": "textures/ui/.texture_assets/container/villager/buttons_unchecked/default",
+          "bindings": [
+            {
+              "binding_name": "#name_label"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "((#name_label-'armorer '-'butcher '-'cartographer '-'cleric '-'farmer '-'fisherman '-'fletcher '-'leather '-'librarian '- 'shepherd '-'tool '-'weapon '-'mason '-'wandering ')=#name_label)",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "farmer@bg_template": {
+          "$villager_name": "farmer",
+          "$panel_section": "buttons_unchecked"
+        }
+      },
+      {
+        "cartographer@bg_template": {
+          "$villager_name": "cartographer",
+          "$panel_section": "buttons_unchecked"
+        }
+      },
+      {
+        "fletcher@bg_template": {
+          "$villager_name": "fletcher",
+          "$panel_section": "buttons_unchecked"
+        }
+      },
+      {
+        "armorer@bg_template": {
+          "$villager_name": "armorer",
+          "$panel_section": "buttons_unchecked"
+        }
+      },
+      {
+        "tool@bg_template": {
+          "$villager_name": "tool",
+          "$panel_section": "buttons_unchecked"
+        }
+      },
+      {
+        "butcher@bg_template": {
+          "$villager_name": "butcher",
+          "$panel_section": "buttons_unchecked"
+        }
+      },
+      {
+        "cleric@bg_template": {
+          "$villager_name": "cleric",
+          "$panel_section": "buttons_unchecked"
+        }
+      },
+      {
+        "fisherman@bg_template": {
+          "$villager_name": "fisherman",
+          "$panel_section": "buttons_unchecked"
+        }
+      },
+      {
+        "leather@bg_template": {
+          "$villager_name": "leather",
+          "$panel_section": "buttons_unchecked"
+        }
+      },
+      {
+        "librarian@bg_template": {
+          "$villager_name": "librarian",
+          "$panel_section": "buttons_unchecked"
+        }
+      },
+      {
+        "shepherd@bg_template": {
+          "$villager_name": "shepherd",
+          "$panel_section": "buttons_unchecked"
+        }
+      },
+      {
+        "weapon@bg_template": {
+          "$villager_name": "weapon",
+          "$panel_section": "buttons_unchecked"
+        }
+      },
+      {
+        "mason@bg_template": {
+          "$villager_name": "mason",
+          "$panel_section": "buttons_unchecked"
+        }
+      },
+      {
+        "wandering@bg_template": {
+          "$villager_name": "wandering",
+          "$panel_section": "buttons_unchecked"
+        }
+      }
+    ]
+  },
+  "bg_left_texture": {
+    "type": "panel",
+    "controls": [
+      {
+        "default": {
+          "type": "image",
+          "texture": "textures/ui/dialog_background_opaque",
+          "bindings": [
+            {
+              "binding_name": "#name_label"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "((#name_label-'armorer '-'butcher '-'cartographer '-'cleric '-'farmer '-'fisherman '-'fletcher '-'leather '-'librarian '- 'shepherd '-'tool '-'weapon '-'mason '-'wandering ')=#name_label)",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "farmer@bg_template": {
+          "$villager_name": "farmer",
+          "$panel_section": "left_panel"
+        }
+      },
+      {
+        "cartographer@bg_template": {
+          "$villager_name": "cartographer",
+          "$panel_section": "left_panel"
+        }
+      },
+      {
+        "fletcher@bg_template": {
+          "$villager_name": "fletcher",
+          "$panel_section": "left_panel"
+        }
+      },
+      {
+        "armorer@bg_template": {
+          "$villager_name": "armorer",
+          "$panel_section": "left_panel"
+        }
+      },
+      {
+        "tool@bg_template": {
+          "$villager_name": "tool",
+          "$panel_section": "left_panel"
+        }
+      },
+      {
+        "butcher@bg_template": {
+          "$villager_name": "butcher",
+          "$panel_section": "left_panel"
+        }
+      },
+      {
+        "cleric@bg_template": {
+          "$villager_name": "cleric",
+          "$panel_section": "left_panel"
+        }
+      },
+      {
+        "fisherman@bg_template": {
+          "$villager_name": "fisherman",
+          "$panel_section": "left_panel"
+        }
+      },
+      {
+        "leather@bg_template": {
+          "$villager_name": "leather",
+          "$panel_section": "left_panel"
+        }
+      },
+      {
+        "librarian@bg_template": {
+          "$villager_name": "librarian",
+          "$panel_section": "left_panel"
+        }
+      },
+      {
+        "shepherd@bg_template": {
+          "$villager_name": "shepherd",
+          "$panel_section": "left_panel"
+        }
+      },
+      {
+        "weapon@bg_template": {
+          "$villager_name": "weapon",
+          "$panel_section": "left_panel"
+        }
+      },
+      {
+        "mason@bg_template": {
+          "$villager_name": "mason",
+          "$panel_section": "left_panel"
+        }
+      },
+      {
+        "wandering@bg_template": {
+          "$villager_name": "wandering",
+          "$panel_section": "left_panel"
+        }
+      }
+    ]
+  },
+  "ql_bg_texture": {
+    "type": "panel",
+    "controls": [
+      {
+        "default": {
+          "type": "image",
+          "texture": "textures/ui/dialog_background_opaque",
+          "bindings": [
+            {
+              "binding_name": "#name_label"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "((#name_label-'armorer '-'butcher '-'cartographer '-'cleric '-'farmer '-'fisherman '-'fletcher '-'leather '-'librarian '- 'shepherd '-'tool '-'weapon '-'mason '-'wandering ')=#name_label)",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "farmer@bg_template": {
+          "$villager_name": "farmer",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "cartographer@bg_template": {
+          "$villager_name": "cartographer",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "fletcher@bg_template": {
+          "$villager_name": "fletcher",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "armorer@bg_template": {
+          "$villager_name": "armorer",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "tool@bg_template": {
+          "$villager_name": "tool",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "butcher@bg_template": {
+          "$villager_name": "butcher",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "cleric@bg_template": {
+          "$villager_name": "cleric",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "fisherman@bg_template": {
+          "$villager_name": "fisherman",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "leather@bg_template": {
+          "$villager_name": "leather",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "librarian@bg_template": {
+          "$villager_name": "librarian",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "shepherd@bg_template": {
+          "$villager_name": "shepherd",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "weapon@bg_template": {
+          "$villager_name": "weapon",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "mason@bg_template": {
+          "$villager_name": "mason",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "wandering@bg_template": {
+          "$villager_name": "wandering",
+          "$panel_section": "quick_loot"
+        }
+      }
+    ]
+  },
+  "dt_bg_texture": {
+    "type": "panel",
+    "controls": [
+      {
+        "default": {
+          "type": "image",
+          "texture": "textures/ui/dialog_background_opaque",
+          "bindings": [
+            {
+              "binding_name": "#name_label"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "((#name_label-'armorer '-'butcher '-'cartographer '-'cleric '-'farmer '-'fisherman '-'fletcher '-'leather '-'librarian '- 'shepherd '-'tool '-'weapon '-'mason '-'wandering ')=#name_label)",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "farmer@bg_template": {
+          "$villager_name": "farmer",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "cartographer@bg_template": {
+          "$villager_name": "cartographer",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "fletcher@bg_template": {
+          "$villager_name": "fletcher",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "armorer@bg_template": {
+          "$villager_name": "armorer",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "tool@bg_template": {
+          "$villager_name": "tool",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "butcher@bg_template": {
+          "$villager_name": "butcher",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "cleric@bg_template": {
+          "$villager_name": "cleric",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "fisherman@bg_template": {
+          "$villager_name": "fisherman",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "leather@bg_template": {
+          "$villager_name": "leather",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "librarian@bg_template": {
+          "$villager_name": "librarian",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "shepherd@bg_template": {
+          "$villager_name": "shepherd",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "weapon@bg_template": {
+          "$villager_name": "weapon",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "mason@bg_template": {
+          "$villager_name": "mason",
+          "$panel_section": "quick_loot"
+        }
+      },
+      {
+        "wandering@bg_template": {
+          "$villager_name": "wandering",
+          "$panel_section": "quick_loot"
+        }
+      }
+    ]
+  },
+  "villager_name_label": {
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text": "#text",
+    "bindings": [
+      {
+        "binding_name": "#name_label"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(#name_label-'armorer '-'butcher '-'cartographer '-'cleric '-'farmer '-'fisherman '-'fletcher '-'leather '-'librarian '- 'shepherd '-'tool '-'weapon '-'mason '-'wandering ')",
+        "target_property_name": "#text"
+      }
+    ]
+  },
+  "stack_count_label": {
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "tier_label": {
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "tier_label_locked": {
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "right_panel/trade_screen_inventory/hotbar_grid": {
+    "offset": [
+      0,
+      -7
+    ],
+    "$background_images": "common.empty_panel",
+    "$ql_dialog_background": "trade2.ql_bg_texture"
+  },
+  "right_panel/trade_screen_inventory/inventory_panel_bottom_half_with_label": {
+    "offset": [
+      0,
+      -3
+    ],
+    "$background_images": "common.empty_panel",
+    "$title_text_color": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "left_panel/bg": {
+    "$dialog_background": "trade2.bg_left_texture"
+  },
+  "bg_template": {
+    "type": "image",
+    "texture": "('textures/ui/.texture_assets/container/villager/'+$panel_section+'/'+$villager_name)",
+    "bindings": [
+      {
+        "binding_name": "#name_label"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(not((#name_label-$villager_name)=#name_label))",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+  "left_panel/trade_scroll_panel": {
+    "size": [
+      "100% - 12px",
+      "100% - 31px"
+    ],
+    "offset": [
+      0,
+      9.5
+    ]
+  },
+  "scroll_background_image": {
+    "alpha": 0.35
+  },
+  "trade_toggle_locked": {
+    "$content_alpha": 0.35
+  },
+  "trade_toggle_unchecked/toggle_checked_normal": {
+    "$button_image": "trade2.unchecked_bt_tx"
+  },
+  "trade_toggle_checked/toggle_checked_normal": {
+    "$button_image": "trade2.checked_bt_tx"
+  },
+  "right_panel": {
+    "$ql_offset": [
+      165,
+      -25.5
+    ]
+  },
+  "trade_scroll_panel": {
+    "$a": 0.25
+  },
+  "trade_toggle@common_toggles.light_image_toggle_collection": {
+    "$toggle_enabled_binding_type": "",
+    "$toggle_enabled_binding_name": "",
+    "$toggle_enabled_binding_condition": "",
+    "$unchecked_locked_control": "trade2.trade_toggle_unchecked",
+    "$unchecked_locked_hover_control": "trade2.trade_toggle_unchecked",
+    "$checked_locked_control": "trade2.trade_toggle_checked",
+    "$checked_locked_hover_control": "trade2.trade_toggle_checked"
+  },
+  "lock_image": {
+    "alpha": 0.0
+  },
+  "top_half_stack_panel": {
+    "modifications": [
+      {
+        "control_name": "trade_button_holder",
+        "operation": "insert_after",
+        "value": {
+          "quick_trade_button_holder": {
+            "type": "panel",
+            "size": [
+              "100%c",
+              0
+            ],
+            "inherit_max_sibling_height": true,
+            "controls": [
+              {
+                "quick_crafting@uvi_buttons.light_glyph_button": {
+                  "$icon": "textures/ui/arrowDown",
+                  "button_mappings": [
+                    {
+                      "from_button_id": "button.menu_select",
+                      "mapping_type": "double_pressed",
+                      "to_button_id": "button.container_auto_place"
+                    }
+                  ],
+                  "property_bag": {
+                    "#collection_name": "trade2_result_item"
+                  },
+                  "size": [
+                    18,
+                    18
+                  ],
+                  "$use_hover_text": true,
+                  "$cthvtxt": "inventory.quick_craft.tip",
+                  "bindings": [
+                    {
+                      "binding_name": "#trade_button_enabled",
+                      "binding_name_override": "#enabled"
+                    }
+                  ],
+                  "$hvofs": [
+                    6,
+                    6
+                  ],
+                  "offset": [
+                    -1,
+                    0
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

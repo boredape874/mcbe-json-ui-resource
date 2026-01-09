@@ -1,0 +1,46 @@
+{
+    "namespace": "crafting",
+    // Add custom ui to main panel
+    "crafting_panel_top_half": {
+        "modifications": [
+            {
+                "array_name": "controls",
+                "operation": "insert_back",
+                "value": [
+                    {
+                        "custom_table_ui@crafting.custom_table_ui": {} // add your custom panel here
+                    }
+                ]
+            }
+        ]
+    },
+    // Hide normal ui if we are inside our custom table
+    "work_bench_panel_3x3": {
+        "bindings": [
+            {
+                "binding_name": "#crafting_label_text",
+                "binding_name_override": "#text"
+            },
+            {
+                "binding_type": "view",
+                "source_property_name": "((#text - 'your_text_to_detect') = #text)", // if table_name has your_text_to_detect, then we don't want to show normal 3x3 crafting ui
+                "target_property_name": "#visible"
+            }
+        ]
+    },
+    // Our custom ui for custom table
+    "custom_table_ui": {
+        "type": "panel",
+        "bindings": [
+            {
+                "binding_name": "#crafting_label_text",
+                "binding_name_override": "#text"
+            },
+            {
+                "binding_type": "view",
+                "source_property_name": "(not ((#text - 'your_text_to_detect') = #text))", // show this only if it has your_text_to_detect in it.
+                "target_property_name": "#visible"
+            }
+        ]
+    }
+}

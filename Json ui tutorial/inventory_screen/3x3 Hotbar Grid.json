@@ -1,0 +1,16 @@
+{
+  "stack_1": {
+    "type": "grid",
+    "grid_dimensions": [
+      3,
+      3
+    ],
+    "$hotbar_collection_name|default": "hotbar_items",
+    "grid_item_template": "hud.gui_hotbar_grid_item",
+    "grid_dimension_binding": "#hotbar_grid_dimensions",
+    "collection_name": "$hotbar_collection_name",
+    "bindings": [
+      {}
+    ]
+  }
+}

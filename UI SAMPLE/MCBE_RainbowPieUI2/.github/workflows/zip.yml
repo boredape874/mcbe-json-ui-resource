@@ -1,0 +1,35 @@
+name: Zip and Upload
+
+on:
+  push:
+    branches:
+      - main
+      - dev_progress
+  workflow_dispatch:
+
+jobs:
+  zip-and-upload:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v2
+      - name: Python version
+        run: |
+          python --version
+      - name: Install json5
+        run: |
+          pip install json5
+      - name: Run zipmcproject.py
+        run: |
+          python zipmcproject.py
+      - name: Upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: "MintUI_Project_${{ github.sha }}"
+          path: "*.mcpack"
+          if-no-files-found: error
+      - name: Cleanup Workflow
+        uses: Mattraks/delete-workflow-runs@main
+        with:
+          retain_days: 1
+          keep_minimum_runs: 10

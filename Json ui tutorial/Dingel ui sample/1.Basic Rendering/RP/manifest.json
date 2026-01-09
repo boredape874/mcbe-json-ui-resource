@@ -1,0 +1,17 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "JSON UI Example #1",
+        "description": "JSON UI Example",
+        "uuid": "d305fe39-0e11-451c-9312-1465224b97c4",
+        "version": [0, 0, 1],
+        "min_engine_version": [1, 20, 0]
+    },
+    "modules": [
+        {
+            "type": "resources",
+            "uuid": "26b8db70-9bb2-4011-b7ce-6310002741e0",
+            "version": [1, 0, 0]
+        }
+    ]
+}

@@ -1,0 +1,1253 @@
+{
+  "namespace": "menu",
+  "menu_panel2": {
+    "type": "panel",
+    "size": [
+      232,
+      122
+    ],
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "hud_menu",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "layer": 999,
+    "controls": [
+      {
+        "mmms@t.vsp": {
+          "size": [
+            "100%cm",
+            "100%cm"
+          ],
+          "controls": [
+            {
+              "mmms1@menu.main_menu_section_tab": {}
+            },
+            {
+              "pghs@t.p": {
+                "size": [
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "mmms2@menu.second_menu_section_tab": {}
+            }
+          ],
+          "$ach": "top_right",
+          "offset": [
+            36,
+            -6
+          ]
+        }
+      },
+      {
+        "background": {
+          "type": "image",
+          "texture": "textures/ui/black_ovr"
+        }
+      },
+      {
+        "border": {
+          "type": "image",
+          "size": [
+            "100%+12px",
+            "100%+12px"
+          ],
+          "texture": "textures/ui/dialog_background_hollow_3"
+        }
+      },
+      {
+        "top_buttons": {
+          "type": "stack_panel",
+          "orientation": "horizontal",
+          "size": [
+            "100%-2px",
+            16
+          ],
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "offset": [
+            0,
+            -1
+          ],
+          "controls": [
+            {
+              "modules_tg@menu.modules_tg": {}
+            },
+            {
+              "mtp@menu.menu_title_panel": {
+                "size": [
+                  "fill",
+                  16
+                ]
+              }
+            },
+            {
+              "crosshair_tg@menu.crosshair_tg": {}
+            },
+            {
+              "pd@t.p": {
+                "size": [
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "hotbar_tg@menu.hotbar_tg": {}
+            },
+            {
+              "pd0@t.p": {
+                "size": [
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "gamma_tg@menu.gamma_tg": {}
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "pri",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "menu_content@t.vsp": {
+          "size": [
+            "100%-4px",
+            "100%-19px"
+          ],
+          "offset": [
+            0,
+            7.5
+          ],
+          "controls": [
+            {
+              "modules1@menu.modules_panel1": {}
+            },
+            {
+              "modules2@menu.modules_panel2": {}
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "modules_section",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#md_sc"
+            },
+            {
+              "binding_type": "view",
+              "source_control_name": "pri",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#pri"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#md_sc and #pri)",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "ch_content@t.vsp": {
+          "size": [
+            "100%-4px",
+            "100%-19px"
+          ],
+          "offset": [
+            0,
+            7.5
+          ],
+          "controls": [
+            {
+              "ch_up@menu.ch_panel_up": {}
+            },
+            {
+              "ch_down@menu.ch_panel_down": {}
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "crosshair_section",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#ch_sc"
+            },
+            {
+              "binding_type": "view",
+              "source_control_name": "pri",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#pri"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#ch_sc and #pri)",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "gm_content@t.vsp": {
+          "size": [
+            "100%-4px",
+            "100%-19px"
+          ],
+          "offset": [
+            0,
+            7.5
+          ],
+          "controls": [
+            {
+              "gm_up@menu.gm_panel_up": {}
+            },
+            {
+              "gm_down@menu.gm_panel_down": {}
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "gamma_section",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#gm_sc"
+            },
+            {
+              "binding_type": "view",
+              "source_control_name": "pri",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#pri"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#gm_sc and #pri)",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "hb_content@t.vsp": {
+          "size": [
+            "100%-4px",
+            "100%-19px"
+          ],
+          "offset": [
+            0,
+            7.5
+          ],
+          "controls": [
+            {
+              "hb_up@menu.hb_panel_up": {}
+            },
+            {
+              "hb_down@menu.hb_panel_down": {}
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "custom_sh_section",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#ct_sh"
+            },
+            {
+              "binding_type": "view",
+              "source_control_name": "hotbar_section",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#hb_sc"
+            },
+            {
+              "binding_type": "view",
+              "source_control_name": "pri",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#pri"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#ct_sh and #hb_sc and #pri)",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "hbi_content@t.vsp": {
+          "size": [
+            "100%-4px",
+            "100%-19px"
+          ],
+          "offset": [
+            0,
+            7.5
+          ],
+          "controls": [
+            {
+              "hbi_up@menu.hbi_panel_up": {}
+            },
+            {
+              "hbi_down@menu.hbi_panel_down": {}
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "custom_hotbar_section",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#ct_sh"
+            },
+            {
+              "binding_type": "view",
+              "source_control_name": "hotbar_section",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#hb_sc"
+            },
+            {
+              "binding_type": "view",
+              "source_control_name": "pri",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#pri"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#ct_sh and #hb_sc and #pri)",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "hotbar_buttons": {
+          "type": "stack_panel",
+          "size": [
+            "100%cm",
+            "100%cm"
+          ],
+          "anchor_from": "top_right",
+          "anchor_to": "top_right",
+          "offset": [
+            -23,
+            21
+          ],
+          "controls": [
+            {
+              "hotbar_1_tg@menu.hotbar_1_tg": {}
+            },
+            {
+              "hdhh@t.p": {
+                "size": [
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "hotbar_2_tg@menu.hotbar_2_tg": {}
+            }
+          ],
+          "orientation": "horizontal",
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "hotbar_section",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#hb_sc"
+            },
+            {
+              "binding_type": "view",
+              "source_control_name": "pri",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#pri"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#hb_sc and #pri)",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "sec_scroll@common.hud_scrolling_panel": {
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "sec",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#visible"
+            }
+          ],
+          "size": [
+            "100%-4px",
+            "100%-19px"
+          ],
+          "offset": [
+            0,
+            7.5
+          ],
+          "$scrolling_content": "menu.second_menu_panel",
+          "$show_background": false
+        }
+      }
+    ]
+  },
+  "menu_button_group@common_toggles.light_text_toggle": {
+    "$default_texture": "textures/ui/null",
+    "$hover_texture": "textures/ui/null",
+    "$pressed_texture": "textures/ui/null",
+    "$pressed_no_hover_texture": "textures/ui/null",
+    "$hover_border_visible": false,
+    "$default_border_visible": false,
+    "size": [
+      40,
+      20
+    ],
+    "$toggle_name": "menu_button_toggle",
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "$visible_when",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "$toggle_group_default_selected": 0,
+    "$radio_toggle_group": true
+  },
+  "menu_button@menu.menu_button_group": {
+    "$toggle_view_binding_name": "hud_menu",
+    "$visible_when": "hud_menu_close",
+    "$toggle_group_forced_index": 1
+  },
+  "menu_button_close@menu.menu_button_group": {
+    "$button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "button.menu_ok",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_ok",
+        "to_button_id": "button.menu_ok",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_cancel",
+        "to_button_id": "button.menu_ok",
+        "mapping_type": "global"
+      },
+      {
+        "from_button_id": "button.menu_exit",
+        "to_button_id": "button.menu_ok",
+        "mapping_type": "global"
+      }
+    ],
+    "$toggle_view_binding_name": "hud_menu_close",
+    "$visible_when": "hud_menu",
+    "$toggle_default_state": true,
+    "$toggle_group_forced_index": 0
+  },
+  "mmms_section@common_tabs.hud_tab_right": {
+    "$radio_toggle_group": true,
+    "$toggle_name": "mmms_tab",
+    "$toggle_group_default_selected": 0,
+    "size": [
+      34,
+      24
+    ]
+  },
+  "main_menu_section_tab@menu.mmms_section": {
+    "$tab_view_binding_name": "pri",
+    "$toggle_group_forced_index": 0,
+    "$toggle_default_state": true,
+    "$tab_content": "common.df_ic",
+    "$is_top_most_tab": true
+  },
+  "second_menu_section_tab@menu.mmms_section": {
+    "$tab_view_binding_name": "sec",
+    "$toggle_group_forced_index": 1,
+    "$tab_content": "menu.gear_icon"
+  },
+  "gear_icon@t.i": {
+    "texture": "textures/ui/gear"
+  },
+  "menu_title_panel": {
+    "type": "panel",
+    "controls": [
+      {
+        "modules_section_label@t.l": {
+          "text": "hud.menu.modules_section",
+          "color": "$title_text_color",
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "modules_section",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "crosshair_section_label@t.l": {
+          "text": "hud.menu.crosshair_section",
+          "color": "$title_text_color",
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "crosshair_section",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "hotbar_section_label@t.l": {
+          "text": "hud.menu.hotbar_section",
+          "color": "$title_text_color",
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "hotbar_section",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "gamma_section_label@t.l": {
+          "text": "potion.nightVision",
+          "color": "$title_text_color",
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "gamma_section",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "menu_buttons_group@uvi_toggles.light_content_hud_toggle": {
+    "$radio_toggle_group": true,
+    "$toggle_name": "top_menus",
+    "$toggle_group_default_selected": 0,
+    "size": [
+      16,
+      16
+    ]
+  },
+  "modules_tg@menu.menu_buttons_group": {
+    "$toggle_view_binding_name": "modules_section",
+    "$toggle_group_forced_index": 0,
+    "$toggle_default_state": true,
+    "$button_content": "menu.1"
+  },
+  "crosshair_tg@menu.menu_buttons_group": {
+    "$toggle_view_binding_name": "crosshair_section",
+    "$toggle_group_forced_index": 1,
+    "$button_content": "menu.2"
+  },
+  "hotbar_tg@menu.menu_buttons_group": {
+    "$toggle_view_binding_name": "hotbar_section",
+    "$toggle_group_forced_index": 2,
+    "$button_content": "menu.3"
+  },
+  "gamma_tg@menu.menu_buttons_group": {
+    "$toggle_view_binding_name": "gamma_section",
+    "$toggle_group_forced_index": 3,
+    "$button_content": "menu.4"
+  },
+  "1": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/.hud_images/md_ic"
+  },
+  "2": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/.hud_images/ch_ic_s"
+  },
+  "3": {
+    "type": "image",
+    "texture": "textures/ui/hb"
+  },
+  "4": {
+    "type": "image",
+    "texture": "textures/ui/night_vision_effect"
+  },
+  "modules_panel1@t.hsp": {
+    "size": [
+      "100%",
+      "50%"
+    ],
+    "controls": [
+      {
+        "pd@t.p": {
+          "size": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "debugbt_pan": {
+          "size": [
+            "33%",
+            "100%"
+          ],
+          "type": "input_panel",
+          "controls": [
+            {
+              "debug@common_toggles.light_content_toggle": {
+                "$toggle_view_binding_name": "dim_panel",
+                "$button_content": "menu.f3_icon",
+                "bindings": [
+                  {
+                    "binding_name": "#player_position_visible",
+                    "binding_name_override": "#enabled",
+                    "binding_condition": "always",
+                    "binding_type": "global"
+                  }
+                ]
+              }
+            },
+            {
+              "wrnbt@uvi_buttons.red_content_button": {
+                "$button_content": "menu.db_wrn",
+                "size": [
+                  12,
+                  14
+                ],
+                "anchor_from": "bottom_right",
+                "anchor_to": "bottom_right",
+                "offset": [
+                  -4,
+                  -4
+                ],
+                "bindings": [
+                  {
+                    "binding_name": "(not #player_position_visible)",
+                    "binding_name_override": "#visible",
+                    "binding_condition": "always",
+                    "binding_type": "global"
+                  }
+                ],
+                "layer": 999
+              }
+            }
+          ],
+          "prevent_touch_input": true
+        }
+      },
+      {
+        "inventory@uvi_toggles.light_content_hud_toggle": {
+          "size": [
+            "33%",
+            "100%"
+          ],
+          "$toggle_view_binding_name": "hud_inventory",
+          "$button_content": "menu.inventory_hud_icon"
+        }
+      },
+      {
+        "hbs@uvi_toggles.light_content_hud_toggle": {
+          "size": [
+            "33%",
+            "100%"
+          ],
+          "$toggle_view_binding_name": "hud_hotbar_selector",
+          "$button_content": "menu.hotbar_selector_icon"
+        }
+      }
+    ]
+  },
+  "modules_panel2@t.hsp": {
+    "size": [
+      "100%",
+      "50%"
+    ],
+    "controls": [
+      {
+        "pd@t.p": {
+          "size": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "rxp@uvi_toggles.light_content_hud_toggle": {
+          "size": [
+            "33%",
+            "100%"
+          ],
+          "$toggle_view_binding_name": "xp_rgb",
+          "$button_content": "menu.rgb_xp_icon"
+        }
+      },
+      {
+        "ptl@uvi_toggles.light_content_hud_toggle": {
+          "size": [
+            "33%",
+            "100%"
+          ],
+          "$toggle_view_binding_name": "player_list",
+          "$button_content": "menu.player_list_icon"
+        }
+      },
+      {
+        "orebt_pan": {
+          "size": [
+            "33%",
+            "100%"
+          ],
+          "type": "input_panel",
+          "controls": [
+            {
+              "ore@common_toggles.light_content_toggle": {
+                "$toggle_view_binding_name": "ore_viz",
+                "$button_content": "menu.ore_viz_icon",
+                "bindings": [
+                  {
+                    "binding_name": "#player_position_visible",
+                    "binding_name_override": "#enabled",
+                    "binding_condition": "always",
+                    "binding_type": "global"
+                  }
+                ]
+              }
+            },
+            {
+              "wrnbt@uvi_buttons.red_content_button": {
+                "$button_content": "hud.db_wrn",
+                "size": [
+                  12,
+                  14
+                ],
+                "anchor_from": "bottom_right",
+                "anchor_to": "bottom_right",
+                "offset": [
+                  -4,
+                  -4
+                ],
+                "bindings": [
+                  {
+                    "binding_name": "(not #player_position_visible)",
+                    "binding_name_override": "#visible",
+                    "binding_condition": "always",
+                    "binding_type": "global"
+                  }
+                ],
+                "layer": 999
+              }
+            }
+          ],
+          "prevent_touch_input": true
+        }
+      }
+    ]
+  },
+  "db_wrn": {
+    "type": "image",
+    "texture": "textures/ui/infobulb_darkborder_small",
+    "controls": [
+      {
+        "hover@common.ct_hover": {
+          "$cthvtxt": "menu.show_coordinate.warning",
+          "$hvofs": [
+            7,
+            7
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$hvms": [
+            175,
+            "default"
+          ]
+        }
+      }
+    ],
+    "layer": 1000
+  },
+  "f3_icon": {
+    "type": "panel",
+    "controls": [
+      {
+        "db_on": {
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "dim_panel",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#visible"
+            }
+          ],
+          "type": "image",
+          "texture": "textures/ui/.texture_assets/.hud_images/db_on",
+          "size": "$ic_size"
+        }
+      },
+      {
+        "db_off": {
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "dim_panel",
+              "source_property_name": "(not (#toggle_state))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "type": "image",
+          "texture": "textures/ui/.texture_assets/.hud_images/db_off",
+          "size": "$ic_size"
+        }
+      }
+    ]
+  },
+  "inventory_hud_icon": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/.hud_images/ivh",
+    "size": "$ic_size"
+  },
+  "hotbar_selector_icon": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/.hud_images/hbs",
+    "size": "$ic_size"
+  },
+  "rgb_xp_icon": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/.hud_images/rxic",
+    "size": "$ic_size"
+  },
+  "ore_viz_icon": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/.hud_images/orviz_ic",
+    "size": "$ic_size"
+  },
+  "player_list_icon": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/.hud_images/plic",
+    "size": "$ic_size"
+  },
+  "ch_panel_up@t.i": {
+    "texture": "textures/ui/hb",
+    "size": [
+      "100%",
+      "fill"
+    ],
+    "controls": [
+      {
+        "image_panel": {
+          "type": "panel",
+          "size": [
+            "100%-6px",
+            "100%-6px"
+          ],
+          "clips_children": true,
+          "controls": [
+            {
+              "preview": {
+                "type": "image",
+                "texture": "textures/ui/.texture_assets/.hud_images/ch_prev",
+                "size": [
+                  444,
+                  150
+                ]
+              }
+            },
+            {
+              "ch_display_ic@crosshair.custom_crosshairs": {
+                "$ch_size": [
+                  20,
+                  20
+                ],
+                "$ig_df": false
+              }
+            },
+            {
+              "15@uvi_toggles.light_content_hud_toggle": {
+                "$toggle_view_binding_name": "rgb_ch",
+                "size": [
+                  16,
+                  16
+                ],
+                "$button_content": "menu.rgb_xp_icon",
+                "offset": [
+                  -1.5,
+                  1
+                ],
+                "anchor_from": "top_right",
+                "anchor_to": "top_right"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ch_panel_down@t.i": {
+    "texture": "textures/ui/hb",
+    "size": [
+      "100%",
+      22
+    ],
+    "controls": [
+      {
+        "cc_s@common.slider": {
+          "size": [
+            "100%-16px",
+            10
+          ],
+          "$slider_name": "cc_s",
+          "property_bag": {
+            "#slider_steps": 10,
+            "#slider_value": "$custom_crosshair_default_value"
+          },
+          "bindings": [
+            {
+              "binding_type": "global",
+              "binding_condition": "visible",
+              "binding_name": "#slider_steps",
+              "binding_name_override": "#slider_steps"
+            },
+            {
+              "binding_type": "global",
+              "binding_condition": "visible",
+              "binding_name": "#slider_value",
+              "binding_name_override": "#slider_value"
+            },
+            {
+              "binding_type": "none",
+              "binding_condition": "visible",
+              "binding_name": "#slider_enabled",
+              "binding_name_override": "#enabled"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "hb_panel_up@t.i": {
+    "texture": "textures/ui/hb",
+    "size": [
+      "100%",
+      "fill"
+    ],
+    "controls": [
+      {
+        "image_panel": {
+          "type": "panel",
+          "size": [
+            "100%-6px",
+            "100%-6px"
+          ],
+          "clips_children": true,
+          "controls": [
+            {
+              "preview": {
+                "type": "image",
+                "texture": "textures/ui/.texture_assets/.hud_images/hb_prev",
+                "size": [
+                  444,
+                  150
+                ]
+              }
+            },
+            {
+              "prvrv@hud.hotbar_slot_selected_image": {
+                "offset": [
+                  10,
+                  25
+                ],
+                "$slhb_size": [
+                  24,
+                  24
+                ]
+              }
+            },
+            {
+              "displ@chotbar.custom_hotbar": {}
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "hb_panel_down@t.i": {
+    "texture": "textures/ui/hb",
+    "size": [
+      "100%",
+      22
+    ],
+    "controls": [
+      {
+        "sh_c@common.slider": {
+          "size": [
+            "100%-16px",
+            10
+          ],
+          "$slider_name": "sh_c",
+          "property_bag": {
+            "#slider_steps": 20,
+            "#slider_value": "$custom_hotbar_selected_texture_default_value"
+          },
+          "bindings": [
+            {
+              "binding_type": "global",
+              "binding_condition": "visible",
+              "binding_name": "#slider_steps",
+              "binding_name_override": "#slider_steps"
+            },
+            {
+              "binding_type": "global",
+              "binding_condition": "visible",
+              "binding_name": "#slider_value",
+              "binding_name_override": "#slider_value"
+            },
+            {
+              "binding_type": "none",
+              "binding_condition": "visible",
+              "binding_name": "#slider_enabled",
+              "binding_name_override": "#enabled"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "hbi_panel_up@t.i": {
+    "texture": "textures/ui/hb",
+    "size": [
+      "100%",
+      "fill"
+    ],
+    "controls": [
+      {
+        "image_panel": {
+          "type": "panel",
+          "size": [
+            "100%-6px",
+            "100%-6px"
+          ],
+          "clips_children": true,
+          "controls": [
+            {
+              "preview": {
+                "type": "image",
+                "texture": "textures/ui/.texture_assets/.hud_images/hb_prev",
+                "size": [
+                  444,
+                  150
+                ]
+              }
+            },
+            {
+              "prvrv@hud.hotbar_slot_selected_image": {
+                "offset": [
+                  10,
+                  25
+                ],
+                "$slhb_size": [
+                  24,
+                  24
+                ]
+              }
+            },
+            {
+              "displ@chotbar.custom_hotbar": {}
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "hbi_panel_down@t.i": {
+    "texture": "textures/ui/hb",
+    "size": [
+      "100%",
+      22
+    ],
+    "controls": [
+      {
+        "shihb_c@common.slider": {
+          "size": [
+            "100%-16px",
+            10
+          ],
+          "$slider_name": "shihb_c",
+          "property_bag": {
+            "#slider_steps": 12,
+            "#slider_value": "$custom_hotbar_texture_default_value"
+          },
+          "bindings": [
+            {
+              "binding_type": "global",
+              "binding_condition": "visible",
+              "binding_name": "#slider_steps",
+              "binding_name_override": "#slider_steps"
+            },
+            {
+              "binding_type": "global",
+              "binding_condition": "visible",
+              "binding_name": "#slider_value",
+              "binding_name_override": "#slider_value"
+            },
+            {
+              "binding_type": "none",
+              "binding_condition": "visible",
+              "binding_name": "#slider_enabled",
+              "binding_name_override": "#enabled"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "gm_panel_up@t.i": {
+    "texture": "textures/ui/hb",
+    "size": [
+      "100%",
+      "fill"
+    ],
+    "controls": [
+      {
+        "image_panel": {
+          "type": "panel",
+          "size": [
+            "100%-6px",
+            "100%-6px"
+          ],
+          "clips_children": true,
+          "controls": [
+            {
+              "preview": {
+                "type": "image",
+                "texture": "textures/ui/.texture_assets/.hud_images/gm_prev",
+                "size": [
+                  444,
+                  150
+                ]
+              }
+            },
+            {
+              "11@gamma.gamma_panel": {
+                "layer": 8192
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "gm_panel_down@t.i": {
+    "texture": "textures/ui/hb",
+    "size": [
+      "100%",
+      22
+    ],
+    "controls": [
+      {
+        "g_op@common.slider": {
+          "size": [
+            "100%-16px",
+            10
+          ],
+          "$slider_name": "g_op",
+          "property_bag": {
+            "#slider_steps": 10,
+            "#slider_value": 0
+          },
+          "bindings": [
+            {
+              "binding_type": "global",
+              "binding_condition": "visible",
+              "binding_name": "#slider_steps",
+              "binding_name_override": "#slider_steps"
+            },
+            {
+              "binding_type": "global",
+              "binding_condition": "visible",
+              "binding_name": "#slider_value",
+              "binding_name_override": "#slider_value"
+            },
+            {
+              "binding_type": "none",
+              "binding_condition": "visible",
+              "binding_name": "#slider_enabled",
+              "binding_name_override": "#enabled"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "hotbar_buttons_group@uvi_toggles.light_text_hud_toggle": {
+    "$radio_toggle_group": true,
+    "$toggle_name": "hotbare_toggles",
+    "$toggle_group_default_selected": 0,
+    "size": [
+      16,
+      16
+    ]
+  },
+  "hotbar_1_tg@menu.hotbar_buttons_group": {
+    "$toggle_view_binding_name": "custom_hotbar_section",
+    "$toggle_group_forced_index": 0,
+    "$button_text": "1",
+    "$toggle_default_state": true
+  },
+  "hotbar_2_tg@menu.hotbar_buttons_group": {
+    "$toggle_view_binding_name": "custom_sh_section",
+    "$toggle_group_forced_index": 1,
+    "$button_text": "2"
+  },
+  "second_menu_panel@t.vsp": {
+    "controls": [
+      {
+        "1@uvi_toggles.menu_switch_toggle": {
+          "$switch_label": "menu.mute_chat.switch",
+          "$toggle_view_binding_name": "mute_chat",
+          "$toggle_default_state": "$hide_chat_default"
+        }
+      },
+      {
+        "12@uvi_toggles.menu_switch_toggle": {
+          "$switch_label": "menu.hide_item_enchant.switch",
+          "$toggle_view_binding_name": "hide_item_enchant",
+          "$toggle_default_state": "$hide_item_description_default"
+        }
+      },
+      {
+        "13@uvi_toggles.menu_switch_toggle": {
+          "$switch_label": "menu.hide_oscc.switch",
+          "$toggle_view_binding_name": "hide_oscc",
+          "$toggle_default_state": "$hide_oscc_default"
+        }
+      },
+      {
+        "14@uvi_toggles.menu_switch_toggle": {
+          "$switch_label": "menu.hide_vignette.switch",
+          "$toggle_view_binding_name": "hide_vignette",
+          "$toggle_default_state": "$hide_vignette_default"
+        }
+      }
+    ]
+  }
+}

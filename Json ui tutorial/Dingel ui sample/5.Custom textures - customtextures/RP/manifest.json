@@ -1,0 +1,24 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "JSON UI #5 Custom Textures",
+        "description": "JSON UI #5 Custom Textures",
+        "min_engine_version": [1, 19, 60],
+        "uuid": "1d36b39b-806c-46ba-bd6c-f04acd33dd51",
+        "version": [0, 0, 1]
+    },
+    "modules": [
+        {
+            "type": "resources",
+            "uuid": "3abb9925-40b0-4194-ad37-8342aae93c02",
+            "version": [0, 0, 1]
+        }
+    ],
+    "dependencies": [
+        {
+            "uuid": "440ac16a-a636-41da-89a4-64edbb06f4f1",
+            "version": [0, 0, 1]
+        }
+    ]
+}
+

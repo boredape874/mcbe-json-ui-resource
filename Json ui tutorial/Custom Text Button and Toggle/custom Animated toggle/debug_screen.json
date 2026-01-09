@@ -1,0 +1,36 @@
+{
+	"namespace": "debug_screen",
+	"debug_screen@common.base_screen": {
+		"$screen_content": "debug_screen.panelists"
+	},
+	"panelists@common.empty_panel": {
+		"controls": [
+			{
+				"switch@common_toggles.animated_toggle": {
+					"size": [
+						64,
+						32
+					],
+					"$toggle_view_binding_name": "Sw",
+					"$toggle_text": "Switch state",
+					"$toggle_type": "switch"
+				}
+			},
+			{
+				"button@common_toggles.animated_toggle": {
+					"offset": [
+						0,
+						32
+					],
+					"size": [
+						128,
+						32
+					],
+					"$toggle_view_binding_name": "Bt",
+					"$toggle_text": "Button state",
+					"$toggle_type": "button"
+				}
+			}
+		]
+	}
+}

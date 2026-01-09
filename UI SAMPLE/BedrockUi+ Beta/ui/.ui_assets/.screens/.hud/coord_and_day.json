@@ -1,0 +1,118 @@
+{
+  "namespace": "corday",
+  "posstack": {
+    "type": "stack_panel",
+    "size": [
+      "100%c",
+      "100%c"
+    ],
+    "orientation": "vertical",
+    "controls": [
+      {
+        "pos": {
+          "type": "label",
+          "text": "#text",
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "player_pos",
+              "source_property_name": "('§r' + #x_coord + ' ' + #y_coord + ' ' + #z_coord)",
+              "target_property_name": "#text"
+            }
+          ],
+          "shadow": true
+        }
+      },
+      {
+        "spd@t.p": {
+          "size": [
+            0,
+            40
+          ],
+          "bindings": [
+            {
+              "binding_name": "#show_survival_ui",
+              "binding_name_override": "#visible"
+            }
+          ]
+        }
+      }
+    ],
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "offset": [
+      -6,
+      -7.5
+    ]
+  },
+  "daystack": {
+    "type": "stack_panel",
+    "size": [
+      "100%c",
+      "100%c"
+    ],
+    "orientation": "vertical",
+    "controls": [
+      {
+        "dayyp": {
+          "type": "stack_panel",
+          "orientation": "horizontal",
+          "size": [
+            "100%c",
+            "100%c"
+          ],
+          "controls": [
+            {
+              "dayyt": {
+                "type": "label",
+                "text": "options.dev_overrideDateDay",
+                "shadow": true
+              }
+            },
+            {
+              "spc": {
+                "type": "label",
+                "text": " "
+              }
+            },
+            {
+              "dayy": {
+                "type": "label",
+                "text": "#text",
+                "shadow": true,
+                "bindings": [
+                  {
+                    "binding_type": "view",
+                    "source_control_name": "day_played",
+                    "source_property_name": "('§r' + #days_played)",
+                    "target_property_name": "#text"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "spd@t.p": {
+          "size": [
+            0,
+            40
+          ],
+          "bindings": [
+            {
+              "binding_name": "#show_survival_ui",
+              "binding_name_override": "#visible"
+            }
+          ]
+        }
+      }
+    ],
+    "anchor_from": "right_middle",
+    "anchor_to": "right_middle",
+    "offset": [
+      6,
+      1.5
+    ]
+  }
+}

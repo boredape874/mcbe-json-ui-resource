@@ -1,0 +1,95 @@
+{
+  "horse_label": {
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "inv_grid": {
+    "grid_item_template": "@horse.horse_cell_image"
+  },
+  "horse_panel/root_panel/common_panel": {
+    "$dialog_background": "horse.bg_texture",
+    "$show_close_button": false
+  },
+  "bg_texture": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/container/horse"
+  },
+  "horse_renderer/renderer_bg": {
+    "ignored": true
+  },
+  "inv_panel/inv_bg_panel": {
+    "ignored": true
+  },
+  "horse_cell_image@common.container_item": {
+    "$background_images": "chest.chest_cell"
+  },
+  "inv_panel": {
+    "offset": [
+      79,
+      16
+    ]
+  },
+  "horse_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "close@common.close_button_pl": {
+              "offset": [
+                102,
+                -72
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "equip_grid": {
+    "grid_item_template": "@horse.equip_container"
+  },
+  "equip_container@common.container_item": {
+    "$background_images": "common.custom_cell_image_panel",
+    "$custom_cell_texture": "textures/ui/Black"
+  },
+  "carpet_image": {
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "armor_image": {
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "saddle_image": {
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "bg_template": {
+    "type": "image",
+    "texture": "('textures/ui/.texture_assets/container/villager/'+$horse_name)",
+    "bindings": [
+      {
+        "binding_name": "#name_label"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(not((#name_label-$villager_name)=#name_label))",
+        "target_property_name": "#visible"
+      }
+    ]
+  }
+}

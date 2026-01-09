@@ -1,0 +1,52 @@
+{
+  "beacon_panel/root_panel/common_panel": {
+    "$dialog_background": "beacon.bg_texture",
+    "$show_close_button": false
+  },
+  "bg_texture": {
+    "texture": "textures/ui/.texture_assets/container/beacon",
+    "type": "image"
+  },
+  "beacon_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "close@common.close_button_pl": {
+              "offset": [
+                128,
+                -101
+              ],
+              "layer": 512
+            }
+          }
+        ]
+      }
+    ],
+    "$ql_offset": [
+      192,
+      -27.5
+    ]
+  },
+  "payment_panel/cancel_panel": {
+    "offset": [
+      74,
+      -1
+    ]
+  },
+  "payment_panel/confirm_panel": {
+    "offset": [
+      48,
+      -1
+    ]
+  },
+  "payment_panel/ingredient_item": {
+    "$background_images": "common.empty_panel",
+    "size": [
+      19,
+      19
+    ]
+  }
+}

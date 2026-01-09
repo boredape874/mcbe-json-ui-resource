@@ -1,0 +1,65 @@
+{
+  "title_label": {
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "arrow_icon": {
+    "texture": "textures/ui/Black"
+  },
+  "grindstone_panel/root_panel/common_panel": {
+    "$dialog_background": "grindstone.bg_texture",
+    "$show_close_button": false
+  },
+  "bg_texture": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/container/grindstone"
+  },
+  "grindstone_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "close@common.close_button_pl": {
+              "offset": [
+                102,
+                -72
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "top_half_panel/title_label": {
+    "offset": [
+      4,
+      -4
+    ]
+  },
+  "grindstone_item_slot/container_item": {
+    "$background_images": "common.empty_panel"
+  },
+  "top_half_panel/grindstone_slots_panel": {
+    "offset": [
+      13,
+      -1.5
+    ]
+  },
+  "grindstone_slots_panel/yields/cross_out_icon": {
+    "offset": [
+      8,
+      0
+    ]
+  },
+  "grindstone_middle_panel": {
+    "offset": [
+      -8,
+      -4.5
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "JSON UI #2",
+        "description": "JSON UI Stack Panels",
+        "uuid": "4ededc18-6c4f-4c3d-9649-db6199e6e1c9",
+        "version": [0, 0, 1],
+        "min_engine_version": [1, 20, 0]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "b3e30b89-a3f0-4ef2-9ab9-0cafb4e8d2f2",
+            "version": [1, 0, 0]
+        },
+        {
+            "type": "script",
+            "uuid": "db7397bd-a1a5-4f48-933c-e88d1af1f1fe",
+            "entry": "scripts/main.js",
+            "version": [1, 0, 0]
+        }
+    ],
+    "dependencies": [
+        { "module_name": "@minecraft/server", "version": "1.6.0" },
+        { "module_name": "@minecraft/server-ui", "version": "1.1.0" }
+    ],
+    "metadata": {
+        "url": "https://youtu.be/CWm-KU5ALOQ"
+    }
+}

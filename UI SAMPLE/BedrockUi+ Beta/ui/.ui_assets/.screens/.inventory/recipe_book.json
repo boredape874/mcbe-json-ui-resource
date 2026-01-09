@@ -1,0 +1,629 @@
+{
+  "namespace": "recipe_book",
+  "main_panel@t.p": {
+    "type": "panel",
+    "controls": [
+      {
+        "player_inventory@crafting.player_inventory": {}
+      },
+      {
+        "recipe_root@recipe_book.recipe_book_root": {}
+      }
+    ]
+  },
+  "recipe_book_root@t.vsp": {
+    "$ach": "right_middle",
+    "size": [
+      "30%",
+      "100%"
+    ],
+    "offset": [
+      -3.5,
+      0
+    ],
+    "controls": [
+      {
+        "paddup@t.p": {
+          "$ach": "center",
+          "size": [
+            0,
+            2
+          ]
+        }
+      },
+      {
+        "search_and_filter_panel@t.hsp": {
+          "size": [
+            "100%",
+            16
+          ],
+          "controls": [
+            {
+              "text_edit_pnl@t.p": {
+                "size": [
+                  70,
+                  "100%"
+                ],
+                "$ach": "center",
+                "controls": [
+                  {
+                    "text_edit_control@common.text_edit_box": {
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "property_bag": {
+                        "#property_field": "#item_name"
+                      },
+                      "max_length": 30,
+                      "$text_edit_binding_name": "#text_box_item_name",
+                      "$text_edit_box_label_size": [
+                        "default",
+                        10
+                      ],
+                      "$text_edit_box_label_offset": [
+                        10,
+                        0
+                      ],
+                      "$text_edit_box_hovered_button_id": "button.search_bar_hovered",
+                      "$text_edit_box_clear_to_button_id": "button.search_bar_clear",
+                      "$text_edit_box_selected_to_button_id": "button.search_bar_selected",
+                      "$text_edit_box_deselected_to_button_id": "button.search_bar_deselected",
+                      "$text_clear_button_enabled": true,
+                      "$text_clear_button_size": [
+                        15,
+                        15
+                      ],
+                      "$text_clear_button_offset": [
+                        2,
+                        0
+                      ],
+                      "$magnifying_glass_enabled": true,
+                      "$magnifying_glass_size": [
+                        8,
+                        8
+                      ],
+                      "$magnifying_glass_offset": [
+                        0,
+                        -0.5
+                      ],
+                      "focus_wrap_enabled": false,
+                      "$focus_id": "recipe_search_bar",
+                      "$focus_override_right": "craftable_toggle",
+                      "$focus_override_up": "construction_tab",
+                      "$text_background_hover": "recipe_book.black_bg",
+                      "$text_background_default": "recipe_book.black_bg"
+                    }
+                  }
+                ],
+                "bindings": [
+                  {
+                    "binding_name": "#is_left_tab_search",
+                    "binding_name_override": "#visible"
+                  }
+                ]
+              }
+            },
+            {
+              "padding_1w": {
+                "type": "panel",
+                "size": [
+                  1,
+                  0
+                ],
+                "bindings": [
+                  {
+                    "binding_name": "#is_left_tab_search",
+                    "binding_name_override": "#visible"
+                  }
+                ]
+              }
+            },
+            {
+              "text_tab_pnl@t.i": {
+                "size": [
+                  "fill",
+                  "100%"
+                ],
+                "$ach": "center",
+                "controls": [
+                  {
+                    "creative_label": {
+                      "type": "label",
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "text_alignment": "center",
+                      "layer": 20,
+                      "text": "#tab_label_text",
+                      "bindings": [
+                        {
+                          "binding_name": "#tab_label_text"
+                        }
+                      ],
+                      "color": [
+                        1.0,
+                        1.0,
+                        1.0
+                      ]
+                    }
+                  }
+                ],
+                "texture": "textures/ui/bl_bt",
+                "layer": 1
+              }
+            },
+            {
+              "padding_1": {
+                "type": "panel",
+                "size": [
+                  1,
+                  0
+                ],
+                "bindings": [
+                  {
+                    "binding_name": "#is_left_tab_search",
+                    "binding_name_override": "#visible"
+                  }
+                ]
+              }
+            },
+            {
+              "filtepr@t.p": {
+                "$ach": "center",
+                "size": [
+                  31,
+                  "100%"
+                ],
+                "controls": [
+                  {
+                    "filter@t.p": {
+                      "$ach": "center",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "controls": [
+                        {
+                          "filter_toggle@common_toggles.light_text_toggle": {
+                            "size": [
+                              31,
+                              16
+                            ],
+                            "$default_texture": "textures/ui/.texture_assets/.recipe_book/filter_off",
+                            "$hover_texture": "textures/ui/.texture_assets/.recipe_book/filter_on",
+                            "$pressed_texture": "textures/ui/.texture_assets/.recipe_book/filter_off",
+                            "$pressed_no_hover_texture": "textures/ui/.texture_assets/.recipe_book/filter_on",
+                            "$unchecked_locked_texture": "textures/ui/bl_bt",
+                            "$checked_locked_texture": "textures/ui/bl_bt",
+                            "$toggle_name": "toggle.enableFiltering",
+                            "$toggle_binding_type": "global",
+                            "$toggle_state_binding_name": "#filtering_enabled",
+                            "$button_mappings": [
+                              {
+                                "to_button_id": "button.filter_toggle_hovered",
+                                "mapping_type": "pressed"
+                              },
+                              {
+                                "from_button_id": "button.menu_select",
+                                "to_button_id": "button.menu_select",
+                                "mapping_type": "pressed"
+                              },
+                              {
+                                "from_button_id": "button.menu_ok",
+                                "to_button_id": "button.menu_ok",
+                                "mapping_type": "focused"
+                              },
+                              {
+                                "from_button_id": "button.controller_back",
+                                "to_button_id": "button.controller_back",
+                                "mapping_type": "focused",
+                                "ignored": "(not $is_ps4)"
+                              },
+                              {
+                                "ignored": "(not $enable_directional_toggling)",
+                                "from_button_id": "button.menu_left",
+                                "to_button_id": "$toggle_off_button",
+                                "mapping_type": "pressed",
+                                "input_mode_condition": "gamepad_and_not_gaze"
+                              },
+                              {
+                                "ignored": "(not $enable_directional_toggling)",
+                                "from_button_id": "button.menu_right",
+                                "to_button_id": "$toggle_on_button",
+                                "mapping_type": "pressed",
+                                "input_mode_condition": "gamepad_and_not_gaze"
+                              }
+                            ],
+                            "$focus_override_left": "recipe_search_bar",
+                            "$focus_id": "craftable_toggle",
+                            "$button_text": ""
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "bindings": [
+                  {
+                    "binding_name": "#is_creative_mode",
+                    "binding_name_override": "#creative_mode"
+                  },
+                  {
+                    "binding_name": "#is_left_tab_search",
+                    "binding_name_override": "#left_tab"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(#left_tab and (not #creative_mode))",
+                    "target_property_name": "#visible"
+                  }
+                ]
+              }
+            }
+          ],
+          "$ach": "center"
+        }
+      },
+      {
+        "padd@t.p": {
+          "$ach": "center",
+          "size": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "recipe_book_scroll_panel@common.not_touch_scrolling_panel": {
+          "$scrolling_content": "crafting.scroll_grid_panel",
+          "$collection_name": "recipe_book",
+          "size": [
+            "100%",
+            "fill"
+          ],
+          "$scroll_bar_left_padding_size": [
+            0,
+            0
+          ],
+          "$scroll_bar_right_padding_size": [
+            0,
+            0
+          ],
+          "$scroll_background_image_control": "recipe_book.grid_bg",
+          "$scroll_gutter_texture": "",
+          "$scroll_box_texture": "textures/ui/bl_bt"
+        }
+      },
+      {
+        "padqd@t.p": {
+          "$ach": "center",
+          "size": [
+            0,
+            1
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "recipe_inv",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "inv@t.i": {
+          "$ach": "center",
+          "size": [
+            "100%",
+            72
+          ],
+          "controls": [
+            {
+              "staxk@t.vsp": {
+                "$ach": "center",
+                "size": [
+                  162,
+                  "100%"
+                ],
+                "controls": [
+                  {
+                    "inventory_grid": {
+                      "type": "grid",
+                      "size": [
+                        162,
+                        54
+                      ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "grid_dimensions": [
+                        9,
+                        3
+                      ],
+                      "grid_item_template": "common.grid_item_for_inventory",
+                      "collection_name": "inventory_items",
+                      "$background_images": "recipe_book.inv_bg"
+                    }
+                  },
+                  {
+                    "hotbar_grid_template": {
+                      "type": "grid",
+                      "size": [
+                        162,
+                        18
+                      ],
+                      "grid_dimensions": [
+                        9,
+                        1
+                      ],
+                      "grid_item_template": "common.grid_item_for_hotbar",
+                      "collection_name": "hotbar_items",
+                      "$background_images": "recipe_book.hb_bg"
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "texture": "textures/ui/black_ovr",
+          "layer": 1,
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "recipe_inv",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#visible"
+            }
+          ],
+          "alpha": 0.4
+        }
+      },
+      {
+        "padqud@t.p": {
+          "$ach": "center",
+          "size": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "nav_toggles@t.hsp": {
+          "$ach": "center",
+          "size": [
+            "100%",
+            20
+          ],
+          "controls": [
+            {
+              "invtog@common_toggles.light_content_toggle": {
+                "size": [
+                  20,
+                  "100%"
+                ],
+                "$button_content": "recipe_book.show_inv_ic",
+                "$default_texture": "textures/ui/bl_bt",
+                "$hover_texture": "textures/ui/bl_bt",
+                "$pressed_texture": "textures/ui/bl_bt",
+                "$pressed_no_hover_texture": "textures/ui/bl_bt",
+                "$toggle_view_binding_name": "recipe_inv"
+              }
+            },
+            {
+              "sshpad3sd@t.p": {
+                "$ach": "center",
+                "size": [
+                  1,
+                  0
+                ]
+              }
+            },
+            {
+              "tab_toggle_construction@recipe_book.tab_toggle_construction": {}
+            },
+            {
+              "padd@t.p": {
+                "$ach": "center",
+                "size": [
+                  1,
+                  0
+                ]
+              }
+            },
+            {
+              "tab_toggle_equipment@recipe_book.tab_toggle_equipment": {}
+            },
+            {
+              "padd1@t.p": {
+                "$ach": "center",
+                "size": [
+                  1,
+                  0
+                ]
+              }
+            },
+            {
+              "tab_toggle_items@recipe_book.tab_toggle_items": {}
+            },
+            {
+              "padd2@t.p": {
+                "$ach": "center",
+                "size": [
+                  1,
+                  0
+                ]
+              }
+            },
+            {
+              "tab_toggle_nature@recipe_book.tab_toggle_nature": {}
+            },
+            {
+              "padd3@t.p": {
+                "$ach": "center",
+                "size": [
+                  1,
+                  0
+                ]
+              }
+            },
+            {
+              "search_tab_holder": {
+                "type": "panel",
+                "size": [
+                  "fill",
+                  "100%"
+                ],
+                "controls": [
+                  {
+                    "tab_toggle_search_end_creative@recipe_book.tab_toggle_search": {
+                      "$focus_override_right": "creative_layout_toggle",
+                      "bindings": [
+                        {
+                          "binding_type": "global",
+                          "binding_name": "#is_creative_and_recipe_book_layout",
+                          "binding_name_override": "#visible"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "tab_toggle_search_creative@recipe_book.tab_toggle_search": {
+                      "$is_right_most_tab": false,
+                      "$focus_override_right": "creative_layout_toggle",
+                      "bindings": [
+                        {
+                          "binding_type": "global",
+                          "binding_name": "#is_creative_and_creative_layout",
+                          "binding_name_override": "#visible"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "tab_toggle_search_end_survival@recipe_book.tab_toggle_search": {
+                      "$focus_override_right": "recipe_book_layout_toggle",
+                      "bindings": [
+                        {
+                          "binding_type": "global",
+                          "binding_name": "(not #is_creative_mode)",
+                          "binding_name_override": "#visible"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "padqdwd@t.p": {
+          "$ach": "center",
+          "size": [
+            0,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  "black_bg@t.i": {
+    "$ach": "center",
+    "texture": "textures/ui/bl_bt"
+  },
+  "grid_bg@t.i": {
+    "$ach": "center",
+    "texture": "textures/ui/black_ovr",
+    "alpha": 0.4
+  },
+  "show_inv_ic@t.i": {
+    "texture": "textures/ui/inventory_icon",
+    "size": [
+      21,
+      21
+    ]
+  },
+  "inv_bg@t.i": {
+    "$ach": "center",
+    "texture": "textures/ui/.texture_assets/.recipe_book/inv_cell"
+  },
+  "hb_bg@t.i": {
+    "$ach": "center",
+    "texture": "textures/ui/.texture_assets/.recipe_book/hb_cell"
+  },
+  "tab_toggle_construction@recipe_book.template_toggle": {
+    "$focus_id": "construction_tab",
+    "$focus_override_right": "equipment_tab",
+    "$focus_override_up": "FOCUS_OVERRIDE_STOP",
+    "$is_left_most_tab": true,
+    "$button_content": "crafting.construction_icon",
+    "$toggle_view_binding_name": "construction_tab_toggle",
+    "$toggle_binding_type": "global",
+    "$toggle_group_forced_index": "$construction_index",
+    "$toggle_state_binding_name": "#is_left_tab_construct"
+  },
+  "tab_toggle_equipment@recipe_book.template_toggle": {
+    "$focus_id": "equipment_tab",
+    "$focus_override_left": "construction_tab",
+    "$focus_override_right": "items_tab",
+    "$focus_override_up": "FOCUS_OVERRIDE_STOP",
+    "$button_content": "crafting.equipment_icon",
+    "$toggle_view_binding_name": "equipment_tab_toggle",
+    "$toggle_binding_type": "global",
+    "$toggle_group_forced_index": "$equipment_index",
+    "$toggle_state_binding_name": "#is_left_tab_equipment"
+  },
+  "tab_toggle_items@recipe_book.template_toggle": {
+    "$focus_id": "items_tab",
+    "$focus_override_left": "equipment_tab",
+    "$focus_override_right": "nature_tab",
+    "$focus_override_up": "FOCUS_OVERRIDE_STOP",
+    "$button_content": "crafting.miscellaneous_icon",
+    "$toggle_view_binding_name": "items_tab_toggle",
+    "$toggle_binding_type": "global",
+    "$toggle_group_forced_index": "$items_index",
+    "$toggle_state_binding_name": "#is_left_tab_items"
+  },
+  "tab_toggle_nature@recipe_book.template_toggle": {
+    "$focus_id": "nature_tab",
+    "$focus_override_left": "items_tab",
+    "$focus_override_right": "search_tab",
+    "$focus_override_up": "FOCUS_OVERRIDE_STOP",
+    "$button_content": "crafting.nature_icon",
+    "$toggle_view_binding_name": "nature_tab_toggle",
+    "$toggle_binding_type": "global",
+    "$toggle_group_forced_index": "$nature_index",
+    "$toggle_state_binding_name": "#is_left_tab_nature"
+  },
+  "tab_toggle_search@recipe_book.template_toggle": {
+    "$focus_id": "search_tab",
+    "$focus_override_left": "nature_tab",
+    "$focus_override_up": "FOCUS_OVERRIDE_STOP",
+    "$button_content": "crafting.search_icon",
+    "$toggle_view_binding_name": "search_tab_toggle",
+    "$toggle_binding_type": "global",
+    "$toggle_group_forced_index": "$search_index",
+    "$toggle_state_binding_name": "#is_left_tab_search",
+    "size": [
+      "100%",
+      "100%"
+    ]
+  },
+  "template_tab@common_toggles.light_content_toggle": {
+    "$default_texture": "textures/ui/bl_bt",
+    "$hover_texture": "textures/ui/bl_bt",
+    "$pressed_texture": "textures/ui/bl_bt",
+    "$pressed_no_hover_texture": "textures/ui/bl_bt",
+    "size": [
+      22,
+      "100%"
+    ]
+  },
+  "template_toggle@recipe_book.template_tab": {
+    "$allow_controller_back_button_mapping": "$is_ps4",
+    "$toggle_focus_enabled": false,
+    "$toggle_group_default_selected": "$construction_index",
+    "$toggle_name": "navigation_tab"
+  }
+}

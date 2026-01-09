@@ -1,0 +1,75 @@
+// In the recent update (when the new skins were added), two new types of elements have been added.
+// "type": "image_cycler"
+// "type": "label_cycler"
+
+// The Role of these types is they cycle between elements.
+// These are the properties that can be added to them:
+// "images": [] contains the images for the type image_cycler
+
+// "text_labels": [] container the labels for the label_cycler
+
+// "target_cycler_to_compare": "" make two cyclers run with each other.
+
+// They can be run by [ or ] buttons in your keyboard or a button with id: button.cast_subpage_left or button.cast_subpage_right. 
+
+
+{
+    "start_screen_content": {
+        "modifications": [
+            {
+                "array_name": "controls",
+                "operation": "insert_front",
+                "value": [
+                    {
+                        "my_text_cycler@common.common_cycler": {
+                            "size": [
+                                50,
+                                50
+                            ],
+                            "anchor_from": "top_left",
+                            "anchor_to": "top_left",
+                            "offset": [
+                                10,
+                                60
+                            ],
+                            "type": "label_cycler",
+                            "text_labels": "$text_cycler_labels",
+                            "$text_cycler_labels": [
+                                "achievements_icon",
+                                "black_image",
+                                "title_logo"
+                            ]
+                        }
+                    },
+                    {
+                        "my_image_cycler@common.common_cycler": {
+                            "type": "image_cycler",
+                            "images": [
+                                {
+                                    "texture_path": "textures/ui/achievements"
+                                },
+                                {
+                                    "texture_path": "textures/ui/Black"
+                                },
+                                {
+                                    "texture_path": "textures/ui/title"
+                                }
+                            ],
+                            "target_cycler_to_compare": "my_text_cycler",
+                            "size": [
+                                50,
+                                50
+                            ],
+                            "anchor_from": "top_left",
+                            "anchor_to": "top_left",
+                            "offset": [
+                                10,
+                                80
+                            ]
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}

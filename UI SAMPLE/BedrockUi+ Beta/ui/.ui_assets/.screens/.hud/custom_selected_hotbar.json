@@ -1,0 +1,460 @@
+{
+  "namespace": "cshotbar",
+  "custom_selected_hotbar": {
+    "type": "panel",
+    "controls": [
+      {
+        "default": {
+          "type": "image",
+          "texture": "textures/ui/selected_hotbar_slot",
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "sh_c",
+              "source_property_name": "(#slider_value = 0)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "size": "$slhb_size"
+        }
+      },
+      {
+        "hs1img": {
+          "type": "panel",
+          "controls": [
+            {
+              "texture": {
+                "type": "image",
+                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)",
+                "size": "$slhb_size"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "sh_c",
+              "source_property_name": "(#slider_value = $hs)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$hs": 1
+        }
+      },
+      {
+        "hs2img": {
+          "type": "panel",
+          "controls": [
+            {
+              "texture": {
+                "type": "image",
+                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)",
+                "size": "$slhb_size"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "sh_c",
+              "source_property_name": "(#slider_value = $hs)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$hs": 2
+        }
+      },
+      {
+        "hs3img": {
+          "type": "panel",
+          "controls": [
+            {
+              "texture": {
+                "type": "image",
+                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)",
+                "size": "$slhb_size"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "sh_c",
+              "source_property_name": "(#slider_value = $hs)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$hs": 3
+        }
+      },
+      {
+        "hs4img": {
+          "type": "panel",
+          "controls": [
+            {
+              "texture": {
+                "type": "image",
+                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)",
+                "size": "$slhb_size"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "sh_c",
+              "source_property_name": "(#slider_value = $hs)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$hs": 4
+        }
+      },
+      {
+        "hs5img": {
+          "type": "panel",
+          "controls": [
+            {
+              "texture": {
+                "type": "image",
+                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)",
+                "size": "$slhb_size"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "sh_c",
+              "source_property_name": "(#slider_value = $hs)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$hs": 5
+        }
+      },
+      {
+        "hs6img": {
+          "type": "panel",
+          "controls": [
+            {
+              "texture": {
+                "type": "image",
+                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)",
+                "size": "$slhb_size"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "sh_c",
+              "source_property_name": "(#slider_value = $hs)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$hs": 6
+        }
+      },
+      {
+        "hs7img": {
+          "type": "panel",
+          "controls": [
+            {
+              "texture": {
+                "type": "image",
+                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)",
+                "size": "$slhb_size"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "sh_c",
+              "source_property_name": "(#slider_value = $hs)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$hs": 7
+        }
+      },
+      {
+        "hs8img": {
+          "type": "panel",
+          "controls": [
+            {
+              "texture": {
+                "type": "image",
+                "size": "$slhb_size",
+                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "sh_c",
+              "source_property_name": "(#slider_value = $hs)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$hs": 8
+        }
+      },
+      {
+        "hs9img": {
+          "type": "panel",
+          "controls": [
+            {
+              "texture": {
+                "type": "image",
+                "size": "$slhb_size",
+                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "sh_c",
+              "source_property_name": "(#slider_value = $hs)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$hs": 9
+        }
+      },
+      {
+        "hs10img": {
+          "type": "panel",
+          "controls": [
+            {
+              "texture": {
+                "type": "image",
+                "size": "$slhb_size",
+                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "sh_c",
+              "source_property_name": "(#slider_value = $hs)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$hs": 10
+        }
+      },
+      {
+        "hs11img": {
+          "type": "panel",
+          "controls": [
+            {
+              "texture": {
+                "type": "image",
+                "size": "$slhb_size",
+                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "sh_c",
+              "source_property_name": "(#slider_value = $hs)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$hs": 11
+        }
+      },
+      {
+        "hs12img": {
+          "type": "panel",
+          "controls": [
+            {
+              "texture": {
+                "type": "image",
+                "size": "$slhb_size",
+                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "sh_c",
+              "source_property_name": "(#slider_value = $hs)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$hs": 12
+        }
+      },
+      {
+        "hs13img": {
+          "type": "panel",
+          "controls": [
+            {
+              "texture": {
+                "type": "image",
+                "size": "$slhb_size",
+                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "sh_c",
+              "source_property_name": "(#slider_value = $hs)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$hs": 13
+        }
+      },
+      {
+        "hs14img": {
+          "type": "panel",
+          "controls": [
+            {
+              "texture": {
+                "type": "image",
+                "size": "$slhb_size",
+                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "sh_c",
+              "source_property_name": "(#slider_value = $hs)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$hs": 14
+        }
+      },
+      {
+        "hs15img": {
+          "type": "panel",
+          "controls": [
+            {
+              "texture": {
+                "type": "image",
+                "size": "$slhb_size",
+                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "sh_c",
+              "source_property_name": "(#slider_value = $hs)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$hs": 15
+        }
+      },
+      {
+        "hs16img": {
+          "type": "panel",
+          "controls": [
+            {
+              "texture": {
+                "type": "image",
+                "size": "$slhb_size",
+                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "sh_c",
+              "source_property_name": "(#slider_value = $hs)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$hs": 16
+        }
+      },
+      {
+        "hs16img17": {
+          "type": "panel",
+          "controls": [
+            {
+              "texture": {
+                "type": "image",
+                "size": "$slhb_size",
+                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "sh_c",
+              "source_property_name": "(#slider_value = $hs)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$hs": 17
+        }
+      },
+      {
+        "hs18img": {
+          "type": "panel",
+          "controls": [
+            {
+              "texture": {
+                "type": "image",
+                "size": "$slhb_size",
+                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "sh_c",
+              "source_property_name": "(#slider_value = $hs)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$hs": 18
+        }
+      },
+      {
+        "hs19img": {
+          "type": "panel",
+          "controls": [
+            {
+              "texture": {
+                "type": "image",
+                "size": "$slhb_size",
+                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "sh_c",
+              "source_property_name": "(#slider_value = $hs)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$hs": 19
+        }
+      }
+    ]
+  }
+}

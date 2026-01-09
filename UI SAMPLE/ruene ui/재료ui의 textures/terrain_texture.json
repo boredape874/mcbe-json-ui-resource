@@ -1,0 +1,622 @@
+{
+	"resource_pack_name": "tut",
+	"texture_name": "atlas.terrain",
+	"padding": 8,
+	"num_mip_levels": 4,
+	"texture_data": {
+		"jukebox": {
+			"textures": "textures/blocks/jukebox"
+		},
+		"gilded_altar": {
+			"textures": "textures/blocks/gilded_altar"
+		},
+		"chaos_altar": {
+			"textures": "textures/blocks/chaos_altar"
+		},
+		"chaos_altar_remover": {
+			"textures": "textures/blocks/chaos_altar"
+		},
+		"empty": {
+			"textures": "textures/blocks/empty"
+		},
+		"adamant_ore_block": {
+			"textures": "textures/blocks/ore_blocks/adamant_ore_block"
+		},
+		"deepslate_adamant_ore_block": {
+			"textures": "textures/blocks/ore_blocks/deepslate_adamant_ore_block"
+		},
+		"nether_adamant_ore_block": {
+			"textures": "textures/blocks/ore_blocks/nether_adamant_ore_block"
+		},
+		"end_adamant_ore_block": {
+			"textures": "textures/blocks/ore_blocks/end_adamant_ore_block"
+		},
+		"copper_ore_block": {
+			"textures": "textures/blocks/ore_blocks/copper_ore_block"
+		},
+		"deepslate_copper_ore_block": {
+			"textures": "textures/blocks/ore_blocks/deepslate_copper_ore_block"
+		},
+		"nether_copper_ore_block": {
+			"textures": "textures/blocks/ore_blocks/nether_copper_ore_block"
+		},
+		"end_copper_ore_block": {
+			"textures": "textures/blocks/ore_blocks/end_copper_ore_block"
+		},
+		"iron_ore_block": {
+			"textures": "textures/blocks/ore_blocks/iron_ore_block"
+		},
+		"deepslate_iron_ore_block": {
+			"textures": "textures/blocks/ore_blocks/deepslate_iron_ore_block"
+		},
+		"nether_iron_ore_block": {
+			"textures": "textures/blocks/ore_blocks/nether_iron_ore_block"
+		},
+		"end_iron_ore_block": {
+			"textures": "textures/blocks/ore_blocks/end_iron_ore_block"
+		},
+		"mithril_ore_block": {
+			"textures": "textures/blocks/ore_blocks/mithril_ore_block"
+		},
+		"deepslate_mithril_ore_block": {
+			"textures": "textures/blocks/ore_blocks/deepslate_mithril_ore_block"
+		},
+		"nether_mithril_ore_block": {
+			"textures": "textures/blocks/ore_blocks/nether_mithril_ore_block"
+		},
+		"end_mithril_ore_block": {
+			"textures": "textures/blocks/ore_blocks/end_mithril_ore_block"
+		},
+		"rune_ore_block": {
+			"textures": "textures/blocks/ore_blocks/rune_ore_block"
+		},
+		"deepslate_rune_ore_block": {
+			"textures": "textures/blocks/ore_blocks/deepslate_rune_ore_block"
+		},
+		"nether_rune_ore_block": {
+			"textures": "textures/blocks/ore_blocks/nether_rune_ore_block"
+		},
+		"end_rune_ore_block": {
+			"textures": "textures/blocks/ore_blocks/end_rune_ore_block"
+		},
+		"adamant_block": {
+			"textures": "textures/blocks/ore_blocks/adamant_block"
+		},
+		"black_block": {
+			"textures": "textures/blocks/ore_blocks/black_block"
+		},
+		"block_of_adamant_ore": {
+			"textures": "textures/blocks/ore_blocks/block_of_adamant_ore"
+		},
+		"raw_iron_block": {
+			"textures": "textures/blocks/ore_blocks/block_of_iron_ore"
+		},
+		"block_of_mithril_ore": {
+			"textures": "textures/blocks/ore_blocks/block_of_mithril_ore"
+		},
+		"block_of_rune_ore": {
+			"textures": "textures/blocks/ore_blocks/block_of_rune_ore"
+		},
+		"coal_ore_block": {
+			"textures": "textures/blocks/ore_blocks/coal_ore_block"
+		},
+		"deepslate_coal_ore_block": {
+			"textures": "textures/blocks/ore_blocks/deepslate_coal_ore_block"
+		},
+		"deepslate_gold_ore_block": {
+			"textures": "textures/blocks/ore_blocks/deepslate_gold_ore_block"
+		},
+		"deepslate_redstone_ore_block": {
+			"textures": "textures/blocks/ore_blocks/deepslate_redstone_ore_block"
+		},
+		"end_coal_ore_block": {
+			"textures": "textures/blocks/ore_blocks/end_coal_ore_block"
+		},
+		"end_gold_ore_block": {
+			"textures": "textures/blocks/ore_blocks/end_gold_ore_block"
+		},
+		"end_redstone_ore_block": {
+			"textures": "textures/blocks/ore_blocks/end_redstone_ore_block"
+		},
+		"gold_ore_block": {
+			"textures": "textures/blocks/ore_blocks/gold_ore_block"
+		},
+		"iron_block": {
+			"textures": "textures/blocks/ore_blocks/iron_block"
+		},
+		"mithril_block": {
+			"textures": "textures/blocks/ore_blocks/mithril_block"
+		},
+		"nether_coal_ore_block": {
+			"textures": "textures/blocks/ore_blocks/nether_coal_ore_block"
+		},
+		"nether_gold_ore_block": {
+			"textures": "textures/blocks/ore_blocks/nether_gold_ore_block"
+		},
+		"nether_redstone_ore_block": {
+			"textures": "textures/blocks/ore_blocks/nether_redstone_ore_block"
+		},
+		"redstone_ore_block": {
+			"textures": "textures/blocks/ore_blocks/redstone_ore_block"
+		},
+		"rune_block": {
+			"textures": "textures/blocks/ore_blocks/rune_block"
+		},
+		"steel_block": {
+			"textures": "textures/blocks/ore_blocks/steel_block"
+		},
+		"opal_block": {
+			"textures": "textures/blocks/ore_blocks/opal_block"
+		},
+		"jade_block": {
+			"textures": "textures/blocks/ore_blocks/jade_block"
+		},
+		"ruby_block": {
+			"textures": "textures/blocks/ore_blocks/ruby_block"
+		},
+		"sapphire_block": {
+			"textures": "textures/blocks/ore_blocks/sapphire_block"
+		},
+		"emerald_block": {
+			"textures": "textures/blocks/ore_blocks/emerald_block"
+		},
+		"diamond_block": {
+			"textures": "textures/blocks/ore_blocks/diamond_block"
+		},
+		"red_topaz_block": {
+			"textures": "textures/blocks/ore_blocks/red_topaz_block"
+		},
+		"nether_lapis_lazuli_ore_block": {
+			"textures": "textures/blocks/ore_blocks/nether_lapis_lazuli_ore_block"
+		},
+		"end_lapis_lazuli_ore_block": {
+			"textures": "textures/blocks/ore_blocks/end_lapis_lazuli_ore_block"
+		},
+		"deepslate_lapis_lazuli_ore_block": {
+			"textures": "textures/blocks/ore_blocks/deepslate_lapis_lazuli_ore_block"
+		},
+		"lapis_lazuli_ore_block": {
+			"textures": "textures/blocks/ore_blocks/lapis_lazuli_ore_block"
+		},
+		"nether_gemstone_ore_block": {
+			"textures": "textures/blocks/ore_blocks/nether_gemstone_ore_block"
+		},
+		"end_gemstone_ore_block": {
+			"textures": "textures/blocks/ore_blocks/end_gemstone_ore_block"
+		},
+		"deepslate_gemstone_ore_block": {
+			"textures": "textures/blocks/ore_blocks/deepslate_gemstone_ore_block"
+		},
+		"gemstone_ore_block": {
+			"textures": "textures/blocks/ore_blocks/gemstone_ore_block"
+		},
+		"witch_head_block": {
+			"textures": "textures/blocks/mob_heads/witch_head_block"
+		},
+		"panda_head_block": {
+			"textures": "textures/blocks/mob_heads/panda_head_block"
+		},
+		"panda_head_brown_block": {
+			"textures": "textures/blocks/mob_heads/panda_head_brown_block"
+		},
+		"llama_head_white_block": {
+			"textures": "textures/blocks/mob_heads/llama_head_white_block"
+		},
+		"llama_head_cream_block": {
+			"textures": "textures/blocks/mob_heads/llama_head_cream_block"
+		},
+		"llama_head_brown_block": {
+			"textures": "textures/blocks/mob_heads/llama_head_brown_block"
+		},
+		"llama_head_gray_block": {
+			"textures": "textures/blocks/mob_heads/llama_head_gray_block"
+		},
+		"koala_head_block": {
+			"textures": "textures/blocks/mob_heads/koala_head_block"
+		},
+		"arxance_head_block": {
+			"textures": "textures/blocks/mob_heads/arxance_head_block"
+		},
+		//farming
+		"reveril_0": {
+			"textures": "textures/blocks/farming/reveril_0"
+		},
+		"reveril_1": {
+			"textures": "textures/blocks/farming/reveril_1"
+		},
+		"reveril_2": {
+			"textures": "textures/blocks/farming/reveril_2"
+		},
+		"reveril_3": {
+			"textures": "textures/blocks/farming/reveril_3"
+		},
+		"bubblo_0": {
+			"textures": "textures/blocks/farming/bubblo_0"
+		},
+		"bubblo_1": {
+			"textures": "textures/blocks/farming/bubblo_1"
+		},
+		"bubblo_2": {
+			"textures": "textures/blocks/farming/bubblo_2"
+		},
+		"bubblo_3": {
+			"textures": "textures/blocks/farming/bubblo_3"
+		},
+		"telerit_0": {
+			"textures": "textures/blocks/farming/telerit_0"
+		},
+		"telerit_1": {
+			"textures": "textures/blocks/farming/telerit_1"
+		},
+		"telerit_2": {
+			"textures": "textures/blocks/farming/telerit_2"
+		},
+		"telerit_3": {
+			"textures": "textures/blocks/farming/telerit_3"
+		},
+		"visadyme_0": {
+			"textures": "textures/blocks/farming/visadyme_0"
+		},
+		"visadyme_1": {
+			"textures": "textures/blocks/farming/visadyme_1"
+		},
+		"visadyme_2": {
+			"textures": "textures/blocks/farming/visadyme_2"
+		},
+		"visadyme_3": {
+			"textures": "textures/blocks/farming/visadyme_3"
+		},
+		"endurill_0": {
+			"textures": "textures/blocks/farming/endurill_0"
+		},
+		"endurill_1": {
+			"textures": "textures/blocks/farming/endurill_1"
+		},
+		"endurill_2": {
+			"textures": "textures/blocks/farming/endurill_2"
+		},
+		"endurill_3": {
+			"textures": "textures/blocks/farming/endurill_3"
+		},
+		"enhantoe_0": {
+			"textures": "textures/blocks/farming/enhantoe_0"
+		},
+		"enhantoe_1": {
+			"textures": "textures/blocks/farming/enhantoe_1"
+		},
+		"enhantoe_2": {
+			"textures": "textures/blocks/farming/enhantoe_2"
+		},
+		"enhantoe_3": {
+			"textures": "textures/blocks/farming/enhantoe_3"
+		},
+		"jumia_0": {
+			"textures": "textures/blocks/farming/jumia_0"
+		},
+		"jumia_1": {
+			"textures": "textures/blocks/farming/jumia_1"
+		},
+		"jumia_2": {
+			"textures": "textures/blocks/farming/jumia_2"
+		},
+		"jumia_3": {
+			"textures": "textures/blocks/farming/jumia_3"
+		},
+		"shapis_0": {
+			"textures": "textures/blocks/farming/shapis_0"
+		},
+		"shapis_1": {
+			"textures": "textures/blocks/farming/shapis_1"
+		},
+		"shapis_2": {
+			"textures": "textures/blocks/farming/shapis_2"
+		},
+		"shapis_3": {
+			"textures": "textures/blocks/farming/shapis_3"
+		},
+		"strontar_0": {
+			"textures": "textures/blocks/farming/strontar_0"
+		},
+		"strontar_1": {
+			"textures": "textures/blocks/farming/strontar_1"
+		},
+		"strontar_2": {
+			"textures": "textures/blocks/farming/strontar_2"
+		},
+		"strontar_3": {
+			"textures": "textures/blocks/farming/strontar_3"
+		},
+		"swiftine_0": {
+			"textures": "textures/blocks/farming/swiftine_0"
+		},
+		"swiftine_1": {
+			"textures": "textures/blocks/farming/swiftine_1"
+		},
+		"swiftine_2": {
+			"textures": "textures/blocks/farming/swiftine_2"
+		},
+		"swiftine_3": {
+			"textures": "textures/blocks/farming/swiftine_3"
+		},
+		"windrill_0": {
+			"textures": "textures/blocks/farming/windrill_0"
+		},
+		"windrill_1": {
+			"textures": "textures/blocks/farming/windrill_1"
+		},
+		"windrill_2": {
+			"textures": "textures/blocks/farming/windrill_2"
+		},
+		"windrill_3": {
+			"textures": "textures/blocks/farming/windrill_3"
+		},
+		"slowent_0": {
+			"textures": "textures/blocks/farming/slowent_0"
+		},
+		"slowent_1": {
+			"textures": "textures/blocks/farming/slowent_1"
+		},
+		"slowent_2": {
+			"textures": "textures/blocks/farming/slowent_2"
+		},
+		"slowent_3": {
+			"textures": "textures/blocks/farming/slowent_3"
+		},
+		//CROPS
+		"cabbage_0": {
+			"textures": "textures/blocks/farming/cabbage_0"
+		},
+		"cabbage_1": {
+			"textures": "textures/blocks/farming/cabbage_1"
+		},
+		"cabbage_2": {
+			"textures": "textures/blocks/farming/cabbage_2"
+		},
+		"cabbage_3": {
+			"textures": "textures/blocks/farming/cabbage_3"
+		},
+		"carrot_0": {
+			"textures": "textures/blocks/farming/carrot_0"
+		},
+		"carrot_1": {
+			"textures": "textures/blocks/farming/carrot_1"
+		},
+		"carrot_2": {
+			"textures": "textures/blocks/farming/carrot_2"
+		},
+		"carrot_3": {
+			"textures": "textures/blocks/farming/carrot_3"
+		},
+		"onion_0": {
+			"textures": "textures/blocks/farming/onion_0"
+		},
+		"onion_1": {
+			"textures": "textures/blocks/farming/onion_1"
+		},
+		"onion_2": {
+			"textures": "textures/blocks/farming/onion_2"
+		},
+		"onion_3": {
+			"textures": "textures/blocks/farming/onion_3"
+		},
+		"potato_0": {
+			"textures": "textures/blocks/farming/potato_0"
+		},
+		"potato_1": {
+			"textures": "textures/blocks/farming/potato_1"
+		},
+		"potato_2": {
+			"textures": "textures/blocks/farming/potato_2"
+		},
+		"potato_3": {
+			"textures": "textures/blocks/farming/potato_3"
+		},
+		"strawberry_0": {
+			"textures": "textures/blocks/farming/strawberry_0"
+		},
+		"strawberry_1": {
+			"textures": "textures/blocks/farming/strawberry_1"
+		},
+		"strawberry_2": {
+			"textures": "textures/blocks/farming/strawberry_2"
+		},
+		"strawberry_3": {
+			"textures": "textures/blocks/farming/strawberry_3"
+		},
+		"sweetcorn_0": {
+			"textures": "textures/blocks/farming/sweetcorn_0"
+		},
+		"sweetcorn_1": {
+			"textures": "textures/blocks/farming/sweetcorn_1"
+		},
+		"sweetcorn_2": {
+			"textures": "textures/blocks/farming/sweetcorn_2"
+		},
+		"sweetcorn_3": {
+			"textures": "textures/blocks/farming/sweetcorn_3"
+		},
+		"tomato_0": {
+			"textures": "textures/blocks/farming/tomato_0"
+		},
+		"tomato_1": {
+			"textures": "textures/blocks/farming/tomato_1"
+		},
+		"tomato_2": {
+			"textures": "textures/blocks/farming/tomato_2"
+		},
+		"tomato_3": {
+			"textures": "textures/blocks/farming/tomato_3"
+		},
+		"brewing_table": {
+			"textures": "textures/blocks/brewing_table"
+		},
+		"decanting_table": {
+			"textures": "textures/blocks/decanting_table"
+		},
+		"cure_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/cure_soaked_sponge"
+		},
+		"fire_resistance_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/fire_resistance_soaked_sponge"
+		},
+		"grow_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/grow_soaked_sponge"
+		},
+		"haste_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/haste_soaked_sponge"
+		},
+		"invisibility_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/invisibility_soaked_sponge"
+		},
+		"jump_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/jump_soaked_sponge"
+		},
+		"leap_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/leap_soaked_sponge"
+		},
+		"levitation_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/levitation_soaked_sponge"
+		},
+		"night_vision_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/night_vision_soaked_sponge"
+		},
+		"prayer_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/prayer_soaked_sponge"
+		},
+		"shrink_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/shrink_soaked_sponge"
+		},
+		"slow_falling_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/slow_falling_soaked_sponge"
+		},
+		"stamina_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/stamina_soaked_sponge"
+		},
+		"strength_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/strength_soaked_sponge"
+		},
+		"swiftness_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/swiftness_soaked_sponge"
+		},
+		"teleportation_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/teleportation_soaked_sponge"
+		},
+		"transformation_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/transformation_soaked_sponge"
+		},
+		"water_breathing_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/water_breathing_soaked_sponge"
+		},
+		"self_destruct_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/self_destruct_soaked_sponge"
+		},
+		"darkness_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/darkness_soaked_sponge"
+		},
+		"blindness_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/blindness_soaked_sponge"
+		},
+		"infested_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/infested_soaked_sponge"
+		},
+		"oozing_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/oozing_soaked_sponge"
+		},
+		"poison_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/poison_soaked_sponge"
+		},
+		"slowness_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/slowness_soaked_sponge"
+		},
+		"weakness_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/weakness_soaked_sponge"
+		},
+		"weaving_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/weaving_soaked_sponge"
+		},
+		"wind_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/wind_soaked_sponge"
+		},
+		"below_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/below_soaked_sponge"
+		},
+		"surface_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/surface_soaked_sponge"
+		},
+		"roar_soaked_sponge": {
+			"textures": "textures/blocks/potion_soaked_sponges/roar_soaked_sponge"
+		},
+		"fertile_soil": {
+			"textures": "textures/blocks/fertile_soil"
+		},
+		"rich_soil": {
+			"textures": "textures/blocks/rich_soil"
+		},
+		"pristine_soil": {
+			"textures": "textures/blocks/pristine_soil"
+		},
+		"white_rose": {
+			"textures": "textures/blocks/farming/white_rose"
+		},
+		"deepslate_iron_ore": {
+			"textures": "textures/blocks/ore_blocks/deepslate_iron_ore_block"
+		},
+		"iron_ore": {
+			"textures": "textures/blocks/ore_blocks/iron_ore_block"
+		},
+		"deepslate_copper_ore": {
+			"textures": "textures/blocks/ore_blocks/deepslate_copper_ore_block"
+		},
+		"copper_ore": {
+			"textures": "textures/blocks/ore_blocks/copper_ore_block"
+		},
+		"smithing_anvil": {
+			"textures": "textures/blocks/smithing_anvil"
+		},
+		"smithing_anvil_base": {
+			"textures": "textures/blocks/smithing_anvil_base"
+		},
+		"fan_side": {
+			"textures": "textures/blocks/fan_side"
+		},
+		"fan_bottom": {
+			"textures": "textures/blocks/fan_bottom"
+		},
+		"fan_top": {
+			"textures": "textures/blocks/fan_top"
+		},
+		"fan_spinning_1": {
+			"textures": "textures/blocks/fan_spinning_1"
+		},
+		"runecraft_furnace_inactive": {
+			"textures": "textures/blocks/runecraft_furnace_inactive"
+		},
+		"runecraft_furnace_side": {
+			"textures": "textures/blocks/runecraft_furnace_side"
+		},
+		"runecraft_furnace_top_bottom": {
+			"textures": "textures/blocks/runecraft_furnace_top_bottom"
+		},
+		"runecraft_furnace_active": {
+			"textures": "textures/blocks/furnace_active"
+		},
+		"group_display_herbs": {
+			"textures": "textures/items/group_display_herbs"
+		},
+		"group_display_sponges": {
+			"textures": "textures/items/group_display_sponges"
+		},
+		"group_display_fragments": {
+			"textures": "textures/items/group_display_fragments"
+		},
+		"group_display_buriables": {
+			"textures": "textures/items/group_display_buriables"
+		},
+		"group_display_potions": {
+			"textures": "textures/items/group_display_potions"
+		},
+		"noting_table": {
+			"textures": "textures/blocks/noting_table"
+		}
+	}
+}

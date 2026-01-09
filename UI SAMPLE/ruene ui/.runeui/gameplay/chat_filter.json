@@ -1,0 +1,94 @@
+{
+  "namespace": "runeui-chat_filter",
+  "messages_text_core": {
+    "$runeui:text_offset": [ 0, 0 ],
+    "type": "label",
+    "color": "$chat_text_color",
+    "localize": false,
+    "offset": "$runeui:text_offset",
+    "size": [ "100%", "default" ],
+    "text": "#output_display",
+    "text_tts": "#output_display",
+    "font_type": "$chat_font_type",
+    "font_scale_factor": "$chat_font_scale_factor",
+    "line_padding": "$chat_line_spacing"
+  },
+  "label_states": {
+    "type": "panel",
+    "size": [ "100%", 13 ],
+    "controls": [
+      { "new_ui_binding_button_label": {
+          "type": "label",
+          "layer": 2,
+          "text": "$button_text",
+          "color": "$text_color",
+          "text_alignment": "center",
+          "shadow": false,
+          "size": [ "100%", 10 ]
+      }}
+      // { "gradient_background": {
+      //     "ignored": "($pressed_state)",
+      //     "type": "custom",
+      //     "renderer": "gradient_renderer",
+      //     "layer": 1,
+      //     "size": [ "100% + 4px", "100%" ],
+      //     "color1": [ 1, 0, 0, 0.2 ],
+      //     "color2": [ 1, 0, 0, 0.7 ]
+      // }},
+      // { "gradient_background": {
+      //     "ignored": "(not $pressed_state)",
+      //     "type": "custom",
+      //     "renderer": "gradient_renderer",
+      //     "layer": 1,
+      //     "size": [ "100% + 4px", "100%" ],
+      //     "color1": [ 0, 1, 0, 0.2 ],
+      //     "color2": [ 0, 1, 0, 0.7 ]
+      // }}
+  ]},
+  "toggle_template@common_toggles.light_ui_toggle": {
+    "size": [ "fill", 20 ],
+    "$default_text_color": [ 0.7, 0.7, 0.7 ],
+    "$hover_text_color": "$dark_toggle_hover_text_color",
+    "$default_checked_text_color": "$dark_toggle_checked_default_text_color",
+    "$hover_checked_text_color": "$dark_toggle_checked_hover_text_color",
+    "$button_image_fill": true,
+    "$button_image_size": [ "100%", "100%" ],
+    "$default_texture": "textures/ui/form_tab_back_full",
+    "$hover_texture": "textures/ui/form_tab_front",
+    "$pressed_texture": "textures/ui/form_tab_front",
+    "$pressed_no_hover_texture": "textures/ui/form_tab_front_hover",
+    "$default_border_visible": false,
+    "$hover_border_visible": false
+  },
+  "exp_toggle@toggle_template": {
+    "$button_type_panel": "runeui-chat_filter.label_states",
+    "$button_text|default": "%runeui.chat.experience_filter",
+    "$toggle_view_binding_name": "rcui-exp_chat",
+    "$toggle_name": "exp_chat"
+  },
+  "normal_toggle@toggle_template": {
+    "$button_type_panel": "runeui-chat_filter.label_states",
+    "$button_text|default": "%runeui.chat.chat_filter",
+    "$toggle_view_binding_name": "rcui-normal_chat",
+    "$toggle_name": "normal_chat"
+  },
+  "notif_toggle@toggle_template": {
+    "$button_type_panel": "runeui-chat_filter.label_states",
+    "$button_text|default": "%runeui.chat.notification.filter",
+    "$toggle_view_binding_name": "rcui-notif_chat",
+    "$toggle_name": "notif_chat"
+  },
+  "chat_bottom_panel_filter": {
+    "type": "stack_panel",
+    "orientation": "horizontal",
+    "anchor_from": "bottom_middle",
+    "anchor_to": "bottom_middle",
+    "offset": [ 0, -27 ],
+    "size": [ "100%", 20 ],
+    "min_size": [ "100%", 20 ],
+    "controls": [
+      { "normal_toggle@runeui-chat_filter.normal_toggle": {} },
+      { "exp_toggle@runeui-chat_filter.exp_toggle": {} },
+      { "notif_toggle@runeui-chat_filter.notif_toggle": {} }
+  ]}
+}

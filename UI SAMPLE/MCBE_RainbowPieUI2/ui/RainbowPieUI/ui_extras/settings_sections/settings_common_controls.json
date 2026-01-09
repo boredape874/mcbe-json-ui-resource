@@ -1,0 +1,1405 @@
+// VERSION: 2.11.10550.1 (v1.21.113)
+{
+  "namespace": "rainbowpieui_settings_common",
+
+   "driven": {
+    "type": "image",
+    "size": [ "100%", 1 ],
+    "texture": "textures/ui/White",
+    "color": "$rainbowpie_ui_theme_driven_color",
+    "alpha": "$rainbowpie_ui_theme_driven_alpha",
+    "layer": 1
+  },
+
+  "pack_warning_panel_destroy": {
+    "anim_type": "wait",
+    "duration": 0,
+    "destroy_at_end": "pack_warning",
+    "play_event": "rainbowpie.close_pack_warning"
+  },
+
+  "rainbowpie_pack_warning_dialog_alert_content": {
+    "type": "panel",
+    "size": [ "100%", "100%" ],
+    "controls": [
+      {
+        "stack_panel": {
+          "type": "stack_panel",
+          "size": [ "100%", "100%" ],
+          "controls": [
+            {
+              "content_panel@rainbowpie_ui_dialog.content_background": {
+                "size": [ "100%", "fill" ],
+                "controls": [
+                  {
+                    "text_default@rainbowpie_ui_common.text_label_notheme": {
+                      "size": [ "100% - 8px", "100% - 4px" ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "color": "$rainbowpie_ui_theme_dialog_content_color",
+                      "text": "rainbowpie.ui.warning.text.default",
+                      "bindings": [
+                        {
+                          "binding_collection_name": "#selected_pack_items_global",
+                          "binding_name": "#has_errors",
+                          "binding_type": "collection"
+                        },
+                        {
+                          "binding_collection_name": "#selected_pack_items_global",
+                          "binding_name": "#has_warnings",
+                          "binding_type": "collection"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "((not #has_warnings) and (not #has_errors))",
+                          "target_property_name": "#visible"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "text_error@rainbowpie_ui_common.text_label_notheme": {
+                      "size": [ "100% - 8px", "100% - 4px" ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "color": "$rainbowpie_ui_theme_dialog_content_color",
+                      "text": "rainbowpie.ui.warning.text.error",
+                      "bindings": [
+                        {
+                          "binding_collection_name": "#selected_pack_items_global",
+                          "binding_name": "#has_errors",
+                          "binding_type": "collection"
+                        },
+                        {
+                          "binding_collection_name": "#selected_pack_items_global",
+                          "binding_name": "#has_warnings",
+                          "binding_type": "collection"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "#has_errors",
+                          "target_property_name": "#visible"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "text_warning@rainbowpie_ui_common.text_label_notheme": {
+                      "size": [ "100% - 8px", "100% - 4px" ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "color": "$rainbowpie_ui_theme_dialog_content_color",
+                      "text": "rainbowpie.ui.warning.text.warning",
+                      "bindings": [
+                        {
+                          "binding_collection_name": "#selected_pack_items_global",
+                          "binding_name": "#has_errors",
+                          "binding_type": "collection"
+                        },
+                        {
+                          "binding_collection_name": "#selected_pack_items_global",
+                          "binding_name": "#has_warnings",
+                          "binding_type": "collection"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "#has_warnings",
+                          "target_property_name": "#visible"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "button_panel": {
+                "type": "panel",
+                "size": [ "100%", "100%c + 1px" ],
+                "controls": [
+                  {
+                    "button_panel": {
+                      "type": "panel",
+                      "anchor_to": "bottom_middle",
+                      "anchor_from": "bottom_middle",
+                      "size": [ "100% + 1px", "100%cm" ],
+                      "controls": [
+                        {
+                          "deactivate_input_panel": {
+                            "type": "input_panel",
+                            "anchor_to": "left_middle",
+                            "anchor_from": "left_middle",
+                            "size": [ "50%", "23px" ],
+                            "layer": 8,
+                            "consume_hover_events": false,
+                            "bindings": [
+                              {
+                                "binding_collection_name": "#selected_pack_items_global",
+                                "binding_type": "collection_details"
+                              }
+                            ],
+                            "button_mappings": [
+                              {
+                                "from_button_id": "button.menu_select",
+                                "to_button_id": "button.move_left_global",
+                                "mapping_type": "pressed",
+                                "consume_event": false
+                              },
+                              {
+                                "from_button_id": "button.menu_ok",
+                                "to_button_id": "button.move_left_global",
+                                "mapping_type": "pressed",
+                                "consume_event": false
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "exit_settings_input_panel": {
+                            "type": "input_panel",
+                            "anchor_to": "left_middle",
+                            "anchor_from": "left_middle",
+                            "size": [ "50%", "23px" ],
+                            "layer": 7,
+                            "consume_hover_events": false,
+                            "button_mappings": [
+                              {
+                                "from_button_id": "button.menu_select",
+                                "to_button_id": "button.menu_exit",
+                                "mapping_type": "pressed",
+                                "consume_event": false
+                              },
+                              {
+                                "from_button_id": "button.menu_ok",
+                                "to_button_id": "button.menu_exit",
+                                "mapping_type": "pressed",
+                                "consume_event": false
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "check_button@common_buttons.light_text_button": {
+                            "$focus_id": "check_button",
+                            "$focus_override_down": "deactivate_button",
+                            "$focus_override_up": "deactivate_button",
+                            "$focus_override_left": "deactivate_button",
+                            "$focus_override_right": "deactivate_button",
+                            "$button_state_panel": "rainbowpie_ui_button.rainbowpie_ui_text_button",
+                            "$button_image_size": [ "100% - 1px", "100%" ],
+                            "$pressed_button_name": "button.report_errors_global",
+                            "$button_text": "rainbowpie.ui.warning.button.check",
+                            "anchor_to": "right_middle",
+                            "anchor_from": "right_middle",
+                            "size": [ "50%", 23 ],
+                            "layer": 5,
+                            "bindings": [
+                              {
+                                "binding_collection_name": "#selected_pack_items_global",
+                                "binding_type": "collection_details"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "deactivate_button@common_buttons.light_text_button": {
+                            "$focus_id": "deactivate_button",
+                            "$focus_override_down": "check_button",
+                            "$focus_override_up": "check_button",
+                            "$focus_override_left": "check_button",
+                            "$focus_override_right": "check_button",
+                            "$button_state_panel": "rainbowpie_ui_button.rainbowpie_ui_text_button",
+                            "$button_image_size": [ "100% - 1px", "100%" ],
+                            "$pressed_button_name": "ranbowpie.move_left_global",
+                            "$button_text": "rainbowpie.ui.warning.button.deactivate",
+                            "anchor_to": "left_middle",
+                            "anchor_from": "left_middle",
+                            "size": [ "50%", 23 ],
+                            "layer": 5
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+
+  "pack_warning_dialog_alert_content": {
+    "type": "panel",
+    "size": [ "100%", "100%" ],
+    "controls": [
+      {
+        "stack_panel": {
+          "type": "stack_panel",
+          "size": [ "100%", "100%" ],
+          "controls": [
+            {
+              "content_panel@rainbowpie_ui_dialog.content_background": {
+                "size": [ "100%", "fill" ],
+                "controls": [
+                  {
+                    "pack_info_panel": {
+                      "type": "panel",
+                      "anchor_from": "top_middle",
+                      "anchor_to": "top_middle",
+                      "size": [ "100%", 30 ],
+                      "controls": [
+                        {
+                          "pack_icon": {
+                            "type": "image",
+                            "allow_debug_missing_texture": false,
+                            "force_texture_reload": true,
+                            "anchor_from": "left_middle",
+                            "anchor_to": "left_middle",
+                            "size": [ "100%y", "100%" ],
+                            "layer": 4,
+                            "bindings": [
+                              {
+                                "binding_collection_name": "#selected_pack_items_global",
+                                "binding_name": "#icon_path",
+                                "binding_name_override": "#texture",
+                                "binding_type": "collection"
+                              },
+                              {
+                                "binding_collection_name": "#selected_pack_items_global",
+                                "binding_name": "#icon_zip",
+                                "binding_name_override": "#zip_folder",
+                                "binding_type": "collection"
+                              },
+                              {
+                                "binding_collection_name": "#selected_pack_items_global",
+                                "binding_name": "#icon_file_system",
+                                "binding_name_override": "#texture_file_system",
+                                "binding_type": "collection"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "pack_name@rainbowpie_ui_common.text_label": {
+                            "type": "label",
+                            "layer": 1,
+                            "size": [ "default", 15 ],
+                            "max_size": [ "100% - 54px", 15 ],
+                            "offset": [ 38, 0 ],
+                            "anchor_from": "left_middle",
+                            "anchor_to": "left_middle",
+                            "text": "#pack_name",
+                            "font_scale_factor": 1.5,
+                            "bindings": [
+                              {
+                                "binding_collection_name": "#selected_pack_items_global",
+                                "binding_name": "#name",
+                                "binding_type": "collection"
+                              },
+                              {
+                                "binding_type": "view",
+                                "source_property_name": "(((#name - '[PML]') - '[HOTFIX]') - '[UITheme]')",
+                                "target_property_name": "#pack_name"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "error_text_panel": {
+                            "type": "stack_panel",
+                            "size": [ "100%cm", "100%c" ],
+                            "offset": [ -8, 0 ],
+                            "anchor_from": "right_middle",
+                            "anchor_to": "right_middle",
+                            "controls": [
+                              {
+                                "error_text": {
+                                  "type": "stack_panel",
+                                  "orientation": "horizontal",
+                                  "size": [ "100%c", 10 ],
+                                  "controls": [
+                                    {
+                                      "glyph_image_panel": {
+                                        "type": "panel",
+                                        "size": [ "50%y", "100%" ],
+                                        "controls": [
+                                          {
+                                            "glyph_image": {
+                                              "type": "image",
+                                              "size": [ "100%", "100%" ],
+                                              "offset": [ 0, 1 ],
+                                              "texture": "textures/ui/ErrorGlyph"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "padding_0@common.empty_panel": {
+                                        "size": [ 1, 0 ]
+                                      }
+                                    },
+                                    {
+                                      "error_number@rainbowpie_ui_common.text_label": {
+                                        "size": [ "default", "100%" ],
+                                        // "font_type": "MinecraftTen",
+                                        // "font_scale_factor": 0.8,
+                                        "text": "#num_errors",
+                                        "color": "$error_text_color",
+                                        "bindings": [
+                                          {
+                                            "binding_name": "#num_errors",
+                                            "binding_collection_name": "#selected_pack_items_global",
+                                            "binding_type": "collection"
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ],
+                                  "bindings": [
+                                    {
+                                      "binding_collection_name": "#selected_pack_items_global",
+                                      "binding_name": "#has_errors",
+                                      "binding_name_override": "#visible",
+                                      "binding_type": "collection"
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "warning_text": {
+                                  "type": "stack_panel",
+                                  "orientation": "horizontal",
+                                  "size": [ "100%c", 10 ],
+                                  "controls": [
+                                    {
+                                      "glyph_image_panel": {
+                                        "type": "panel",
+                                        "size": [ "50%y", "100%" ],
+                                        "controls": [
+                                          {
+                                            "glyph_image": {
+                                              "type": "image",
+                                              "size": [ "100%", "100%" ],
+                                              "offset": [ 0, 1 ],
+                                              "texture": "textures/ui/WarningGlyph"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "padding_0@common.empty_panel": {
+                                        "size": [ 1, 0 ]
+                                      }
+                                    },
+                                    {
+                                      "warning_number@rainbowpie_ui_common.text_label": {
+                                        "size": [ "default", "100%" ],
+                                        "text": "#num_warnings",
+                                        "color": "$warning_text_color",
+                                        "bindings": [
+                                          {
+                                            "binding_name": "#num_warnings",
+                                            "binding_collection_name": "#selected_pack_items_global",
+                                            "binding_type": "collection"
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ],
+                                  "bindings": [
+                                    {
+                                      "binding_collection_name": "#selected_pack_items_global",
+                                      "binding_name": "#has_warnings",
+                                      "binding_name_override": "#visible",
+                                      "binding_type": "collection"
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "content_text@rainbowpie_ui_common.text_label_notheme": {
+                      "size": [ "100% - 8px", "100% - 34px" ],
+                      "offset": [ 0, 32 ],
+                      "anchor_from": "top_middle",
+                      "anchor_to": "top_middle",
+                      "color": "$rainbowpie_ui_theme_dialog_content_color",
+                      "text": "rainbowpie.ui.warning.3rdparty.text"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "button_panel": {
+                "type": "panel",
+                "size": [ "100%", "100%c + 1px" ],
+                "controls": [
+                  {
+                    "button_panel": {
+                      "type": "panel",
+                      "anchor_to": "bottom_middle",
+                      "anchor_from": "bottom_middle",
+                      "size": [ "100% + 1px", "100%cm" ],
+                      "controls": [
+                        {
+                          "deactivate_input_panel": {
+                            "type": "input_panel",
+                            "anchor_to": "left_middle",
+                            "anchor_from": "left_middle",
+                            "size": [ "50%", "23px" ],
+                            "layer": 8,
+                            "consume_hover_events": false,
+                            "bindings": [
+                              {
+                                "binding_collection_name": "#selected_pack_items_global",
+                                "binding_type": "collection_details"
+                              }
+                            ],
+                            "button_mappings": [
+                              {
+                                "from_button_id": "button.menu_select",
+                                "to_button_id": "button.move_left_global",
+                                "mapping_type": "pressed",
+                                "consume_event": false
+                              },
+                              {
+                                "from_button_id": "button.menu_ok",
+                                "to_button_id": "button.move_left_global",
+                                "mapping_type": "pressed",
+                                "consume_event": false
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "exit_settings_input_panel": {
+                            "type": "input_panel",
+                            "anchor_to": "left_middle",
+                            "anchor_from": "left_middle",
+                            "size": [ "50%", "23px" ],
+                            "layer": 7,
+                            "consume_hover_events": false,
+                            "button_mappings": [
+                              {
+                                "from_button_id": "button.menu_select",
+                                "to_button_id": "button.menu_exit",
+                                "mapping_type": "pressed",
+                                "consume_event": false
+                              },
+                              {
+                                "from_button_id": "button.menu_ok",
+                                "to_button_id": "button.menu_exit",
+                                "mapping_type": "pressed",
+                                "consume_event": false
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "check_button@common_buttons.light_text_button": {
+                            "$focus_id": "check_button",
+                            "$focus_override_down": "deactivate_button",
+                            "$focus_override_up": "deactivate_button",
+                            "$focus_override_left": "deactivate_button",
+                            "$focus_override_right": "deactivate_button",
+                            "$button_state_panel": "rainbowpie_ui_button.rainbowpie_ui_text_button",
+                            "$button_image_size": [ "100% - 1px", "100%" ],
+                            "$pressed_button_name": "button.report_errors_global",
+                            "$button_text": "rainbowpie.ui.warning.button.check",
+                            "anchor_to": "right_middle",
+                            "anchor_from": "right_middle",
+                            "size": [ "50%", 23 ],
+                            "layer": 5,
+                            "bindings": [
+                              {
+                                "binding_collection_name": "#selected_pack_items_global",
+                                "binding_type": "collection_details"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "deactivate_button@common_buttons.light_text_button": {
+                            "$focus_id": "deactivate_button",
+                            "$focus_override_down": "check_button",
+                            "$focus_override_up": "check_button",
+                            "$focus_override_left": "check_button",
+                            "$focus_override_right": "check_button",
+                            "$button_state_panel": "rainbowpie_ui_button.rainbowpie_ui_text_button",
+                            "$button_image_size": [ "100% - 1px", "100%" ],
+                            "$pressed_button_name": "ranbowpie.move_left_global",
+                            "$button_text": "rainbowpie.ui.warning.button.deactivate",
+                            "anchor_to": "left_middle",
+                            "anchor_from": "left_middle",
+                            "size": [ "50%", 23 ],
+                            "layer": 5
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+
+  "pack_warning_status_check": {
+    "type": "panel",
+    "size": [ "100%", "100%" ],
+    "visible": false,
+    "controls": [
+      {
+        "modal_input@common.input_panel": {
+          "layer": 100,
+          "visible": true,
+          "controls": [
+            {
+              "rainbowpie_pack_warning_dialog_panel@rainbowpie_ui_dialog.dialog_panel": {
+                "size": [ 204, 132 ],
+                "layer": 100,
+                "$rainbowpie_localui_dialogheader_title": "$mintui_pack_name",
+                "$rainbowpie_localui_dialog_content": "rainbowpieui_settings_common.rainbowpie_pack_warning_dialog_alert_content",
+                "$rainbowpie_localui_dialog_show_background": false,
+                "$rainbowpie_localui_dialogheader_show_close": true,
+                "$close_button_to_button_id": "rainbowpie.close_pack_warning",
+                "bindings": [
+                  {
+                    "binding_name": "#name",
+                    "binding_type": "collection",
+                    "binding_collection_name": "#selected_pack_items_global"
+                  },
+                  {
+                    "binding_name": "#description",
+                    "binding_type": "collection",
+                    "binding_collection_name": "#selected_pack_items_global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "((#name = $mintui_pack_name) and (#description = $mintui_pack_description))",
+                    "target_property_name": "#visible"
+                  }
+                ]
+              }
+            },
+            {
+              "pack_warning_dialog_panel@rainbowpie_ui_dialog.dialog_panel": {
+                "size": [ 204, 132 ],
+                "layer": 100,
+                "$rainbowpie_localui_dialogheader_title": "rainbowpie.ui.warning.3rdparty.title",
+                "$rainbowpie_localui_dialog_content": "rainbowpieui_settings_common.pack_warning_dialog_alert_content",
+                "$rainbowpie_localui_dialog_show_background": false,
+                "$rainbowpie_localui_dialogheader_show_close": true,
+                "$close_button_to_button_id": "rainbowpie.close_pack_warning",
+                "bindings": [
+                  {
+                    "binding_name": "#name",
+                    "binding_type": "collection",
+                    "binding_collection_name": "#selected_pack_items_global"
+                  },
+                  {
+                    "binding_name": "#description",
+                    "binding_type": "collection",
+                    "binding_collection_name": "#selected_pack_items_global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#name = $mintui_pack_name) and (#description = $mintui_pack_description)))",
+                    "target_property_name": "#visible"
+                  }
+                ]
+              }
+            },
+            {
+              "background2@rainbowpie_popup_dialog.background_panel_design2": {}
+            }
+          ],
+          "button_mappings": [
+            {
+              "from_button_id": "button.menu_select",
+              "to_button_id": "button.menu_select",
+              "mapping_type": "pressed"
+            },
+            {
+              "from_button_id": "button.menu_secondary_select",
+              "to_button_id": "button.menu_secondary_select",
+              "mapping_type": "pressed"
+            },
+            {
+              "from_button_id": "button.menu_ok",
+              "to_button_id": "button.menu_ok",
+              "mapping_type": "pressed"
+            },
+            {
+              "from_button_id": "button.menu_cancel",
+              "to_button_id": "rainbowpie.close_pack_warning",
+              "mapping_type": "global"
+            },
+            {
+              "from_button_id": "button.menu_up",
+              "to_button_id": "button.menu_up",
+              "mapping_type": "global",
+              "scope": "view"
+            },
+            {
+              "from_button_id": "button.menu_down",
+              "to_button_id": "button.menu_down",
+              "mapping_type": "global",
+              "scope": "view"
+            },
+            {
+              "from_button_id": "button.menu_left",
+              "to_button_id": "button.menu_left",
+              "mapping_type": "global",
+              "scope": "view"
+            },
+            {
+              "from_button_id": "button.menu_right",
+              "to_button_id": "button.menu_right",
+              "mapping_type": "global",
+              "scope": "view"
+            }
+          ]
+        }
+      }
+    ],
+    "property_bag": {
+      "#pack_warning_visible": true
+    },
+    "bindings": [
+      {
+        "binding_name": "#name",
+        "binding_type": "collection",
+        "binding_collection_name": "#selected_pack_items_global"
+      },
+      {
+        "binding_name": "#description",
+        "binding_type": "collection",
+        "binding_collection_name": "#selected_pack_items_global"
+      },
+      {
+        "binding_collection_name": "#selected_pack_items_global",
+        "binding_name": "#has_errors",
+        "binding_type": "collection"
+      },
+      {
+        "binding_collection_name": "#selected_pack_items_global",
+        "binding_name": "#has_warnings",
+        "binding_type": "collection"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(#has_warnings or #has_errors)",
+        "target_property_name": "#pack_warning_visible",
+        "ignored": "$rainbowpie_ui_debug_errcheck_debug"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "((#name = $mintui_pack_name) and (#description = $mintui_pack_description))",
+        "target_property_name": "#is_rainbowpie_pack"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "((#is_rainbowpie_pack and #pack_warning_visible) or (not #is_rainbowpie_pack and #has_errors))",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+
+  "settings_overlay_content": {
+    "type": "panel",
+    "controls": [
+      {
+        "pack_warning": {
+          "visible": "($is_packs_enabled and $include_controls_and_settings_sections)",
+          "ignored": "((not $is_pregame) or (not $rainbowpie_ui_flag_135972c6))",
+          "type": "stack_panel",
+          "orientation": "vertical",
+          "size": [ "100%", "100%" ],
+          "anims": [
+            "@rainbowpieui_settings_common.pack_warning_panel_destroy"
+          ],
+          "collection_name": "#selected_pack_items_global",
+          "factory": {
+            "name": "selected_pack_factory",
+            "control_name": "rainbowpieui_settings_common.pack_warning_status_check"
+          },
+          "bindings": [
+            {
+              "binding_name": "#selected_grid_dimensions_global",
+              "binding_name_override": "#collection_length"
+            },
+            {
+              "binding_name": "#selected_pack_items_global"
+            }
+          ]
+        }
+      }
+    ]
+  },
+
+  "settings_content": {
+    "type": "panel",
+    "variables": [
+      {
+        "requires": "$rainbowpie_ui_feature_markbest",
+        "$rainbowpie_localui_toggle_enabled": true,
+        "$rainbowpie_localui_sliderbar_enabled": true,
+        "$rainbowpie_localui_editbox_enabled": true
+      }
+    ],
+    "controls": [
+      {
+        "header@rainbowpie_ui_common.screen_header": {
+          "$rainbowpie_localui_screenheader_ingame_anim1": "($rainbowpie_ui_flag_8dcce82d and $rainbowpie_ui_flag_fbadd01f and $is_pregame)",
+          "$rainbowpie_localui_screenheader_title": "#dialog_title",
+          "$rainbowpie_localui_screenheader_title_bindings": [
+            {
+              "binding_name": "#dialog_title"
+            }
+          ],
+          "$rainbowpie_localui_screenheader_content_panel": "rainbowpieui_settings_common.header_controls_panel"
+        }
+      },
+      {
+        "blur_layer@mintui_background.background_blur": {
+          "ignored": "$rainbowpie_ui_flag_3e35fb2e",
+          "$background_offset": [ "-62%", 20 ],
+          "$background_children_offset": [ "62%", -20 ],
+          "$background_layer": -3
+        }
+      },
+      {
+        "mask_layer@mintui_background.background_mask": {
+          "ignored": "$rainbowpie_ui_flag_3e35fb2e",
+          "$background_offset": [ "-62%", 20 ],
+          "$background_children_offset": [ "62%", -20 ],
+          "$background_layer": -3
+        }
+      },
+      {
+        "background_blur@mintui_background.background_blur_fullscreen": {
+          "ignored": "((not $is_pregame) or (not $rainbowpie_ui_flag_3e35fb2e))",
+          "$background_mask": false,
+          "layer": -3
+        }
+      },
+      {
+        "screen_content@rainbowpie_ui_common.screen_content": {
+          "$rainbowpie_localui_screen_ingame_anim1": "($rainbowpie_ui_flag_8dcce82d and $rainbowpie_ui_flag_fbadd01f and $is_pregame)",
+          "$rainbowpie_localui_screen_content": [
+            {
+              "selector_background@rainbowpie_ui_common.text_background": {
+                "ignored": "$rainbowpie_ui_flag_71042f58",
+                "visible": "((not $is_pregame) or (not $rainbowpie_ui_feature_background_blur))",
+                "anchor_from": "bottom_left",
+                "anchor_to": "bottom_left",
+                "size": [ "38%", "100% - 20px" ],
+                "layer": 2
+              }
+            },
+            {
+              "content_background@rainbowpie_ui_common.global_background": {
+                "anchor_from": "bottom_right",
+                "anchor_to": "bottom_right",
+                "size": [ "62%", "100% - 20px" ],
+                "layer": 1,
+                "alpha": "$rainbowpie_localui_this_alpha",
+                "$rainbowpie_localui_this_alpha": "$rainbowpie_ui_theme_global_background_alpha",
+                "variables": [
+                  {
+                    "requires": "$is_pregame",
+                    "$rainbowpie_localui_this_alpha": 0.5
+                  }
+                ]
+              }
+            },
+            {
+              "selector_area@settings_common.selector_area": {
+                "$rainbowpie_localui_scrollbar_enabled": true
+              }
+            },
+            { 
+              "content_area@settings_common.content_area": {
+                "$rainbowpie_localui_scrollbar_enabled": true
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+
+  "header_controls_panel": {
+    "type": "panel",
+    "$rainbowpie_localui_settings_header_extra_controls|default": "common.empty_panel",
+    "controls": [
+      {
+        "section_title_label@rainbowpieui_settings_common.section_title_label": {}
+      },
+      {
+        "copy_and_delete_button@rainbowpieui_settings_common.copy_and_delete_button": {
+          "layer": 1
+        }
+      }
+    ]
+  },
+
+  "icon_delete": {
+    "type": "image",
+    "size": [ 16, 16 ],
+    "texture": "($rainbowpie_ui_path_theme + '/icon/settings/world_edit/delete')",
+    "color": "$text_color"
+  },
+
+  "icon_copy": {
+    "type": "image",
+    "size": [ 12, 12 ],
+    "texture": "($rainbowpie_ui_path_theme + '/icon/settings/world_edit/copy')",
+    "color": "$text_color"
+  },
+
+  "copy_and_delete_button": {
+    "type": "stack_panel",
+    "orientation": "horizontal",
+    "anchor_from": "right_middle",
+    "anchor_to": "right_middle",
+    "size": [ "100%c", "100%" ],
+    "visible": "$is_world_edit",
+    "ignored": "$include_controls_and_settings_sections",
+    "controls": [
+      {
+        "copy_button@common_buttons.light_content_button": {
+          "$button_state_panel": "rainbowpie_ui_button.rainbowpie_ui_content_button",
+          "$pressed_button_name": "copy_world_button",
+          "$button_content": "rainbowpieui_settings_common.icon_copy",
+          "size": [ "100%y", "100%" ],
+          "layer": 2
+        }
+      },
+      {
+        "delete_button@common_buttons.light_content_button": {
+          "$button_state_panel": "rainbowpie_ui_button.rainbowpie_ui_content_button",
+          "$pressed_button_name": "delete_world_button",
+          "$button_content": "rainbowpieui_settings_common.icon_delete",
+          "size": [ "100%y", "100%" ],
+          "layer": 2
+        }
+      }
+    ]
+  },
+
+  "section_title_label@rainbowpie_ui_common.text_label_notheme": {
+    "anchor_from": "right_middle",
+    "anchor_to": "right_middle",
+    "size": [ "62%", "default" ],
+    "layer": 2,
+    "color": "$rainbowpie_ui_theme_topbar_text_color",
+    "text": "#section_title",
+    "text_alignment": "center",
+    "bindings": [
+      {
+        "binding_name": "#section_title"
+      }
+    ]
+  },
+
+  "rainbowpie_ui_option_toggle_state_template@settings_common.option_toggle_state_template": {
+    "offset": [ 0, 0 ],
+    "$rainbowpie_localui_toggle_size|default": [ 30, 16 ],
+    "size": "$rainbowpie_localui_toggle_size",
+    "anchor_from": "$rainbowpie_localui_toggle_anchor",
+    "anchor_to": "$rainbowpie_localui_toggle_anchor",
+    
+    "$rainbowpie_localui_button_color": [],
+    "$rainbowpie_localui_button_alpha": 1.0,
+
+    "$rainbowpie_localui_toggle_anchor|default": "left_middle",
+    "$rainbowpie_localui_state_text|default": "OFF",
+    "$rainbowpie_localui_state_text_on|default": "ON",
+    "$rainbowpie_localui_state_color|default": [ 1.0, 0.333, 0.333 ],
+
+    "$rainbowpie_localui_toggle_state": false,
+
+    "texture": "textures/ui/White",
+    "color": "$rainbowpie_localui_button_color",
+    "alpha": "$rainbowpie_localui_button_alpha",
+    "controls": [
+      {
+        "state_text@rainbowpie_ui_common.text_label_notheme": {
+          "text": "$rainbowpie_localui_state_text",
+          "color": "$rainbowpie_localui_state_color",
+          "layer": 1,
+          "variables": [
+            {
+              "requires": "$rainbowpie_localui_toggle_state",
+              "$rainbowpie_localui_state_text": "$rainbowpie_localui_state_text_on",
+              "$rainbowpie_localui_state_color": [ 0.333, 1.0, 0.333 ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+
+  "rainbowpie_ui_option_toggle_on@rainbowpieui_settings_common.rainbowpie_ui_option_toggle_state_template": {
+    "$rainbowpie_localui_toggle_state": true,
+    "$rainbowpie_localui_button_color": "$rainbowpie_ui_theme_button_background_default_color",
+    "$rainbowpie_localui_button_alpha": "$rainbowpie_ui_theme_button_background_default_alpha"
+  },
+
+  "rainbowpie_ui_option_toggle_off@rainbowpieui_settings_common.rainbowpie_ui_option_toggle_state_template": {
+    "$rainbowpie_localui_button_color": "$rainbowpie_ui_theme_button_background_default_color",
+    "$rainbowpie_localui_button_alpha": "$rainbowpie_ui_theme_button_background_default_alpha"
+  },
+
+  "rainbowpie_ui_option_toggle_on_hover@rainbowpieui_settings_common.rainbowpie_ui_option_toggle_state_template": {
+    "$rainbowpie_localui_toggle_state": true,
+    "$rainbowpie_localui_button_color": "$rainbowpie_ui_theme_button_background_hover_color",
+    "$rainbowpie_localui_button_alpha": "$rainbowpie_ui_theme_button_background_hover_alpha"
+  },
+
+  "rainbowpie_ui_option_toggle_off_hover@rainbowpieui_settings_common.rainbowpie_ui_option_toggle_state_template": {
+    "$rainbowpie_localui_button_color": "$rainbowpie_ui_theme_button_background_hover_color",
+    "$rainbowpie_localui_button_alpha": "$rainbowpie_ui_theme_button_background_hover_alpha"
+  },
+
+  "rainbowpie_ui_option_toggle_on_locked@rainbowpieui_settings_common.rainbowpie_ui_option_toggle_state_template": {
+    "$rainbowpie_localui_toggle_state": true,
+    "$rainbowpie_localui_button_color": "$rainbowpie_ui_theme_button_background_locked_color",
+    "$rainbowpie_localui_button_alpha": "$rainbowpie_ui_theme_button_background_locked_alpha"
+  },
+
+  "rainbowpie_ui_option_toggle_off_locked@rainbowpieui_settings_common.rainbowpie_ui_option_toggle_state_template": {
+    "$rainbowpie_localui_button_color": "$rainbowpie_ui_theme_button_background_locked_color",
+    "$rainbowpie_localui_button_alpha": "$rainbowpie_ui_theme_button_background_locked_alpha"
+  },
+
+  "rainbowpie_ui_toggle_unchecked@rainbowpieui_settings_common.rainbowpie_ui_toggle_button": {
+    // Rainbow Pie UI Variables
+    "$rainbowpie_localui_button_text_default_color|default": "$rainbowpie_ui_theme_toggle_text_default_default_color",
+    "$rainbowpie_localui_button_text_hover_color|default": "$rainbowpie_ui_theme_toggle_text_unchecked_hover_color",
+    "$rainbowpie_localui_button_text_pressed_color|default": "$rainbowpie_ui_theme_toggle_text_unchecked_hover_color",
+
+    "$rainbowpie_localui_button_default_color|default": "$rainbowpie_ui_theme_toggle_background_unchecked_default_color",
+    "$rainbowpie_localui_button_hover_color|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_color",
+    "$rainbowpie_localui_button_pressed_color|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_color",
+    "$rainbowpie_localui_toggle_btbar_color|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_btbar_color",
+
+    "$rainbowpie_localui_button_default_alpha|default": "$rainbowpie_ui_theme_toggle_background_unchecked_default_alpha",
+    "$rainbowpie_localui_button_hover_alpha|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_alpha",
+    "$rainbowpie_localui_button_pressed_alpha|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_alpha",
+    "$rainbowpie_localui_toggle_btbar_alpha|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_btbar_alpha",
+    // Button State
+    "$default_state": true
+  },
+
+  "rainbowpie_ui_toggle_checked@rainbowpieui_settings_common.rainbowpie_ui_toggle_button": {
+    // Rainbow Pie UI Variables
+    "$rainbowpie_localui_button_text_default_color|default": "$rainbowpie_ui_theme_toggle_text_checked_default_color",
+    "$rainbowpie_localui_button_text_hover_color|default": "$rainbowpie_ui_theme_toggle_text_checked_hover_color",
+    "$rainbowpie_localui_button_text_pressed_color|default": "$rainbowpie_ui_theme_toggle_text_checked_hover_color",
+
+    "$rainbowpie_localui_button_default_color|default": "$rainbowpie_ui_theme_toggle_background_checked_default_color",
+    "$rainbowpie_localui_button_hover_color|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_color",
+    "$rainbowpie_localui_button_pressed_color|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_color",
+    "$rainbowpie_localui_toggle_btbar_color|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_btbar_color",
+
+    "$rainbowpie_localui_button_default_alpha|default": "$rainbowpie_ui_theme_toggle_background_checked_default_alpha",
+    "$rainbowpie_localui_button_hover_alpha|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_alpha",
+    "$rainbowpie_localui_button_pressed_alpha|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_alpha",
+    "$rainbowpie_localui_toggle_btbar_alpha|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_btbar_alpha",
+    // Button State
+    "$default_state": true,
+    "$check_state": true
+  },
+
+  "rainbowpie_ui_toggle_unchecked_hover@rainbowpieui_settings_common.rainbowpie_ui_toggle_button": {
+    // Rainbow Pie UI Variables
+    "$rainbowpie_localui_button_text_default_color|default": "$rainbowpie_ui_theme_toggle_text_default_default_color",
+    "$rainbowpie_localui_button_text_hover_color|default": "$rainbowpie_ui_theme_toggle_text_unchecked_hover_color",
+    "$rainbowpie_localui_button_text_pressed_color|default": "$rainbowpie_ui_theme_toggle_text_unchecked_hover_color",
+
+    "$rainbowpie_localui_button_default_color|default": "$rainbowpie_ui_theme_toggle_background_unchecked_default_color",
+    "$rainbowpie_localui_button_hover_color|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_color",
+    "$rainbowpie_localui_button_pressed_color|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_color",
+    "$rainbowpie_localui_toggle_btbar_color|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_btbar_color",
+
+    "$rainbowpie_localui_button_default_alpha|default": "$rainbowpie_ui_theme_toggle_background_unchecked_default_alpha",
+    "$rainbowpie_localui_button_hover_alpha|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_alpha",
+    "$rainbowpie_localui_button_pressed_alpha|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_alpha",
+    "$rainbowpie_localui_toggle_btbar_alpha|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_btbar_alpha",
+    // Button State
+    "$hover_state": true
+  },
+
+  "rainbowpie_ui_toggle_checked_hover@rainbowpieui_settings_common.rainbowpie_ui_toggle_button": {
+    // Rainbow Pie UI Variables
+    "$rainbowpie_localui_button_text_default_color|default": "$rainbowpie_ui_theme_toggle_text_checked_default_color",
+    "$rainbowpie_localui_button_text_hover_color|default": "$rainbowpie_ui_theme_toggle_text_checked_hover_color",
+    "$rainbowpie_localui_button_text_pressed_color|default": "$rainbowpie_ui_theme_toggle_text_checked_hover_color",
+
+    "$rainbowpie_localui_button_default_color|default": "$rainbowpie_ui_theme_toggle_background_checked_default_color",
+    "$rainbowpie_localui_button_hover_color|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_color",
+    "$rainbowpie_localui_button_pressed_color|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_color",
+    "$rainbowpie_localui_toggle_btbar_color|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_btbar_color",
+
+    "$rainbowpie_localui_button_default_alpha|default": "$rainbowpie_ui_theme_toggle_background_checked_default_alpha",
+    "$rainbowpie_localui_button_hover_alpha|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_alpha",
+    "$rainbowpie_localui_button_pressed_alpha|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_alpha",
+    "$rainbowpie_localui_toggle_btbar_alpha|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_btbar_alpha",
+    // Button State
+    "$hover_state": true,
+    "$check_state": true
+  },
+
+  "rainbowpie_ui_toggle_unchecked_locked@rainbowpieui_settings_common.rainbowpie_ui_toggle_button": {
+    // Rainbow Pie UI Variables
+    "$rainbowpie_localui_button_text_color": "$rainbowpie_ui_theme_toggle_text_locked_checked_color",
+
+    "$rainbowpie_localui_button_locked_color|default": "$rainbowpie_ui_theme_toggle_background_locked_default_color",
+    "$rainbowpie_localui_toggle_btbar_color|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_btbar_color",
+
+    "$rainbowpie_localui_button_locked_alpha|default": "$rainbowpie_ui_theme_toggle_background_locked_default_alpha",
+    "$rainbowpie_localui_toggle_btbar_alpha|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_btbar_alpha",
+    // Button State
+    "$locked_state": true
+  },
+
+  "rainbowpie_ui_toggle_checked_locked@rainbowpieui_settings_common.rainbowpie_ui_toggle_button": {
+    // Rainbow Pie UI Variables
+    "$rainbowpie_localui_button_text_color": "$rainbowpie_ui_theme_toggle_text_locked_checked_color",
+
+    "$rainbowpie_localui_button_locked_color|default": "$rainbowpie_ui_theme_toggle_background_locked_checked_color",
+    "$rainbowpie_localui_toggle_btbar_color|default": "$rainbowpie_ui_theme_toggle_background_locked_checked_btbar_color",
+
+    "$rainbowpie_localui_button_locked_alpha|default": "$rainbowpie_ui_theme_toggle_background_locked_checked_alpha",
+    "$rainbowpie_localui_toggle_btbar_alpha|default": "$rainbowpie_ui_theme_toggle_background_locked_checked_btbar_alpha",
+    // Button State
+    "$locked_state": true,
+    "$check_state": true
+  },
+
+  "rainbowpie_ui_toggle_button@rainbowpie_ui_button.rainbowpie_ui_button_default": {
+    "$rainbowpie_localui_toggle_btbar_color|default": [],
+    "$rainbowpie_localui_toggle_btbar_alpha|default": 1.0,
+    "$check_state|default": false,
+    "$button_image_size|default": [ "100%", "100%" ],
+    "$rainbowpie_localui_button_controls": [
+      {
+        "button_glint": {
+          "type": "panel",
+          "size": "$button_image_size",
+          "ignored": "(not $rainbowpie_ui_flag_99d9851a)",
+          "visible": "$button_image_visible",
+          "layer": "$rainbowpie_localui_button_hover_border_layer",
+          "controls": [
+            {
+              "hover@rainbowpie_ui_button.glint_border_base": {
+                "$rainbowpie_localui_glint_size": [ 72, 72 ],
+                "$rainbowpie_localui_glint_alpha": 0.25,
+                "ignored": "(not $hover_state)",
+                "size": [ "100%", "100%" ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": "($rainbowpie_localui_button_hover_border_layer - ($rainbowpie_localui_button_hover_border_layer * 2))"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "button_background": {
+          "type": "image",
+          "ignored": "(not $button_image_visible)",
+          "size": "$button_image_size",
+          "texture": "textures/ui/White",
+          "color": "$rainbowpie_localui_button_color",
+          "alpha": "$rainbowpie_localui_button_alpha",
+          "layer": 1
+        }
+      },
+      {
+        "left_image": {
+          "type": "image",
+          "visible": "$check_state",
+          "anchor_from": "left_middle",
+          "anchor_to": "left_middle",
+          "offset": [ 0, 0 ],
+          "texture": "textures/ui/White",
+          "size": [ 2, "100%" ],
+          "layer": 3,
+          "color": "$rainbowpie_localui_toggle_btbar_color",
+          "alpha": "$rainbowpie_localui_toggle_btbar_alpha"
+        }
+      },
+      {
+        "button_content": {
+          "type": "panel",
+          "$button_content_size|default": [ "100% - 6px", "100% - 6px" ],
+          "size": "$button_content_size",
+
+          "controls": [
+            {
+              "$button_type_panel@$button_type_panel": {
+                "layer": 3
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+
+  "rainbowpie_ui_dropdown_radio_visuals_unchecked@rainbowpieui_settings_common.rainbowpie_ui_dropdown_radio_visuals": {
+    // Rainbow Pie UI Variables
+    "$rainbowpie_localui_button_text_default_color|default": "$rainbowpie_ui_theme_toggle_text_default_default_color",
+    "$rainbowpie_localui_button_text_hover_color|default": "$rainbowpie_ui_theme_toggle_text_unchecked_hover_color",
+    "$rainbowpie_localui_button_text_pressed_color|default": "$rainbowpie_ui_theme_toggle_text_unchecked_hover_color",
+
+    "$rainbowpie_localui_button_default_color|default": "$rainbowpie_ui_theme_toggle_background_unchecked_default_color",
+    "$rainbowpie_localui_button_hover_color|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_color",
+    "$rainbowpie_localui_button_pressed_color|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_color",
+    "$rainbowpie_localui_toggle_btbar_color|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_btbar_color",
+
+    "$rainbowpie_localui_button_default_alpha|default": "$rainbowpie_ui_theme_toggle_background_unchecked_default_alpha",
+    "$rainbowpie_localui_button_hover_alpha|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_alpha",
+    "$rainbowpie_localui_button_pressed_alpha|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_alpha",
+    "$rainbowpie_localui_toggle_btbar_alpha|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_btbar_alpha",
+    // Button State
+    "$default_state": true
+  },
+
+  "rainbowpie_ui_dropdown_radio_visuals_checked@rainbowpieui_settings_common.rainbowpie_ui_dropdown_radio_visuals": {
+    // Rainbow Pie UI Variables
+    "$rainbowpie_localui_button_text_default_color|default": "$rainbowpie_ui_theme_toggle_text_checked_default_color",
+    "$rainbowpie_localui_button_text_hover_color|default": "$rainbowpie_ui_theme_toggle_text_checked_hover_color",
+    "$rainbowpie_localui_button_text_pressed_color|default": "$rainbowpie_ui_theme_toggle_text_checked_hover_color",
+
+    "$rainbowpie_localui_button_default_color|default": "$rainbowpie_ui_theme_toggle_background_checked_default_color",
+    "$rainbowpie_localui_button_hover_color|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_color",
+    "$rainbowpie_localui_button_pressed_color|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_color",
+    "$rainbowpie_localui_toggle_btbar_color|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_btbar_color",
+
+    "$rainbowpie_localui_button_default_alpha|default": "$rainbowpie_ui_theme_toggle_background_checked_default_alpha",
+    "$rainbowpie_localui_button_hover_alpha|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_alpha",
+    "$rainbowpie_localui_button_pressed_alpha|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_alpha",
+    "$rainbowpie_localui_toggle_btbar_alpha|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_btbar_alpha",
+    // Button State
+    "$default_state": true,
+    "$check_state": true
+  },
+
+  "rainbowpie_ui_dropdown_radio_visuals_unchecked_hover@rainbowpieui_settings_common.rainbowpie_ui_dropdown_radio_visuals": {
+    // Rainbow Pie UI Variables
+    "$rainbowpie_localui_button_text_default_color|default": "$rainbowpie_ui_theme_toggle_text_default_default_color",
+    "$rainbowpie_localui_button_text_hover_color|default": "$rainbowpie_ui_theme_toggle_text_unchecked_hover_color",
+    "$rainbowpie_localui_button_text_pressed_color|default": "$rainbowpie_ui_theme_toggle_text_unchecked_hover_color",
+
+    "$rainbowpie_localui_button_default_color|default": "$rainbowpie_ui_theme_toggle_background_unchecked_default_color",
+    "$rainbowpie_localui_button_hover_color|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_color",
+    "$rainbowpie_localui_button_pressed_color|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_color",
+    "$rainbowpie_localui_toggle_btbar_color|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_btbar_color",
+
+    "$rainbowpie_localui_button_default_alpha|default": "$rainbowpie_ui_theme_toggle_background_unchecked_default_alpha",
+    "$rainbowpie_localui_button_hover_alpha|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_alpha",
+    "$rainbowpie_localui_button_pressed_alpha|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_alpha",
+    "$rainbowpie_localui_toggle_btbar_alpha|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_btbar_alpha",
+    // Button State
+    "$hover_state": true
+  },
+
+  "rainbowpie_ui_dropdown_radio_visuals_checked_hover@rainbowpieui_settings_common.rainbowpie_ui_dropdown_radio_visuals": {
+    // Rainbow Pie UI Variables
+    "$rainbowpie_localui_button_text_default_color|default": "$rainbowpie_ui_theme_toggle_text_checked_default_color",
+    "$rainbowpie_localui_button_text_hover_color|default": "$rainbowpie_ui_theme_toggle_text_checked_hover_color",
+    "$rainbowpie_localui_button_text_pressed_color|default": "$rainbowpie_ui_theme_toggle_text_checked_hover_color",
+
+    "$rainbowpie_localui_button_default_color|default": "$rainbowpie_ui_theme_toggle_background_checked_default_color",
+    "$rainbowpie_localui_button_hover_color|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_color",
+    "$rainbowpie_localui_button_pressed_color|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_color",
+    "$rainbowpie_localui_toggle_btbar_color|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_btbar_color",
+
+    "$rainbowpie_localui_button_default_alpha|default": "$rainbowpie_ui_theme_toggle_background_checked_default_alpha",
+    "$rainbowpie_localui_button_hover_alpha|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_alpha",
+    "$rainbowpie_localui_button_pressed_alpha|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_alpha",
+    "$rainbowpie_localui_toggle_btbar_alpha|default": "$rainbowpie_ui_theme_toggle_background_checked_hover_btbar_alpha",
+    // Button State
+    "$hover_state": true,
+    "$check_state": true
+  },
+
+  "rainbowpie_ui_dropdown_radio_visuals_unchecked_locked@rainbowpieui_settings_common.rainbowpie_ui_dropdown_radio_visuals": {
+    // Rainbow Pie UI Variables
+    "$rainbowpie_localui_button_text_color": "$rainbowpie_ui_theme_toggle_text_locked_checked_color",
+
+    "$rainbowpie_localui_button_locked_color|default": "$rainbowpie_ui_theme_toggle_background_locked_default_color",
+    "$rainbowpie_localui_toggle_btbar_color|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_btbar_color",
+
+    "$rainbowpie_localui_button_locked_alpha|default": "$rainbowpie_ui_theme_toggle_background_locked_default_alpha",
+    "$rainbowpie_localui_toggle_btbar_alpha|default": "$rainbowpie_ui_theme_toggle_background_unchecked_hover_btbar_alpha",
+    // Button State
+    "$locked_state": true
+  },
+
+  "rainbowpie_ui_dropdown_radio_visuals_checked_locked@rainbowpieui_settings_common.rainbowpie_ui_dropdown_radio_visuals": {
+    // Rainbow Pie UI Variables
+    "$rainbowpie_localui_button_text_color": "$rainbowpie_ui_theme_toggle_text_locked_checked_color",
+
+    "$rainbowpie_localui_button_locked_color|default": "$rainbowpie_ui_theme_toggle_background_locked_checked_color",
+    "$rainbowpie_localui_toggle_btbar_color|default": "$rainbowpie_ui_theme_toggle_background_locked_checked_btbar_color",
+
+    "$rainbowpie_localui_button_locked_alpha|default": "$rainbowpie_ui_theme_toggle_background_locked_checked_alpha",
+    "$rainbowpie_localui_toggle_btbar_alpha|default": "$rainbowpie_ui_theme_toggle_background_locked_checked_btbar_alpha",
+    // Button State
+    "$locked_state": true,
+    "$check_state": true
+  },
+
+  "rainbowpie_ui_dropdown_radio_visuals@rainbowpie_ui_button.rainbowpie_ui_button_default": {
+    "$rainbowpie_localui_toggle_btbar_color|default": [],
+    "$rainbowpie_localui_toggle_btbar_alpha|default": 1.0,
+    "$check_state|default": false,
+    "$hover_state|default": false,
+    "$button_image_size": [ "100%", "100%" ],
+    "$rainbowpie_localui_dropdown_radio_image|default": false,
+    "$rainbowpie_localui_dropdown_radio_image_texture|default": "",
+    "$radio_label_bindings|default": [],
+    "$rainbowpie_localui_button_controls": [
+      {
+        "button_glint": {
+          "type": "panel",
+          "size": "$button_image_size",
+          "ignored": "(not $rainbowpie_ui_flag_99d9851a)",
+          "visible": "$button_image_visible",
+          "layer": "$rainbowpie_localui_button_hover_border_layer",
+          "controls": [
+            {
+              "hover@rainbowpie_ui_button.glint_border_base": {
+                "$rainbowpie_localui_glint_size": [ 72, 72 ],
+                "$rainbowpie_localui_glint_alpha": 0.25,
+                "ignored": "(not $hover_state)",
+                "size": [ "100%", "100%" ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": "($rainbowpie_localui_button_hover_border_layer - ($rainbowpie_localui_button_hover_border_layer * 2))"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "button_background": {
+          "type": "image",
+          "ignored": "(not $button_image_visible)",
+          "size": "$button_image_size",
+          "texture": "textures/ui/White",
+          "color": "$rainbowpie_localui_button_color",
+          "alpha": "$rainbowpie_localui_button_alpha",
+          "layer": 1
+        }
+      },
+      {
+        "bottom_image": {
+          "type": "image",
+          "visible": "($check_state or ($hover_state and $game_pad))",
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [ 0, 0 ],
+          "texture": "textures/ui/White",
+          "size": [ "100%", 2 ],
+          "layer": 3,
+          "color": "$rainbowpie_localui_toggle_btbar_color",
+          "alpha": "$rainbowpie_localui_toggle_btbar_alpha"
+        }
+      },
+      {
+        "button_content": {
+          "type": "panel",
+          "$button_content_size|default": [ "100% - 6px", "100% - 6px" ],
+          "size": "$button_content_size",
+
+          "controls": [
+            {
+              "icon_image": {
+                "visible": "$rainbowpie_localui_dropdown_radio_image",
+                "type": "image",
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "color": "$rainbowpie_localui_button_text_color",
+                "texture": "$rainbowpie_localui_dropdown_radio_image_texture",
+                "size": [ 16, 16 ],
+                "layer": 3
+              }
+            },
+            {
+              "radio_label@rainbowpie_ui_common.text_label_notheme": {
+                "ignored": "$rainbowpie_localui_dropdown_radio_image",
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "text_alignment": "center",
+                "text": "$radio_label_text",
+                "color": "$rainbowpie_localui_button_text_color",
+                "size": [ "100%", "default" ],
+                "bindings": "$radio_label_bindings",
+                "layer": 4
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+
+  "rainbowpie_ui_radio_with_label": {
+    "type": "panel",
+    "$rainbowpie_localui_dropdown_content_item_size|default": [ "fill", "default" ],
+    "size": "$rainbowpie_localui_dropdown_content_item_size",
+    "$enabled|default": true,
+    "$toggle_state_binding_name|default": "none",
+    "controls": [
+      { "rainbowpie_ui_radio_with_label_core@rainbowpieui_settings_common.rainbowpie_ui_radio_with_label_core": {} }
+    ]
+  },
+
+  "rainbowpie_ui_radio_with_label_core@common.radio_toggle": {
+    "$focus_override_down": "",
+    "$focus_override_up": "",
+    "$focus_override_left": "",
+    "$focus_override_right": "",
+    "$unchecked_control": "rainbowpieui_settings_common.rainbowpie_ui_dropdown_radio_visuals_unchecked",
+    "$checked_control": "rainbowpieui_settings_common.rainbowpie_ui_dropdown_radio_visuals_checked",
+    "$unchecked_hover_control": "rainbowpieui_settings_common.rainbowpie_ui_dropdown_radio_visuals_unchecked_hover",
+    "$checked_hover_control": "rainbowpieui_settings_common.rainbowpie_ui_dropdown_radio_visuals_checked_hover",
+    "$unchecked_locked_control": "rainbowpieui_settings_common.rainbowpie_ui_dropdown_radio_visuals_unchecked_locked",
+    "$unchecked_locked_hover_control": "rainbowpieui_settings_common.rainbowpie_ui_dropdown_radio_visuals_unchecked_locked",
+    "$checked_locked_control": "rainbowpieui_settings_common.rainbowpie_ui_dropdown_radio_visuals_checked_locked",
+    "$checked_locked_hover_control": "rainbowpieui_settings_common.rainbowpie_ui_dropdown_radio_visuals_checked_locked",
+    "$radio_toggle_group": true,
+    "$toggle_name|default": "$toggle_state_binding_name",
+    "$toggle_enabled_binding_name": "$option_enabled_binding_name",
+
+    "enabled": "$enabled",
+    "$toggle_enabled_binding_type": "global",
+    "variables": [
+      {
+        "requires": "(not $option_enabled_binding_name or not $enabled)",
+        "$toggle_enabled_binding_name": "#not_data_bound",
+        "$toggle_enabled_binding_type": "none"
+      }
+    ]
+  }
+}

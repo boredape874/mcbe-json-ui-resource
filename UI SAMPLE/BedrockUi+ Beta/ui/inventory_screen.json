@@ -1,0 +1,314 @@
+{
+  "crafting_arrow": {
+    "controls": [
+      {
+        "quick_crafting@common_buttons.light_glyph_button": {
+          "$button_content": "crafting.arrow_icon",
+          "$focus_border_size": [
+            0,
+            0
+          ],
+          "button_mappings": [
+            {
+              "from_button_id": "button.menu_select",
+              "mapping_type": "double_pressed",
+              "to_button_id": "button.crafting_output_tertiary"
+            }
+          ],
+          "layer": 3,
+          "property_bag": {
+            "#collection_index": 0,
+            "#collection_name": "crafting_output_items"
+          },
+          "size": [
+            18,
+            15
+          ],
+          "type": "button"
+        }
+      }
+    ],
+    "texture": "textures/ui/none"
+  },
+  "crafting_arrow_large": {
+    "controls": [
+      {
+        "quick_crafting@common_buttons.light_content_button": {
+          "button_mappings": [
+            {
+              "from_button_id": "button.menu_select",
+              "mapping_type": "double_pressed",
+              "to_button_id": "button.crafting_output_tertiary"
+            }
+          ],
+          "layer": 5,
+          "property_bag": {
+            "#collection_index": 0,
+            "#collection_name": "crafting_output_items"
+          },
+          "size": [
+            24,
+            18
+          ],
+          "type": "button",
+          "$default_button_texture": "textures/ui/.texture_assets/container/sprites/qc_d",
+          "$hover_button_texture": "textures/ui/.texture_assets/container/sprites/qc_h",
+          "$pressed_button_texture": "textures/ui/.texture_assets/container/sprites/qc_p",
+          "$focus_border_size": [
+            0,
+            0
+          ],
+          "$button_content": "crafting.qc_hover"
+        }
+      }
+    ],
+    "texture": "textures/ui/none"
+  },
+  "arrow_icon": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/container/sprites/arrow",
+    "controls": [
+      {
+        "hover@common.ct_hover": {
+          "$hvofs": [
+            8,
+            8
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$cthvtxt": "inventory.quick_craft.tip"
+        }
+      }
+    ]
+  },
+  "qc_hover": {
+    "type": "panel",
+    "controls": [
+      {
+        "hover@common.ct_hover": {
+          "$hvofs": [
+            6,
+            8
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$cthvtxt": "inventory.quick_craft.tip"
+        }
+      }
+    ]
+  },
+  "toolbar_panel/toolbar_background/toolbar_stack_panel/help_button_panel/help_button": {
+    "ignored": true
+  },
+  "crafting_grid_2x2/crafting_input_item_top_left": {
+    "$background_images": "crafting.crafting_container_cell_images"
+  },
+  "crafting_grid_2x2/crafting_input_item_top_right": {
+    "$background_images": "crafting.crafting_container_cell_images"
+  },
+  "crafting_grid_2x2/crafting_input_item_bot_left": {
+    "$background_images": "crafting.crafting_container_cell_images"
+  },
+  "crafting_grid_2x2/crafting_input_item_bot_right": {
+    "$background_images": "crafting.crafting_container_cell_images"
+  },
+  "work_bench_panel_3x3/inventory_label": {
+    "offset": [
+      -21,
+      76
+    ]
+  },
+  "crafting_label": {
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "work_bench_panel_3x3/work_bench_output_grid": {
+    "offset": [
+      90,
+      30
+    ]
+  },
+  "player_inventory/hotbar_grid": {
+    "controls": [
+      {
+        "quick_loot_bg@common.ql_bg": {
+          "$ql_offset": [
+            165,
+            -67
+          ],
+          "$da_bottom_most": false
+        }
+      },
+      {
+        "hotbar_grid_template": {
+          "type": "grid",
+          "size": [
+            162,
+            18
+          ],
+          "grid_dimensions": [
+            9,
+            1
+          ],
+          "grid_item_template": "common.grid_item_for_hotbar",
+          "collection_name": "hotbar_items"
+        }
+      }
+    ]
+  },
+  "inventory_container_item/item_selected_image": {
+    "ignored": true
+  },
+  "scroll_panel": {
+    "$touch": false
+  },
+  "inventory_container_item@common.container_item": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "highlight@item_rarity.item_rarity_highlight": {
+              "layer": 6,
+              "$h_size": [
+                "100%",
+                "100%"
+              ],
+              "$h_alpha": 0.65
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "recipe_book": {
+    "$ql_anchor": "bottom_middle",
+    "$ql_offset": [
+      319721813761523,
+      319721813761523
+    ]
+  },
+  "recipe_inventory_screen_content": {
+    "modifications": [
+      {
+        "control_name": "content_stack_panel",
+        "operation": "remove"
+      },
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": {
+          "recipe_main@recipe_book.main_panel": {}
+        }
+      }
+    ]
+  },
+  "top_tab@common_toggles.light_content_toggle": {
+    "$toggle_focus_enabled": false,
+    "$toggle_name": "navigation_tab",
+    "$toggle_group_default_selected": "$construction_index",
+    "$button_content": "crafting.empty_tab_panel",
+    "$allow_controller_back_button_mapping": "$is_ps4",
+    "$default_texture": "textures/ui/bl_bt",
+    "$hover_texture": "textures/ui/bl_bt",
+    "$pressed_texture": "textures/ui/bl_bt",
+    "$pressed_no_hover_texture": "textures/ui/bl_bt"
+  },
+  "filter_toggle": {
+    "ignored": true
+  },
+  "crafting_screen": {
+    "$is_crafting": true
+  },
+  "survival_panel_top_half": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "close@common.close_button_pl": {
+              "$cl_anchor": "top_right",
+              "offset": [
+                16,
+                0
+              ],
+              "$button_pressed_offset": [
+                0,
+                0
+              ],
+              "size": [
+                15,
+                15
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "crafting_panel_top_half": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "close@common.close_button_pl": {
+              "$cl_anchor": "top_right",
+              "offset": [
+                16,
+                0
+              ],
+              "$button_pressed_offset": [
+                0,
+                0
+              ],
+              "size": [
+                15,
+                15
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "array_name": "controls",
+        "operation": "insert_back",
+        "value": {
+          "cl_container": {
+            "type": "image",
+            "texture": "textures/ui/.texture_assets/container/crafting_table",
+            "size": [
+              176,
+              83
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "output_grid_3x3/work_bench_output": {
+    "$background_images": "crafting.new_crafting_container_cell_images"
+  },
+  "new_container_cell_images@crafting.container_cell_images": {
+    "controls": [
+      {
+        "cell_red@crafting.new_cell_image_red": {}
+      }
+    ]
+  },
+  "crafting_input_grid_item": {
+    "$background_images": "crafting.new_crafting_container_cell_images"
+  },
+  "new_crafting_container_cell_images@crafting.new_container_cell_images": {
+    "$cell_images_binding_condition": "always"
+  },
+  "new_cell_image_red@crafting.cell_image_red": {
+    "texture": "textures/ui/recipe_book_red_button"
+  }
+}

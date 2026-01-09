@@ -1,0 +1,52 @@
+// toggles should look like this
+// toggle_group_forced_index is the index of the toggle
+// toggle_group_default_selected is the default active one 
+// toggle_view_binding_name is the name we will be using later 
+"custom_toggle@common_toggles.light_text_toggle": {
+    "$toggle_name": "our_toggle",
+    "$button_text": "1",
+    "size": [30, 15],
+    "$toggle_view_binding_name": "view_toggle1",
+    "$radio_toggle_group": true,
+    "$toggle_group_default_selected": 1,
+    "$toggle_group_forced_index": 1
+}
+
+"custom_toggle@common_toggles.light_text_toggle": {
+    "$toggle_name": "our_toggle",
+    "$button_text": "2",
+    "size": [30, 15],
+    "$toggle_view_binding_name": "view_toggle2",
+    "$radio_toggle_group": true,
+    "$toggle_group_forced_index": 2
+}
+
+// now that we have toggles lets bind some elements to them 
+// let say we have panel1 and panel2
+"panel1": {
+  //...
+  "bindings": [
+  {
+    "binding_type": "view",
+    "source_control_name": "toggle1",
+    "source_property_name": "#toggle_state",
+    "target_property_name": "#visible"
+  }
+  ]
+}
+
+"panel2": {
+  //...
+  "bindings": [
+  {
+    "binding_type": "view",
+    "source_control_name": "toggle2",
+    "source_property_name": "#toggle_state",
+    "target_property_name": "#visible"
+  }
+  ]
+}
+
+// this will make the panels visible when the toggle in there binding is clicked
+// keep in mind if a toggle is clicked the other toggle will pop up
+// making it switch between the tow

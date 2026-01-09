@@ -1,0 +1,30 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "JSON UI #3",
+        "description": "JSON UI Grids Example",
+        "uuid": "9a5e17d3-8ca7-4f5c-83c2-c1177ac988ec",
+        "version": [0, 0, 1],
+        "min_engine_version": [1, 20, 0]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "49da1514-2614-49c2-a5b3-59ae21c85e67",
+            "version": [1, 0, 0]
+        },
+        {
+            "type": "script",
+            "uuid": "db7397bd-a1a5-4f48-933c-e88d1af1f1fe",
+            "entry": "scripts/main.js",
+            "version": [1, 0, 0]
+        }
+    ],
+    "dependencies": [
+        { "module_name": "@minecraft/server", "version": "1.6.0" },
+        { "module_name": "@minecraft/server-ui", "version": "1.1.0" }
+    ],
+    "metadata": {
+        "url": "https://youtu.be/zWecyvsbKHY?si=pua0J1CzVyQWylAe"
+    }
+}

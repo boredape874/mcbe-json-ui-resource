@@ -1,0 +1,38 @@
+{
+  "namespace": "warnings",
+  "pwrcontent": {
+    "type": "panel",
+    "controls": [
+      {
+        "bd": {
+          "type": "image",
+          "texture": "textures/ui/black_ovr",
+          "size": [
+            "100%sm+8px",
+            "100%sm+4px"
+          ],
+          "controls": [
+            {
+              "tdg": {
+                "type": "image",
+                "texture": "textures/ui/thin_dialog",
+                "size": [
+                  "100%+8px",
+                  "100%+8px"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "txt": {
+          "type": "label",
+          "text_alignment": "center",
+          "text": "§l§cWarning!§r§f\n\n§ePocket ui§f is currently §cusupported.§f\nChange your §eUi Profile§f to §aClassic ui§f\nto prevent any errors!\n\nopen §aSettings > Video > Ui Profile > Classic\n§f"
+        }
+      }
+    ],
+    "ignored": "(not $pocket_screen)"
+  }
+}

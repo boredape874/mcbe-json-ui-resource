@@ -1,0 +1,281 @@
+{
+  "namespace": "runeui-brewing_table",
+  "element_modal": {
+    "type": "panel",
+    "$runeui:form_condition": "(not((#title_text - 'herblore.potionSelection.title' - 'herblore.decant.title') = #title_text))",
+    "bindings": [
+      { "binding_name": "#title_text" },
+      { "binding_type": "view",
+        "source_property_name": "$runeui:form_condition",
+        "target_property_name": "#visible"
+    }],
+    "controls": [
+      { "gradient@runeui-common.gradient_background": {}},
+      { "modal@runeui-form.main_panel_no_buttons": {
+          "size": [ 236, 200 ],
+          "$title_text_color": [ 0.756, 0.466, 0.929 ],
+          "$panel_indent_size": [ "100% - 6px", "100% - 26px" ],
+          "$panel_indent_offset": [ 0, 23 ],
+          "$custom_background": "runeui-brewing_table.dialog",
+          "$rc_template": "runeui-brewing_table.scrolling_panel_modal",
+          "$rc_custom_background": "runeui-brewing_table.background",
+          "$rc_custom_background_size": [ "100%", "100%" ],
+          "layer": 4
+      }}
+  ]},
+  "element": {
+    "type": "panel",
+    "$runeui:form_condition": "(not((#title_text - 'herblore.potionSelection.title' - 'herblore.decant.title') = #title_text))",
+    "bindings": [
+      { "binding_name": "#title_text" },
+      { "binding_type": "view",
+        "source_property_name": "$runeui:form_condition",
+        "target_property_name": "#visible"
+    }],
+    "controls": [
+      { "gradient@runeui-common.gradient_background": {}},
+      { "form@runeui-form.main_panel_no_buttons": {
+          "size": [ 236, 200 ],
+          "$title_text_color": [ 0.756, 0.466, 0.929 ],
+          "$panel_indent_size": [ "100% - 6px", "100% - 26px" ],
+          "$panel_indent_offset": [ 0, 23 ],
+          "$custom_background": "runeui-brewing_table.dialog",
+          "$rc_template": "runeui-brewing_table.scrolling_panel",
+          "$rc_custom_background": "runeui-brewing_table.background",
+          "$rc_custom_background_size": [ "100%", "100%" ],
+          "layer": 4
+      }}
+  ]},
+  "dialog@runeui-form.element_factory": {
+    "size": [ "100%", "100%" ],
+    "$runeui:panel_control": "runeui-brewing_table.dialog_core",
+    "$runeui:condition": "$runeui:form_condition"
+  },
+  "background@runeui-form.element_factory": {
+    "size": [ "100%", "100%" ],
+    "$runeui:panel_control": "runeui-brewing_table.background_core",
+    "$runeui:condition": "$runeui:form_condition"
+  },
+  "background_core": {
+    "type": "panel",
+    "size": [ "100%", "100%" ],
+    "clips_children": true,
+    "controls": [
+      { "background_gradient@runeui-common.gradient_background_black": {}},
+      { "panel_background": {
+          "type": "image",
+          "texture": "textures/ui/brewing_table/brewing_background",
+          "layer": 1,
+          "tiled": true
+      }}
+  ]},
+  "dialog_core": {
+    "type": "panel",
+    "size": [ "100%", "100%" ],
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "controls": [
+      { "toolbar@runeui-form.form_style_toolbar": {
+          "$runeui:custom_toolbar": true,
+          "$runeui:help_button": false,
+          "$runeui:custom_toolbar_content": "runeui-brewing_table.info_extra"
+      }},
+      { "styler@runeui-form.form_style_main": {}},
+      { "divider@runeui-common.title_bar_divider": {}},
+      { "decent_button@runeui-brewing_table.decent_button": {}}
+  ]},
+  "info_extra": {
+    "type": "panel",
+    "controls": [
+      { "help_brewing@runeui-common.off_dialog": {
+          "$rc_hover_word": "runeui.help.brewingtable",
+          "$rc_offdialog_offset": [ -19, 3 ],
+          "$rc_offdialog_content": "runeui-common.help_button",
+          "bindings": [
+            { "binding_name": "#title_text" },
+            { "binding_type": "view",
+              "source_property_name": "(not((#title_text - 'herblore.potionSelection.title') = #title_text))",
+              "target_property_name": "#visible"
+          }]
+      }},
+      { "help_decanting@runeui-common.off_dialog": {
+          "$rc_hover_word": "runeui.help.decantingtable",
+          "$rc_offdialog_offset": [ -19, 3 ],
+          "$rc_offdialog_content": "runeui-common.help_button",
+          "bindings": [
+            { "binding_name": "#title_text" },
+            { "binding_type": "view",
+              "source_property_name": "(not((#title_text - 'herblore.decant.title') = #title_text))",
+              "target_property_name": "#visible"
+          }]
+      }}
+  ]},
+  "decent_button": {
+    "type": "collection_panel",
+    "size": [ 15, 15 ],
+    "anchor_from": "top_right",
+    "anchor_to": "top_right",
+    "offset": [ -40, 3 ],
+    "layer": 10,
+    "factory":{
+      "name": "buttons",
+      "control_name": "runeui-brewing_table.decent_button_core"
+    },
+    "collection_name": "form_buttons",
+    "bindings": [
+      { "binding_name": "#form_button_length",
+        "binding_name_override": "#collection_length"
+  }]},
+  "decent_button_core": {
+    "type": "panel",
+    "bindings":[
+      { "binding_name": "#form_button_text",
+        "binding_type": "collection",
+        "binding_collection_name": "form_buttons"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(not ((#form_button_text - 'herblore.decant.title') = #form_button_text))",
+        "target_property_name": "#visible"
+    }],
+    "controls": [
+      { "button@common_buttons.light_text_button": {
+          "$pressed_button_name": "button.form_button_click",
+          "$button_text_binding_type": "collection",
+          "$button_text_grid_collection_name": "form_buttons",
+          "$button_text_max_size": [ "100%", 20 ],
+          "$button_image_size": [ "100%", "100%" ],
+          "$border_visible": false,
+          "$border_alpha": 0,
+          "$button_image_fill": true,
+          "$focus_border_size_override": [ 0, 0 ],
+          "$button_type_panel": "runeui-brewing_table.crafting_icon",
+          "$default_button_texture": "textures/ui/form_button",
+          "$hover_button_texture": "textures/ui/form_button_pressed",
+          "$pressed_button_texture": "textures/ui/form_button_pressed",
+          "$locked_button_texture": "textures/ui/form_button",
+          "$default_text_color": [ 0.85, 0.85, 0.85 ],
+          "$hover_text_color": "$dark_button_hover_text_color",
+          "$pressed_text_color": "$dark_button_pressed_text_color",
+          "$locked_text_color": "$dark_button_locked_text_color",
+          "bindings": [
+            { "binding_type": "collection_details",
+              "binding_collection_name": "form_buttons"
+          }]
+      }}
+  ]},
+  "crafting_icon@runeui-common.help_button_default": {
+    "texture": "textures/ui/crafting_icon_1",
+    "size": [ 12, 12 ],
+    "offset": [ 0, -1 ],
+    "controls": [
+      { "item_details_label": {
+          "ignored": "(not($hover_state or $pressed_state))",
+          "type": "label",
+          "text": "#form_button_text",
+          "text_alignment": "left",
+          "max_size": [ 300, "default" ],
+          "layer": 200,
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "offset": [ 0, 19 ],
+          "shadow": true,
+          "bindings": [
+            { "binding_type": "collection_details",
+              "binding_collection_name": "form_buttons"
+            },
+            { "binding_name": "#form_button_text",
+              "binding_type": "collection",
+              "binding_collection_name": "form_buttons"
+          }],
+          "controls": [
+            { "background": {
+                "type": "image",
+                "layer": -10,
+                "size": [ "100% + 14px", "100% + 12px" ],
+                "texture": "textures/ui/general_textbox"
+            }},
+            { "shadow": {
+                "type": "image",
+                "layer": -11,
+                "alpha": 0.5,
+                "size": [ "100% + 14px", "100% + 12px" ],
+                "texture": "textures/ui/hud_tip_text_background",
+                "offset": [ 2, 2 ]
+            }}
+      ]}}
+  ]},
+  "scrolling_panel@runeui-form.long_form_scrolling_panel": {
+    "$scrolling_content": "runeui-brewing_table.scrolling_content"
+  },
+  "scrolling_content": {
+    "type": "stack_panel",
+    "size": [ "100%", "100%c" ],
+    "orientation": "vertical",
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "use_child_anchors": true,
+    "controls": [
+      { "padding_00": { "type": "panel", "size": [ "100%", 3 ]}},
+      { "label_offset_panel@runeui-common.dialog_box": {}},
+      { "padding": { "type": "panel", "size": [ "100%", 10 ]}},
+      { "wrapping_panel": {
+          "type": "panel",
+          "size": [ "100% - 12px", "100%c" ],
+          "controls": [
+            { "element@runeui-form.element_factory": {
+                "layer": 30,
+                "size": [ "100%", "100%c" ],
+                "$runeui:panel_control": "runeui-brewing_table.grid_button_panel_padding",
+                "$runeui:condition": "$runeui:form_condition"
+            }}
+      ]}}
+  ]},
+  "grid_button_panel_padding": {
+    "type": "grid",
+    "size": [ "100%", "100%c" ],
+    "grid_item_template": "runeui-common.grid_button_core",
+		"grid_rescaling_type": "horizontal",
+		"collection_name": "form_buttons",
+		"bindings": [
+			{	"binding_name": "#form_button_length" },
+      { "binding_type": "view",
+        "source_property_name": "(#form_button_length - 1)",
+        "target_property_name": "#maximum_grid_items"
+      }
+	]},
+  "scrolling_panel_modal@runeui-form.custom_form_panel": {
+    "$scrolling_content": "runeui-brewing_table.scrolling_modal"
+  },
+  "scrolling_modal": {
+    "type": "stack_panel",
+    "size": [ "100%", "100%c" ],
+    "orientation": "vertical",
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "use_child_anchors": true,
+    "controls": [
+      { "padding": { "type": "panel", "size": [ "100%", 3 ]}},
+      { "generated_form@runeui-form.generated_contents": {}},
+      { "submit_button@common_buttons.light_text_button": {
+          "$pressed_button_name": "button.submit_custom_form",
+          "size": [ "100% - 8px", 32 ],
+          "$button_image_size": [ "100%", "100%" ],
+          "$border_visible": false,
+          "$border_alpha": 0,
+          "$button_image_fill": true,
+          "$default_button_texture": "textures/ui/form_button",
+          "$hover_button_texture": "textures/ui/form_button_pressed",
+          "$pressed_button_texture": "textures/ui/form_button_pressed",
+          "$locked_button_texture": "textures/ui/form_button",
+          "$default_text_color": [ 0.85, 0.85, 0.85 ],
+          "$hover_text_color": "$dark_button_hover_text_color",
+          "$pressed_text_color": "$dark_button_pressed_text_color",
+          "$locked_text_color": "$dark_button_locked_text_color",
+          "$button_text": "Craft!",
+          "bindings": [
+            { "binding_name": "#submit_button_visible",
+              "binding_name_override": "#visible"
+          }]
+      }}
+  ]}
+}

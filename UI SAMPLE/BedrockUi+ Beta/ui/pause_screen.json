@@ -1,0 +1,312 @@
+{
+  "pause_screen@common.base_screen": {
+    "variables": [
+      {
+        "requires": "$ignore_edu_pause",
+        "$screen_content": "pause.pause_screen_root",
+        "$screen_bg_content": "pause.screen_background"
+      },
+      {
+        "requires": "(not $ignore_edu_pause)",
+        "$screen_content": "edu_pause.pause_screen_content"
+      }
+    ],
+    "$use_loading_bars": false
+  },
+  "pause_screen_root": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "controls": [
+      {
+        "pause_screen_content@pause.pause_screen_content": {
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "hud_menu",
+              "source_property_name": "(not #toggle_state)",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "quit_confirm_dialog@pause.quit_confirm_dialog_panel": {}
+      },
+      {
+        "menu_button_close@menu.menu_button_close": {
+          "anchor_to": "top_left",
+          "anchor_from": "top_left",
+          "offset": [
+            63,
+            2
+          ],
+          "$button_text": "Menu",
+          "$default_texture": "textures/ui/button_borderless_light",
+          "$pressed_texture": "textures/ui/button_borderless_lighthover",
+          "$default_border_visible": true,
+          "$hover_border_visible": true
+        }
+      },
+      {
+        "menu_button@menu.menu_button": {
+          "anchor_to": "top_left",
+          "anchor_from": "top_left",
+          "offset": [
+            63,
+            2
+          ],
+          "$button_text": "Menu",
+          "$pressed_texture": "textures/ui/button_borderless_lighthover",
+          "$default_texture": "textures/ui/button_borderless_light",
+          "$default_border_visible": true,
+          "$hover_border_visible": true
+        }
+      }
+    ]
+  },
+  "screen_background": {
+    "type": "image",
+    "texture": "textures/ui/screen_background",
+    "layer": -10,
+    "ignored": "$is_holographic",
+    "$screen_background_alpha|default": 0.35,
+    "alpha": "$screen_background_alpha",
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "hud_menu",
+        "source_property_name": "(not #toggle_state)",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+  "menu_button@common_toggles.light_text_toggle": {
+    "$default_texture": "textures/ui/.texture_assets/.hud_images/menu_ic_d",
+    "$hover_texture": "textures/ui/.texture_assets/.hud_images/menu_ic_h",
+    "$pressed_texture": "textures/ui/.texture_assets/.hud_images/menu_ic_p",
+    "$pressed_no_hover_texture": "textures/ui/.texture_assets/.hud_images/menu_ic_h",
+    "$locked_texture": "textures/ui/.texture_assets/.hud_images/menu_ic_d",
+    "$hover_border_visible": false,
+    "$default_border_visible": false,
+    "offset": [
+      -47.5,
+      0
+    ],
+    "size": [
+      20,
+      20
+    ],
+    "$toggle_view_binding_name": "hud_menu"
+  },
+  "menu_background@pause.transparent_background": {
+    "controls": [
+      {
+        "button_panel": {
+          "type": "stack_panel",
+          "size": [
+            "100% - 8px",
+            "100%c"
+          ],
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "controls": [
+            {
+              "return_to_game_button@pause.return_to_game_button": {}
+            },
+            {
+              "return@pause.vertical_padding": {}
+            },
+            {
+              "realms_stories_button_panel@pause.realms_stories_button_panel": {}
+            },
+            {
+              "realms_stories@pause.vertical_padding": {
+                "bindings": [
+                  {
+                    "binding_name": "#is_realm_level",
+                    "binding_name_override": "#visible",
+                    "binding_type": "global"
+                  }
+                ]
+              }
+            },
+            {
+              "settings_button@pause.settings_button": {}
+            },
+            {
+              "settings@pause.vertical_padding": {}
+            },
+            {
+              "buy_button@pause.buy_button": {}
+            },
+            {
+              "buy@pause.vertical_padding": {
+                "bindings": [
+                  {
+                    "binding_name": "#is_trial_version",
+                    "binding_name_override": "#visible",
+                    "binding_type": "global"
+                  }
+                ]
+              }
+            },
+            {
+              "store_button_panel@pause.store_button_panel": {}
+            },
+            {
+              "server@pause.vertical_padding": {
+                "ignored": "$is_secondary_client",
+                "bindings": [
+                  {
+                    "binding_name": "#store_button_visible",
+                    "binding_name_override": "#visible",
+                    "binding_type": "global"
+                  }
+                ]
+              }
+            },
+            {
+              "quit_button@pause.quit_button": {}
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "quit_confirm_button_template@common_toggles.light_text_toggle": {
+    "$radio_toggle_group": true,
+    "$toggle_name": "quco",
+    "$toggle_group_default_selected": 0
+  },
+  "quit_button@pause.quit_confirm_button_template": {
+    "$toggle_view_binding_name": "open_qd",
+    "$button_text": "pauseScreen.quit",
+    "size": [
+      "100%",
+      28
+    ],
+    "$toggle_group_forced_index": 1,
+    "$hover_texture": "textures/ui/button_borderless_light"
+  },
+  "quit_cancel@pause.quit_confirm_button_template": {
+    "$toggle_view_binding_name": "close_qd",
+    "$toggle_group_forced_index": 0,
+    "$button_text": "controller.buttonTip.cancel",
+    "$toggle_default_state": true,
+    "$focus_border_visible": [
+      0,
+      0
+    ]
+  },
+  "quit_confirm_dialog_panel": {
+    "type": "image",
+    "controls": [
+      {
+        "blacvgbpt": {
+          "type": "input_panel",
+          "size": [
+            "1000%",
+            "1000%"
+          ],
+          "prevent_touch_input": true,
+          "controls": [
+            {
+              "blacvgbpt": {
+                "type": "image",
+                "texture": "textures/ui/black_ovr",
+                "alpha": 0.7
+              }
+            }
+          ]
+        }
+      },
+      {
+        "bdbd": {
+          "type": "image",
+          "texture": "textures/ui/dialog_background_hollow_1"
+        }
+      },
+      {
+        "blacvgb": {
+          "type": "image",
+          "texture": "textures/ui/black_ovr",
+          "size": [
+            "100%-16px",
+            "100%-99px"
+          ],
+          "offset": [
+            0,
+            -26.5
+          ],
+          "controls": [
+            {
+              "warning_text@t.l": {
+                "text": "quit.confirmation.warning",
+                "font_type": "smooth",
+                "$ach": "top_left",
+                "offset": [
+                  2,
+                  2
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "buttons_stack@t.vsp": {
+          "size": [
+            "100%cm",
+            "100%cm"
+          ],
+          "controls": [
+            {
+              "leave@common_buttons.light_text_button": {
+                "$button_text": "menu.quit",
+                "size": "$btsz",
+                "$pressed_button_name": "button.menu_quit"
+              }
+            },
+            {
+              "pd22@t.p": {
+                "size": [
+                  0,
+                  2
+                ]
+              }
+            },
+            {
+              "qccc@pause.quit_cancel": {
+                "size": "$btsz"
+              }
+            }
+          ],
+          "$btsz": [
+            168,
+            30
+          ],
+          "offset": [
+            0,
+            18
+          ]
+        }
+      }
+    ],
+    "size": [
+      182,
+      146
+    ],
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "open_qd",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "layer": 40008
+  }
+}

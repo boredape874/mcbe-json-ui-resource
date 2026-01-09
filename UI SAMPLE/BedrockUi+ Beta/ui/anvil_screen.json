@@ -1,0 +1,45 @@
+{
+  "anvil_panel/root_panel/common_panel": {
+    "$dialog_background": "anvil.bg_texture",
+    "$show_close_button": false
+  },
+  "anvil_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "close@common.close_button_pl": {
+              "offset": [
+                99,
+                -74
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "bg_texture": {
+    "texture": "textures/ui/.texture_assets/container/anvil",
+    "type": "image"
+  },
+  "title_label": {
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "anvil_item_slot/container_item": {
+    "$background_images": "anvil.anvil_cell"
+  },
+  "anvil_cell": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/container/cells/anvil_cell_image"
+  },
+  "text_edit_control@common.text_edit_box": {
+    "max_length": 9999
+  }
+}

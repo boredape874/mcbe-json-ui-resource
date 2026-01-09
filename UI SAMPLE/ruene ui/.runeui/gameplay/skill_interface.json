@@ -1,0 +1,112 @@
+{
+  "namespace": "runeui-skill_interface",
+  "root_panel": {
+    "type": "panel",
+    "controls": [
+      { "core@runeui-skill_interface.core": {}}
+  ]},
+  "core": {
+    "type": "panel",
+    "bindings": [
+      { "binding_type": "view",
+        "source_control_name": "koala_title_data_control",
+        "source_property_name": "#preserved_text",
+        "target_property_name": "#preserved_text"
+      },
+      // Apparently this doesn't show up without spacing???
+      { "binding_type": "view",
+        "source_property_name": "(('§z') + ( #preserved_text - ('%.211s' * #preserved_text)) ) = 1",
+        "target_property_name": "#visible"
+    }],
+    "controls": [
+      { "skill_interface_image": {
+          "type": "image",
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "texture": "textures/ui/skill_interface_NEW",
+          "layer": -10,
+          "size": [ 110, 99 ],
+          "offset": [ 0, 0 ]
+      }},
+      { "agility_level@runeui-skill_interface.element_level": {
+          "offset": [ -78, -28.5 ],
+          "$label_preserved": "%.231s"
+      }},
+      { "attack_level@runeui-skill_interface.element_level": {
+          "offset": [ -42, -28.5 ],
+          "$label_preserved": "%.241s"
+      }},
+      { "constitution_level@runeui-skill_interface.element_level": {
+          "offset": [ -6, -28.5 ],
+          "$label_preserved": "%.250s"
+      }},
+      { "defense_level@runeui-skill_interface.element_level": {
+          "offset": [ -78, -14.5 ],
+          "$label_preserved": "%.261s"
+      }},
+      { "digging_level@runeui-skill_interface.element_level": {
+          "offset": [ -42, -14.5 ],
+          "$label_preserved": "%.272s"
+      }},
+      { "farming_level@runeui-skill_interface.element_level": {
+          "offset": [ -6, -14.5 ],
+          "$label_preserved": "%.283s"
+      }},
+      { "herblore_level@runeui-skill_interface.element_level": {
+          "offset": [ -42, -0.5 ],
+          "$label_preserved": "%.295s"
+      }},
+      { "mining_level@runeui-skill_interface.element_level": {
+          "offset": [ -6, -0.5 ],
+          "$label_preserved": "%.305s"
+      }},
+      { "prayer_level@runeui-skill_interface.element_level": {
+          "offset": [ -78, 13.5 ],
+          "$label_preserved": "%.315s"
+      }},
+      { "ranged_level@runeui-skill_interface.element_level": {
+          "offset": [ -42, 13.5 ],
+          "$label_preserved": "%.325s"
+      }},
+      //woodcutting
+      { "woodcutting_level@runeui-skill_interface.element_level": {
+          "offset": [ -78, 27 ],
+          "$label_preserved": "%.337s"
+      }},
+      //thieving
+      { "thieving_level@runeui-skill_interface.element_level": {
+          "offset": [ -42, 27 ],
+          "$label_preserved": "%.352s"
+      }},
+      //smithing
+      { "smelting_level@runeui-skill_interface.element_level": {
+          "offset": [ -6, 13.5 ],
+          "$label_preserved": "%.374s"
+      }},
+      { "total_level@runeui-skill_interface.element_level": {
+          "color": [ 0.85, 0.85, 0.85 ],
+          "size": [ 24, 8 ],
+          "offset": [ -52, 41 ],
+          "$label_preserved": "%.218s"
+      }},
+      {
+        "fletching_level@runeui-skill_interface.element_level": {
+            "offset": [ -78, -0.5],
+            "$label_preserved": "%.384s"
+        }
+      },
+      { "combat_level@runeui-skill_interface.element_level": {
+          "color": [ 0.85, 0.85, 0.85 ],
+          "offset": [ -17, 41 ],
+          "$label_preserved": "%.362s"
+      }}
+  ]},
+  "element_level@runeui-gameplay.element_label_renderer": {
+    "text_alignment": "center",
+    "shadow": true,
+    "anchor_from": "right_middle",
+    "anchor_to": "right_middle",
+    "size": [ 18, 8 ],
+    "color": [ 0.89, 0.67, 0.17 ]
+  }
+}

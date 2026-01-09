@@ -1,0 +1,323 @@
+HideHud.TipShow.name=Ketuk Disini Untuk Menampilkan Hud Kembali!
+cmode.debug.name=Mode: Kreatif
+smode.debug.name=Mode: Bertahan Hidup
+wnm.debug.name=Nama Dunia: 
+wld.debug.name=§lDunia
+pyr.debug.name=§lPemain
+debug.item_name.name=Nama Item: 
+iid.debug.name=§lID
+sel.debug.name=Item Dipilih: 
+debug.chunk.name=Posisi Chunk: 
+playerlist.players.name: Pemain
+bt.bg.potion=Ramuan
+bt.bg.splash.potion=Ramuan Percikan
+bt.bg.lingering.potion=Ramuan Menetap
+bt.bg.extended.potion=Perpanjang Durasi Ramuan
+bt.bg.level_2.potion=Ramuan Level II
+bt.bg.effect.potion=Efek Ramuan
+tg.hideguihb.name=Hotbar
+tg.hideguitop.name=Atas
+entity.villager.armor=armorer Pembuat Baju Zirah	#
+entity.villager.butcher=butcher Tukang Daging	#
+entity.villager.cartographer=cartographer Kartografer	#
+entity.villager.cleric=cleric Pendeta	#
+entity.villager.farmer=farmer Petani	#
+entity.villager.fisherman=fisherman Nelayan	#
+entity.villager.fletcher=fletcher Pembuat Panah	#
+entity.villager.leather=leather Perajin Kulit	#
+entity.villager.librarian=librarian Pustakawan	#
+entity.villager.shepherd=shepherd Penggembala	#
+entity.villager.tool=tool Pembuat Alat	#
+entity.villager.weapon=weapon Pembuat Senjata	#
+entity.villager.mason=mason Tukang Batu	#
+entity.wandering_trader.name=wandering Pedagang Keliling	#
+inv.destroy.name=Hancurkan Item
+item.search.placeholder=Cari...
+chat.notes.placeholder=Tulis Catatanmu Disini. §c[Perhatian!] Catatan akan hilang jika kamu keluar dari dunia!
+menu.event=Acara
+menu.show_coordinate.warning=Kamu harus mengaktifkan "Tampilkan Koordinat" terlebih dahulu untuk menggunakan fitur ini!
+quit.confirmation.warning=Kamu ingin Keluar dari Duniamu?
+
+quickMode.default=Mode: Default
+quickMode.move=Mode: Pindahkan
+quickMode.dropOne=Mode: Jatuhkan Satu
+quickMode.dropAll=Mode: Jatuhkan Semua
+
+brewing.search_potion=Cari Ramuan...
+brewing.extend=Diperpanjang
+brewing.setup=Mari Memulai
+
+ui.furnace.label=Tungku
+ui.smelter.label=Tanur Tiup
+ui.smoker.label=Tungku Asap
+ui.brewing_stand.label=Dudukan Peramuan
+ui.enchanting_table.label=Meja Sihir
+
+item.black_bundle=§0§r§fBundel Hitam	#
+item.white_bundle=§f§r§fBundel Putih	#
+item.red_bundle=§4§r§fBundel Merah	#
+item.orange_bundle=§6§r§fBundel Oranye	#
+item.yellow_bundle=§e§r§fBundel Kuning	#
+item.green_bundle=§a§r§fBundel Hijau	#
+item.lime_bundle=§a§a§r§fBundel Hijau Pupus	#
+item.brown_bundle=§0§6§r§fBundel Cokelat	#
+item.light_gray_bundle=§7§r§fBundel Abu-Abu Muda	#
+item.light_blue_bundle=§b§r§fBundel Biru Muda	#
+item.blue_bundle=§9§r§fBundel Biru	#
+item.gray_bundle=§8§r§fBundel Abu-Abu	#
+item.pink_bundle=§c§r§fBundel Merah Muda	#
+item.magenta_bundle=§d§r§fBundel Magenta	#
+item.purple_bundle=§5§r§fBundel Ungu	#
+item.cyan_bundle=§9§b§r§fBundel Sian	#
+
+entity.ender_dragon.name=§1§rNaga Ender
+entity.wither.name=§0§rWither
+raid.name=§2§rSerbuan
+
+inventory.quick_craft.tip=Tekan dua kali
+
+switch.to.nether=Ganti ke nether
+switch.to.overworld=Ganti ke overworld
+
+hud.menu.crosshair_section=Penunjuk
+hud.menu.gamma_section=Gamma
+hud.menu.hotbar_section=Hotbar
+hud.menu.modules_section=Modul
+
+menu.mute_chat.switch=Bisukan Obrolan
+menu.hide_item_enchant.switch=Sembunyikan Deskripsi Item
+menu.hide_oscc.switch=Sembunyikan OSCC
+menu.hide_vignette.switch=Sembunyikan Vignet
+
+## use "" as "/", "" as "(", "" as ")", "" as "+"
+
+potion.potency.1=	#
+potion.potency.2=	#
+potion.potency.3=	#
+potion.potency.4=	#
+potion.potency.5=	#
+enchantment.level.1=	#
+enchantment.level.2=	#
+enchantment.level.3=	#
+enchantment.level.4=	#
+enchantment.level.5=	#
+enchantment.level.6=	#
+
+## light level 15
+
+tile.beacon.name=Suar 	#
+tile.conduit.name=Konduit 	#
+item.fireball.name=Bom Api 	#
+item.flint_and_steel.name=Batu Api dan Baja 	#
+tile.sea_pickle.name=Teripang 	#
+tile.pearlescent_froglight.name=Lampu Katak Mutiara 	#
+tile.verdant_froglight.name=Lampu Katak Hijau Daun 	#
+tile.ochre_froglight.name=Lampu Katak Oker 	#
+tile.glowstone.name=Batu Bersinar 	#
+tile.lit_pumpkin.name=Jack o'Lantern 	#
+tile.lantern.name=Lentera 	#
+tile.campfire.name=Api Unggun 	#
+item.bucketLava.name=Ember Lahar 	#
+tile.shroomlight.name=Jamur Menyala 	#
+tile.seaLantern.name=Lentera Laut 	#
+tile.redstone_lamp.name=Lampu Batu Merah 	#
+tile.respawn_anchor.name=Munculkan Kembali Jangkar 	#
+
+## light level 14
+
+tile.torch.name=Obor 	#
+tile.end_rod.name=Tongkat End 	#
+item.glow_berries.name=Beri Bersinar    	#
+
+## light level 13
+
+tile.smoker.name=Tungku Asap 	#
+tile.furnace.name=Tungku 	#
+tile.blast_furnace.name=Tanur Tiup 	#
+
+## Light level 12
+
+tile.candle.name=Lilin 	#
+tile.white_candle.name=Lilin Putih 	#
+tile.orange_candle.name=Lilin Oranye 	#
+tile.magenta_candle.name=Lilin Magenta 	#
+tile.light_blue_candle.name=Lilin Biru Muda 	#
+tile.yellow_candle.name=Lilin Kuning 	#
+tile.lime_candle.name=Lilin Hijau Limau 	#
+tile.pink_candle.name=Lilin Merah Muda 	#
+tile.gray_candle.name=Lilin Abu-Abu 	#
+tile.light_gray_candle.name=Lilin Abu-Abu Muda 	#
+tile.cyan_candle.name=Lilin Sian 	#
+tile.purple_candle.name=Lilin Ungu 	#
+tile.blue_candle.name=Lilin Biru 	#
+tile.brown_candle.name=Lilin Cokelat 	#
+tile.green_candle.name=Lilin Hijau 	#
+tile.red_candle.name=Lilin Merah 	#
+tile.black_candle.name=Lilin Hitam 	#
+
+## Light level 11
+
+tile.portal.name=Portal 	#
+
+## Light level 10
+
+tile.crying_obsidian.name=Obsidian Menangis 	#
+tile.soul_campfire.name=Api Unggun Jiwa 	#
+tile.soul_lantern.name=Lentera Jiwa 	#
+tile.soul_torch.name=Obor Jiwa 	#
+
+## Light level 9
+
+tile.redstone_ore.name=Bijih Batu Merah 	#
+tile.deepslate_redstone_ore.name=Bijih Batu Merah Batu Tulis Dalam 	#
+
+## Light level 7
+
+tile.redstone_torch.name=Obor Batu Merah 	#
+tile.glow_lichen.name=Lichen Bersinar 	#
+tile.enchanting_table.name=Meja Sihir 	#
+tile.enderChest.name=Peti Ender 	#
+
+## Light level 6
+
+tile.sculk_catalyst.name=Katalis Sculk 	#
+
+## Light level 5
+
+tile.amethyst_cluster.name=Kluster Amethyst 	#
+
+## Light level 4
+
+tile.large_amethyst_bud.name=Kuncup Amethyst Besar 	#
+
+## Light level 3
+
+tile.magma.name=Blok Magma 	#
+
+## Light level 2
+
+tile.medium_amethyst_bud.name=Kuncup Amethyst Sedang 	#
+
+## Light level 1
+
+tile.small_amethyst_bud.name=Kuncup Amethyst Kecil 	#
+tile.dragon_egg.name=Telur Naga 	#
+tile.brown_mushroom.name=Jamur Cokelat 	#
+item.brewing_stand.name=Dudukan Peramuan 	#
+tile.sculk_sensor.name=Sensor Sculk 	#
+tile.end_portal_frame.name=Bingkai Portal End 	#
+
+## Hunger points 14
+
+item.cake.name=Kue   	#
+
+## Hunger points 13
+
+item.suspicious_stew.name=Semur Mencurigakan   	#
+
+## Hunger points 10
+
+item.rabbit_stew.name=Semur Kelinci   	#
+
+## Hunger points 8
+
+item.steak.name=Bistik   	#
+item.cooked_beef.name=Bistik   	#
+item.cooked_porkchop.name=Potongan Daging Babi Matang   	#
+item.pumpkin_pie.name=Pai labu   	#
+
+## Hunger points 6
+
+item.golden_carrot.name=Wortel Emas   	#
+item.cooked_salmon.name=Salmon Matang   	#
+item.muttonCooked.name=Daging Domba Matang   	#
+item.cooked_chicken.name=Ayam Matang   	#
+item.beetroot_soup.name=Sup Ubi Bit Merah   	#
+item.mushroom_stew.name=Semur Jamur   	#
+item.honey_bottle.name=Botol Madu   	#
+
+## Hunger points 5
+
+item.cooked_rabbit.name=Kelinci Matang   	#
+item.cooked_fish.name=Kod Matang   	#
+item.bread.name=Roti   	#
+item.baked_potato.name=Kentang Panggang   	#
+
+## Hunger points 4
+
+item.rotten_flesh.name=Daging Busuk   	#
+item.golden_apple.name=Apel Emas   	#
+item.appleEnchanted.name=Apel Emas Ajaib   	#
+item.apple.name=Apel   	#
+item.chorus_fruit.name=Buah Chorus   	#
+
+## Hunger points 3
+
+item.beef.name=Daging Mentah   	#
+item.rabbit.name=Kelinci Mentah   	#
+item.porkchop.name=Potongan Daging Babi Mentah   	#
+item.carrot.name=Wortel   	#
+
+## Hunger points 2
+
+item.cookie.name=Kukis   	#
+item.poisonous_potato.name=Kentang Beracun   	#
+item.melon.name=Irisan Melon   	#
+item.chicken.name=Ayam Mentah   	#
+item.sweet_berries.name=Buah Beri Manis   	#
+item.salmon.name=Salmon Mentah   	#
+item.spider_eye.name=Mata Laba-Laba   	#
+item.muttonRaw.name=Daging Domba Mentah   	#
+item.fish.name=Kod Mentah   	#
+
+## Hunger points 1
+
+item.clownfish.name=Ikan Tropis   	#
+item.pufferfish.name=Ikan Buntal   	#
+item.potato.name=Kentang   	#
+item.dried_kelp.name=Rumput Laut Kering   	#
+item.beetroot.name=Ubi Bit Merah   	#
+
+## enchant
+
+enchantment.arrowDamage= Kekuatan	#
+enchantment.arrowFire= Api	#
+enchantment.arrowInfinite= Tak Terbatas	#
+enchantment.arrowKnockback= Tinjuan	#
+enchantment.crossbowMultishot= Tembakan Beruntun	#
+enchantment.crossbowPiercing= Tajam	#
+enchantment.crossbowQuickCharge= Isi Cepat	#
+enchantment.curse.binding= Kutukan Mengikat	#
+enchantment.curse.vanishing= Kutukan Menghilang	#
+enchantment.damage.all= Ketajaman	#
+enchantment.damage.arthropods= Kutukan Artropoda	#
+enchantment.damage.undead= Pukul	#
+enchantment.digging= Efisiensi	#
+enchantment.durability= Tak Terpatahkan	#
+enchantment.fire= Aspek Api	#
+enchantment.fishingSpeed= Pancing	#
+enchantment.frostwalker= Pejalan Es	#
+enchantment.heavy_weapon.breach= Pelanggaran	#
+enchantment.heavy_weapon.density= Kepadatan	#
+enchantment.heavy_weapon.windburst= Semburan Angin	#
+enchantment.knockback= Pukul Mundur	#
+enchantment.lootBonus= Penjarahan	#
+enchantment.lootBonusDigger= Keberuntungan	#
+enchantment.lootBonusFishing= Keberuntungan Laut	#
+enchantment.mending= Perbaikan	#
+enchantment.oxygen= Pernapasan	#
+enchantment.protect.all= Perlindungan	#
+enchantment.protect.explosion= Perlindungan Ledakan	#
+enchantment.protect.fall= Jatuh Seperti Bulu	#
+enchantment.protect.fire= Perlindungan Api	#
+enchantment.protect.projectile= Perlindungan Proyektil	#
+enchantment.soul_speed= Kecepatan Jiwa	#
+enchantment.swift_sneak= Menyelinap dengan Gesit	#
+enchantment.thorns= Duri	#
+enchantment.untouching= Sentuhan Sutra	#
+enchantment.waterWalker= Penjelajah Kedalaman	#
+enchantment.waterWorker= Afinitas Air	#
+enchantment.tridentChanneling= Penyaluran	#
+enchantment.tridentLoyalty= Loyalitas	#
+enchantment.tridentRiptide= Gelombang Pasang	#
+enchantment.tridentImpaling= Penusukan	#

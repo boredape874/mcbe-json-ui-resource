@@ -1,0 +1,35 @@
+// This is a method I came up with recently for determining how many characters are in a string. I messed around quite a bit with different format specifiers (%s, %d, %c, etc.) trying to find a good solution, but I couldn't find anything straightforward which worked. After trying out a few different equations, I came up with the binding below to count a string length up to 99 characters (can be expanded). If anyone knows any simpler methods/alternatives please let me know, as it'd be nice to have something less complex.
+
+"string_length_label": {
+    "type": "label",
+    "text": "#text",
+    "property_bag": {
+      "#s": "a string of text"
+    },
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_property_name": "(9 - (('%010s' * #s = 0) + ('%020s' * #s = 0) + ('%030s' * #s = 0) + ('%040s' * #s = 0) + ('%050s' * #s = 0) + ('%060s' * #s = 0) + ('%070s' * #s = 0) + ('%080s' * #s = 0) + ('%090s' * #s = 0)))",
+        "target_property_name": "#sd10"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(#s - (('%.' + (#sd10 * 10) + 's') * #s))",
+        "target_property_name": "#s1"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(9 - (('%01s' * #s1 = 0) + ('%02s' * #s1 = 0) + ('%03s' * #s1 = 0) + ('%04s' * #s1 = 0) + ('%05s' * #s1 = 0) + ('%06s' * #s1 = 0) + ('%07s' * #s1 = 0) + ('%08s' * #s1 = 0) + ('%09s' * #s1 = 0)))",
+        "target_property_name": "#sd1"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "('title length: ' + ((#sd10 * 10) + #sd1))",
+        "target_property_name": "#text"
+      }
+    ]
+  },
+
+//   NOTE: The output for the length can be a variable or binding, since the calculations can be done using variables as well. Some strings won't be handled correctly, such as numerical strings or string with special operators. This can be fixed by adding a character in front of the string before the equation and removing 1 from the length at the end. This is good if you wanted to get the size/digits of a number for instance, since you can add a character at the start to convert the number to a string and read its length.
+
+// To explain a bit how it works, the binding #sd10 represents the number of string characters in the 10s place while #sd1 represents the 1s place. These are obtained using the format ('%0Xs' * #s), where #s is the string and multiplying by '%0Xs' returns the string if the string is greater than X characters and returns 0 if the string is less than X characters.

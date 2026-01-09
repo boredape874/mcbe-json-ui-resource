@@ -1,0 +1,115 @@
+{
+  "input_item_slot@common.container_item": {
+    "$background_images": "loom.loom_cell"
+  },
+  "dye_item_slot@common.container_item": {
+    "$background_images": "loom.loom_cell"
+  },
+  "material_item_slot@common.container_item": {
+    "$background_images": "loom.loom_cell"
+  },
+  "result_item_slot@common.container_item": {
+    "$background_images": "common.empty_panel"
+  },
+  "toolbar_panel/toolbar_background/toolbar_stack_panel/help_button_panel/help_button": {
+    "ignored": true
+  },
+  "right_panel/common_panel": {
+    "$dialog_background": "loom.bg_texture"
+  },
+  "bg_texture": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/container/loom"
+  },
+  "loom_cell": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/container/cells/loom_cell_image"
+  },
+  "banner_outline": {
+    "texture": "textures/ui/Black"
+  },
+  "loom_label": {
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "input_slots_stack_panel/padding_1": {
+    "size": [
+      16,
+      0
+    ]
+  },
+  "input_slots_stack_panel/padding_2": {
+    "size": [
+      16,
+      0
+    ]
+  },
+  "top_half_stack_panel": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "controls": [
+      {
+        "input_slots_holder": {
+          "type": "panel",
+          "size": [
+            "100%c",
+            "100%c"
+          ],
+          "controls": [
+            {
+              "input_slots_stack_panel@loom.input_slots_stack_panel": {}
+            }
+          ],
+          "offset": [
+            -17,
+            0
+          ]
+        }
+      },
+      {
+        "result_item_slot_holder": {
+          "type": "panel",
+          "size": [
+            "100%c",
+            "100%c"
+          ],
+          "controls": [
+            {
+              "result_item_slot@loom.result_item_slot": {}
+            }
+          ],
+          "offset": [
+            63,
+            20
+          ]
+        }
+      },
+      {
+        "result_banner_outline@loom.banner_outline": {
+          "size": [
+            "100%c + 2px",
+            "100%c + 2px"
+          ],
+          "layer": 1,
+          "controls": [
+            {
+              "result_banner_renderer@loom.result_banner_renderer": {
+                "layer": 1
+              }
+            }
+          ],
+          "offset": [
+            63,
+            -17
+          ]
+        }
+      }
+    ]
+  }
+}

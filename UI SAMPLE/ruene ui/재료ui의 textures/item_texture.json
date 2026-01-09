@@ -1,0 +1,2361 @@
+{
+  "resource_pack-name": "vanilla",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "pharaoh_tomb": {
+      "textures": "textures/items/exploration/records/pharaoh_tomb"
+    },
+    "pharaoh_tomb_fragment": {
+      "textures": "textures/items/exploration/records/pharaoh_tomb_fragment"
+    },
+    "adventure": {
+      "textures": "textures/items/exploration/records/adventure"
+    },
+    "adventure_fragment": {
+      "textures": "textures/items/exploration/records/adventure_fragment"
+    },
+    "barbarianism": {
+      "textures": "textures/items/exploration/records/barbarianism"
+    },
+    "barbarianism_fragment": {
+      "textures": "textures/items/exploration/records/barbarianism_fragment"
+    },
+    "beneath_the_stronghold": {
+      "textures": "textures/items/exploration/records/beneath_the_stronghold"
+    },
+    "beneath_the_stronghold_fragment": {
+      "textures": "textures/items/exploration/records/beneath_the_stronghold_fragment"
+    },
+    "dogs_of_war": {
+      "textures": "textures/items/exploration/records/dogs_of_war"
+    },
+    "dogs_of_war_fragment": {
+      "textures": "textures/items/exploration/records/dogs_of_war_fragment"
+    },
+    "end": {
+      "textures": "textures/items/exploration/records/end"
+    },
+    "end_fragment": {
+      "textures": "textures/items/exploration/records/end_fragment"
+    },
+    "jungle_trouble": {
+      "textures": "textures/items/exploration/records/jungle_trouble"
+    },
+    "jungle_trouble_fragment": {
+      "textures": "textures/items/exploration/records/jungle_trouble_fragment"
+    },
+    "medieval": {
+      "textures": "textures/items/exploration/records/medieval"
+    },
+    "medieval_fragment": {
+      "textures": "textures/items/exploration/records/medieval_fragment"
+    },
+    "nether_realm": {
+      "textures": "textures/items/exploration/records/nether_realm"
+    },
+    "nether_realm_fragment": {
+      "textures": "textures/items/exploration/records/nether_realm_fragment"
+    },
+    "out_at_the_mines": {
+      "textures": "textures/items/exploration/records/out_at_the_mines"
+    },
+    "out_at_the_mines_fragment": {
+      "textures": "textures/items/exploration/records/out_at_the_mines_fragment"
+    },
+    "sea_shanty": {
+      "textures": "textures/items/exploration/records/sea_shanty"
+    },
+    "sea_shanty_fragment": {
+      "textures": "textures/items/exploration/records/sea_shanty_fragment"
+    },
+    "spooky": {
+      "textures": "textures/items/exploration/records/spooky"
+    },
+    "spooky_fragment": {
+      "textures": "textures/items/exploration/records/spooky_fragment"
+    },
+    "stratosphere": {
+      "textures": "textures/items/exploration/records/stratosphere"
+    },
+    "stratosphere_fragment": {
+      "textures": "textures/items/exploration/records/stratosphere_fragment"
+    },
+    "village": {
+      "textures": "textures/items/exploration/records/village"
+    },
+    "village_fragment": {
+      "textures": "textures/items/exploration/records/village_fragment"
+    },
+    "zamorak_zoo": {
+      "textures": "textures/items/exploration/records/zamorak_zoo"
+    },
+    "zamorak_zoo_fragment": {
+      "textures": "textures/items/exploration/records/zamorak_zoo_fragment"
+    },
+    "ranged_skillcape": {
+      "textures": "textures/items/skillcapes/ranged_skillcape"
+    },
+    "agility_skillcape": {
+      "textures": "textures/items/skillcapes/agility_skillcape"
+    },
+    "thieving_skillcape": {
+      "textures": "textures/items/skillcapes/thieving_skillcape"
+    },
+    "defense_skillcape": {
+      "textures": "textures/items/skillcapes/defense_skillcape"
+    },
+    "attack_skillcape": {
+      "textures": "textures/items/skillcapes/attack_skillcape"
+    },
+    "prayer_skillcape": {
+      "textures": "textures/items/skillcapes/prayer_skillcape"
+    },
+    "constitution_skillcape": {
+      "textures": "textures/items/skillcapes/constitution_skillcape"
+    },
+    "farming_skillcape": {
+      "textures": "textures/items/skillcapes/farming_skillcape"
+    },
+    "mining_skillcape": {
+      "textures": "textures/items/skillcapes/mining_skillcape"
+    },
+    "woodcutting_skillcape": {
+      "textures": "textures/items/skillcapes/woodcutting_skillcape"
+    },
+    "digging_skillcape": {
+      "textures": "textures/items/skillcapes/digging_skillcape"
+    },
+    "herblore_skillcape": {
+      "textures": "textures/items/skillcapes/herblore_skillcape"
+    },
+    "smithing_skillcape": {
+      "textures": "textures/items/skillcapes/smithing_skillcape"
+    },
+    "graceful_boots": {
+      "textures": "textures/items/agility/graceful_boots"
+    },
+    "graceful_leggings": {
+      "textures": "textures/items/agility/graceful_leggings"
+    },
+    "graceful_top": {
+      "textures": "textures/items/agility/graceful_top"
+    },
+    "graceful_hood": {
+      "textures": "textures/items/agility/graceful_hood"
+    },
+    "iron_helm": {
+      "textures": "textures/items/defense/iron_helm"
+    },
+    "iron_platebody": {
+      "textures": "textures/items/defense/iron_platebody"
+    },
+    "iron_platelegs": {
+      "textures": "textures/items/defense/iron_platelegs"
+    },
+    "iron_boots": {
+      "textures": "textures/items/defense/iron_boots"
+    },
+    "steel_helm": {
+      "textures": "textures/items/defense/steel_helm"
+    },
+    "steel_platebody": {
+      "textures": "textures/items/defense/steel_platebody"
+    },
+    "steel_platelegs": {
+      "textures": "textures/items/defense/steel_platelegs"
+    },
+    "steel_boots": {
+      "textures": "textures/items/defense/steel_boots"
+    },
+    "black_helm": {
+      "textures": "textures/items/defense/black_helm"
+    },
+    "black_platebody": {
+      "textures": "textures/items/defense/black_platebody"
+    },
+    "black_platelegs": {
+      "textures": "textures/items/defense/black_platelegs"
+    },
+    "black_boots": {
+      "textures": "textures/items/defense/black_boots"
+    },
+    "gold_helm": {
+      "textures": "textures/items/defense/gold_helm"
+    },
+    "gold_platebody": {
+      "textures": "textures/items/defense/gold_platebody"
+    },
+    "gold_platelegs": {
+      "textures": "textures/items/defense/gold_platelegs"
+    },
+    "gold_boots": {
+      "textures": "textures/items/defense/gold_boots"
+    },
+    "mithril_helm": {
+      "textures": "textures/items/defense/mithril_helm"
+    },
+    "mithril_platebody": {
+      "textures": "textures/items/defense/mithril_platebody"
+    },
+    "mithril_platelegs": {
+      "textures": "textures/items/defense/mithril_platelegs"
+    },
+    "mithril_boots": {
+      "textures": "textures/items/defense/mithril_boots"
+    },
+    "adamant_helm": {
+      "textures": "textures/items/defense/adamant_helm"
+    },
+    "adamant_platebody": {
+      "textures": "textures/items/defense/adamant_platebody"
+    },
+    "adamant_platelegs": {
+      "textures": "textures/items/defense/adamant_platelegs"
+    },
+    "adamant_boots": {
+      "textures": "textures/items/defense/adamant_boots"
+    },
+    "rune_helm": {
+      "textures": "textures/items/defense/rune_helm"
+    },
+    "rune_platebody": {
+      "textures": "textures/items/defense/rune_platebody"
+    },
+    "rune_platelegs": {
+      "textures": "textures/items/defense/rune_platelegs"
+    },
+    "rune_boots": {
+      "textures": "textures/items/defense/rune_boots"
+    },
+    "wooden_sword": {
+      "textures": "textures/items/tools/wooden_sword"
+    },
+    "steel_sword": {
+      "textures": "textures/items/tools/steel_sword"
+    },
+    "iron_sword": {
+      "textures": "textures/items/tools/iron_sword"
+    },
+    "gold_sword": {
+      "textures": "textures/items/tools/gold_sword"
+    },
+    "black_sword": {
+      "textures": "textures/items/tools/black_sword"
+    },
+    "mithril_sword": {
+      "textures": "textures/items/tools/mithril_sword"
+    },
+    "adamant_sword": {
+      "textures": "textures/items/tools/adamant_sword"
+    },
+    "rune_sword": {
+      "textures": "textures/items/tools/rune_sword"
+    },
+    "wooden_hoe": {
+      "textures": "textures/items/tools/wooden_hoe"
+    },
+    "steel_hoe": {
+      "textures": "textures/items/tools/steel_hoe"
+    },
+    "iron_hoe": {
+      "textures": "textures/items/tools/iron_hoe"
+    },
+    "gold_hoe": {
+      "textures": "textures/items/tools/gold_hoe"
+    },
+    "black_hoe": {
+      "textures": "textures/items/tools/black_hoe"
+    },
+    "mithril_hoe": {
+      "textures": "textures/items/tools/mithril_hoe"
+    },
+    "adamant_hoe": {
+      "textures": "textures/items/tools/adamant_hoe"
+    },
+    "rune_hoe": {
+      "textures": "textures/items/tools/rune_hoe"
+    },
+    "wooden_shovel": {
+      "textures": "textures/items/tools/wooden_shovel"
+    },
+    "steel_shovel": {
+      "textures": "textures/items/tools/steel_shovel"
+    },
+    "iron_shovel": {
+      "textures": "textures/items/tools/iron_shovel"
+    },
+    "gold_shovel": {
+      "textures": "textures/items/tools/gold_shovel"
+    },
+    "black_shovel": {
+      "textures": "textures/items/tools/black_shovel"
+    },
+    "mithril_shovel": {
+      "textures": "textures/items/tools/mithril_shovel"
+    },
+    "adamant_shovel": {
+      "textures": "textures/items/tools/adamant_shovel"
+    },
+    "rune_shovel": {
+      "textures": "textures/items/tools/rune_shovel"
+    },
+    "wooden_axe": {
+      "textures": "textures/items/tools/wooden_axe"
+    },
+    "steel_axe": {
+      "textures": "textures/items/tools/steel_axe"
+    },
+    "iron_axe": {
+      "textures": "textures/items/tools/iron_axe"
+    },
+    "gold_axe": {
+      "textures": "textures/items/tools/gold_axe"
+    },
+    "black_axe": {
+      "textures": "textures/items/tools/black_axe"
+    },
+    "mithril_axe": {
+      "textures": "textures/items/tools/mithril_axe"
+    },
+    "adamant_axe": {
+      "textures": "textures/items/tools/adamant_axe"
+    },
+    "rune_axe": {
+      "textures": "textures/items/tools/rune_axe"
+    },
+    "wooden_pickaxe": {
+      "textures": "textures/items/tools/wooden_pickaxe"
+    },
+    "steel_pickaxe": {
+      "textures": "textures/items/tools/steel_pickaxe"
+    },
+    "iron_pickaxe": {
+      "textures": "textures/items/tools/iron_pickaxe"
+    },
+    "gold_pickaxe": {
+      "textures": "textures/items/tools/gold_pickaxe"
+    },
+    "black_pickaxe": {
+      "textures": "textures/items/tools/black_pickaxe"
+    },
+    "mithril_pickaxe": {
+      "textures": "textures/items/tools/mithril_pickaxe"
+    },
+    "adamant_pickaxe": {
+      "textures": "textures/items/tools/adamant_pickaxe"
+    },
+    "rune_pickaxe": {
+      "textures": "textures/items/tools/rune_pickaxe"
+    },
+    "rogue_boots": {
+      "textures": "textures/items/thieving/rogue_boots"
+    },
+    "rogue_mask": {
+      "textures": "textures/items/thieving/rogue_mask"
+    },
+    "rogue_top": {
+      "textures": "textures/items/thieving/rogue_top"
+    },
+    "rogue_trousers": {
+      "textures": "textures/items/thieving/rogue_trousers"
+    },
+    "purple_party_hat": {
+      "textures": "textures/items/thieving/purple_party_hat"
+    },
+    "royal_blue_party_hat": {
+      "textures": "textures/items/exploration/royal_blue_party_hat"
+    },
+    "forest_green_party_hat": {
+      "textures": "textures/items/exploration/forest_green_party_hat"
+    },
+    "silver_party_hat": {
+      "textures": "textures/items/exploration/silver_party_hat"
+    },
+    "ore_party_hat": {
+      "textures": "textures/items/exploration/ore_party_hat"
+    },
+    "tree_party_hat": {
+      "textures": "textures/items/exploration/tree_party_hat"
+    },
+    "dirt_party_hat": {
+      "textures": "textures/items/exploration/dirt_party_hat"
+    },
+    "stat_tracker": {
+      "textures": "textures/items/exploration/stat_tracker"
+    },
+    "options": {
+      "textures": "textures/items/exploration/options_icon"
+    },
+    "blood_red_party_hat": {
+      "textures": "textures/items/tools/blood_red_party_hat"
+    },
+    "bones": {
+      "textures": "textures/items/prayer/bones"
+    },
+    "big_bones": {
+      "textures": "textures/items/prayer/big_bones"
+    },
+    "burnt_bones": {
+      "textures": "textures/items/prayer/burnt_bones"
+    },
+    "dragon_bones": {
+      "textures": "textures/items/prayer/dragon_bones"
+    },
+    "warden_core": {
+      "textures": "textures/items/prayer/warden_core"
+    },
+    "wither_spine": {
+      "textures": "textures/items/prayer/wither_spine"
+    },
+    "shade_remains": {
+      "textures": "textures/items/prayer/shade_remains"
+    },
+    "stats_viewer": {
+      "textures": "textures/items/stats/stats_icon"
+    },
+    "magma_cube_remains": {
+      "textures": "textures/items/prayer/magma_cube_remains"
+    },
+    "ghast_remains": {
+      "textures": "textures/items/prayer/ghast_remains"
+    },
+    "slime_remains": {
+      "textures": "textures/items/prayer/slime_remains"
+    },
+    "gilded_altar_centerpiece": {
+      "textures": "textures/items/prayer/gilded_altar_centerpiece"
+    },
+    "dark_green_party_hat": {
+      "textures": "textures/items/exploration/dark_green_party_hat"
+    },
+    "leather_boots": {
+      "textures": "textures/items/defense/leather_boots.png"
+    },
+    "leather_boots_dyed": {
+      "textures": "textures/items/defense/leather_boots.tga"
+    },
+    "leather_body": {
+      "textures": "textures/items/defense/leather_body.png"
+    },
+    "leather_body_dyed": {
+      "textures": "textures/items/defense/leather_body.tga"
+    },
+    "leather_leggings": {
+      "textures": "textures/items/defense/leather_leggings.png"
+    },
+    "leather_leggings_dyed": {
+      "textures": "textures/items/defense/leather_leggings.tga"
+    },
+    "leather_cap": {
+      "textures": "textures/items/defense/leather_cap.png"
+    },
+    "leather_cap_dyed": {
+      "textures": "textures/items/defense/leather_cap.tga"
+    },
+    "iron_ingot": {
+      "textures": "textures/items/ingots/iron_ingot"
+    },
+
+    "adamant_ingot": {
+      "textures": "textures/items/ingots/adamant_ingot"
+    },
+    "rune_ingot": {
+      "textures": "textures/items/ingots/rune_ingot"
+    },
+    "mithril_ingot": {
+      "textures": "textures/items/ingots/mithril_ingot"
+    },
+    "steel_ingot": {
+      "textures": "textures/items/ingots/steel_ingot"
+    },
+    "black_ingot": {
+      "textures": "textures/items/ingots/black_ingot"
+    },
+    "copper_ingot": {
+      "textures": "textures/items/ingots/copper_ingot"
+    },
+    "copper_helm": {
+      "textures": "textures/items/defense/copper_helm"
+    },
+    "copper_platebody": {
+      "textures": "textures/items/defense/copper_platebody"
+    },
+    "copper_platelegs": {
+      "textures": "textures/items/defense/copper_platelegs"
+    },
+    "copper_boots": {
+      "textures": "textures/items/defense/copper_boots"
+    },
+    "copper_sword": {
+      "textures": "textures/items/tools/copper_sword"
+    },
+    "copper_pickaxe": {
+      "textures": "textures/items/tools/copper_pickaxe"
+    },
+    "copper_axe": {
+      "textures": "textures/items/tools/copper_axe"
+    },
+    "copper_shovel": {
+      "textures": "textures/items/tools/copper_shovel"
+    },
+    "copper_hoe": {
+      "textures": "textures/items/tools/copper_hoe"
+    },
+    "fancy_boots": {
+      "textures": "textures/items/exploration/fancy_boots"
+    },
+    "fighting_boots": {
+      "textures": "textures/items/exploration/fighting_boots"
+    },
+    "adamant_ore": {
+      "textures": "textures/items/ores/adamant_ore"
+    },
+    "raw_copper": {
+      "textures": "textures/items/ores/copper_ore"
+    },
+    "raw_iron": {
+      "textures": "textures/items/ores/iron_ore"
+    },
+    "mithril_ore": {
+      "textures": "textures/items/ores/mithril_ore"
+    },
+    "rune_ore": {
+      "textures": "textures/items/ores/rune_ore"
+    },
+    "gold_nugget": {
+      "textures": "textures/items/ingots/gold_nugget"
+    },
+    "gold_ingot": {
+      "textures": "textures/items/ingots/gold_ingot"
+    },
+    "iron_nugget": {
+      "textures": "textures/items/ingots/iron_nugget"
+    },
+    "uncut_emerald": {
+      "textures": "textures/items/ores/uncut_emerald_gem"
+    },
+    "uncut_jade": {
+      "textures": "textures/items/ores/uncut_jade_gem"
+    },
+    "uncut_opal": {
+      "textures": "textures/items/ores/uncut_opal_gem"
+    },
+    "uncut_red_topaz": {
+      "textures": "textures/items/ores/uncut_red_topaz_gem"
+    },
+    "uncut_diamond": {
+      "textures": "textures/items/ores/uncut_diamond_gem"
+    },
+    "uncut_ruby": {
+      "textures": "textures/items/ores/uncut_ruby_gem"
+    },
+    "uncut_sapphire": {
+      "textures": "textures/items/ores/uncut_sapphire_gem"
+    },
+    "emerald": {
+      "textures": "textures/items/ingots/emerald_gem"
+    },
+    "jade": {
+      "textures": "textures/items/ingots/jade_gem"
+    },
+    "opal": {
+      "textures": "textures/items/ingots/opal_gem"
+    },
+    "red_topaz": {
+      "textures": "textures/items/ingots/red_topaz_gem"
+    },
+    "diamond": {
+      "textures": "textures/items/ingots/diamond_gem"
+    },
+    "ruby": {
+      "textures": "textures/items/ingots/ruby_gem"
+    },
+    "sapphire": {
+      "textures": "textures/items/ingots/sapphire_gem"
+    },
+    "bag_full_of_gems": {
+      "textures": "textures/items/ingots/bag_full_of_gems"
+    },
+    "prayer_book": {
+      "textures": "textures/items/prayer/prayer_book"
+    },
+    "prayer_book_dyed": {
+      "textures": "textures/items/prayer/prayer_book.tga"
+    },
+    //mob heads
+    "witch_head": {
+      "textures": "textures/items/mob_heads/witch_head"
+    },
+    "panda_head": {
+      "textures": "textures/items/mob_heads/panda_head"
+    },
+    "panda_head_brown": {
+      "textures": "textures/items/mob_heads/panda_head_brown"
+    },
+    "llama_head_brown": {
+      "textures": "textures/items/mob_heads/llama_head_brown"
+    },
+    "llama_head_cream": {
+      "textures": "textures/items/mob_heads/llama_head_cream"
+    },
+    "llama_head_white": {
+      "textures": "textures/items/mob_heads/llama_head_white"
+    },
+    "llama_head_gray": {
+      "textures": "textures/items/mob_heads/llama_head_gray"
+    },
+    "skillmasters_sword": {
+      "textures": "textures/items/tools/skillmaster/skillmasters_sword"
+    },
+    "leather_horse_armor": {
+      "textures": "textures/items/defense/horse/leather_horse_armor"
+    },
+    "iron_horse_armor": {
+      "textures": "textures/items/defense/horse/iron_horse_armor"
+    },
+    "black_horse_armor": {
+      "textures": "textures/items/defense/horse/black_horse_armor"
+    },
+    "steel_horse_armor": {
+      "textures": "textures/items/defense/horse/steel_horse_armor"
+    },
+    "adamant_horse_armor": {
+      "textures": "textures/items/defense/horse/adamant_horse_armor"
+    },
+    "mithril_horse_armor": {
+      "textures": "textures/items/defense/horse/mithril_horse_armor"
+    },
+    "rune_horse_armor": {
+      "textures": "textures/items/defense/horse/rune_horse_armor"
+    },
+    //Fishing
+    "small_fishing_net": {
+      "textures": "textures/items/fishing/small_fishing_net"
+    },
+    //Farming
+    "low_grade_fertilizer": {
+      "textures": "textures/items/farming/low_grade_fertilizer"
+    },
+    "mid_grade_fertilizer": {
+      "textures": "textures/items/farming/mid_grade_fertilizer"
+    },
+    "high_grade_fertilizer": {
+      "textures": "textures/items/farming/high_grade_fertilizer"
+    },
+    "compost_bucket_empty": {
+      "textures": "textures/items/farming/compost_bucket_empty"
+    },
+    "plant_cure": {
+      "textures": "textures/items/farming/plant_cure"
+    },
+    //Herblore
+    "fireflax": {
+      "textures": "textures/items/herblore/fireflax"
+    },
+    "grimy_bubblo": {
+      "textures": "textures/items/herblore/grimy_bubblo"
+    },
+    "grimy_endurill": {
+      "textures": "textures/items/herblore/grimy_endurill"
+    },
+    "grimy_enhantoe": {
+      "textures": "textures/items/herblore/grimy_enhantoe"
+    },
+    "grimy_jumia": {
+      "textures": "textures/items/herblore/grimy_jumia"
+    },
+    "grimy_reveril": {
+      "textures": "textures/items/herblore/grimy_reveril"
+    },
+    "grimy_shiftar": {
+      "textures": "textures/items/herblore/grimy_shiftar"
+    },
+    "grimy_slowent": {
+      "textures": "textures/items/herblore/grimy_slowent"
+    },
+    "grimy_strontar": {
+      "textures": "textures/items/herblore/grimy_strontar"
+    },
+    "grimy_swiftine": {
+      "textures": "textures/items/herblore/grimy_swiftine"
+    },
+    "grimy_telerit": {
+      "textures": "textures/items/herblore/grimy_telerit"
+    },
+    "grimy_windrill": {
+      "textures": "textures/items/herblore/grimy_windrill"
+    },
+    "grimy_shapis": {
+      "textures": "textures/items/herblore/grimy_shapis"
+    },
+    "grimy_visadyme": {
+      "textures": "textures/items/herblore/grimy_visadyme"
+    },
+    "shapis": {
+      "textures": "textures/items/herblore/shapis"
+    },
+    "shapis_seeds": {
+      "textures": "textures/items/farming/shapis_seeds"
+    },
+    "visadyme_seeds": {
+      "textures": "textures/items/farming/visadyme_seeds"
+    },
+    "bubblo": {
+      "textures": "textures/items/herblore/bubblo"
+    },
+    "endurill": {
+      "textures": "textures/items/herblore/endurill"
+    },
+    "enhantoe": {
+      "textures": "textures/items/herblore/enhantoe"
+    },
+    "jumia": {
+      "textures": "textures/items/herblore/jumia"
+    },
+    "reveril": {
+      "textures": "textures/items/herblore/reveril"
+    },
+    "shiftar": {
+      "textures": "textures/items/herblore/shiftar"
+    },
+    "slowent": {
+      "textures": "textures/items/herblore/slowent"
+    },
+    "visadyme": {
+      "textures": "textures/items/herblore/visadyme"
+    },
+    "strontar": {
+      "textures": "textures/items/herblore/strontar"
+    },
+    "swiftine": {
+      "textures": "textures/items/herblore/swiftine"
+    },
+    "telerit": {
+      "textures": "textures/items/herblore/telerit"
+    },
+    "windrill": {
+      "textures": "textures/items/herblore/windrill"
+    },
+    "bubblo_seeds": {
+      "textures": "textures/items/farming/bubblo_seeds"
+    },
+    "endurill_seeds": {
+      "textures": "textures/items/farming/endurill_seeds"
+    },
+    "enhantoe_seeds": {
+      "textures": "textures/items/farming/enhantoe_seeds"
+    },
+    "jumia_seeds": {
+      "textures": "textures/items/farming/jumia_seeds"
+    },
+    "reveril_seeds": {
+      "textures": "textures/items/farming/reveril_seeds"
+    },
+    "shiftar_seeds": {
+      "textures": "textures/items/farming/shiftar_seeds"
+    },
+    "slowent_seeds": {
+      "textures": "textures/items/farming/slowent_seeds"
+    },
+    "strontar_seeds": {
+      "textures": "textures/items/farming/strontar_seeds"
+    },
+    "swiftine_seeds": {
+      "textures": "textures/items/farming/swiftine_seeds"
+    },
+    "telerit_seeds": {
+      "textures": "textures/items/farming/telerit_seeds"
+    },
+    "windrill_seeds": {
+      "textures": "textures/items/farming/windrill_seeds"
+    },
+    //potions
+    "potion_bottle_empty": {
+      "textures": "textures/items/herblore/potions/glass_bottle"
+    },
+    "honey_bottle": {
+      "textures": "textures/items/herblore/potions/honey_bottle"
+    },
+    "potion_bottle_drinkable": {
+      "textures": "textures/items/herblore/potions/water_bottle"
+    },
+    "jump_potion_4": {
+      "textures": "textures/items/herblore/potions/jump_potion_4"
+    },
+    "jump_potion_3": {
+      "textures": "textures/items/herblore/potions/jump_potion_3"
+    },
+    "jump_potion_2": {
+      "textures": "textures/items/herblore/potions/jump_potion_2"
+    },
+    "jump_potion_1": {
+      "textures": "textures/items/herblore/potions/jump_potion_1"
+    },
+    "blindness_potion_4": {
+      "textures": "textures/items/herblore/potions/blindness_potion_4"
+    },
+    "blindness_potion_3": {
+      "textures": "textures/items/herblore/potions/blindness_potion_3"
+    },
+    "blindness_potion_2": {
+      "textures": "textures/items/herblore/potions/blindness_potion_2"
+    },
+    "blindness_potion_1": {
+      "textures": "textures/items/herblore/potions/blindness_potion_1"
+    },
+    "leap_potion_4": {
+      "textures": "textures/items/herblore/potions/leap_potion_4"
+    },
+    "leap_potion_3": {
+      "textures": "textures/items/herblore/potions/leap_potion_3"
+    },
+    "leap_potion_2": {
+      "textures": "textures/items/herblore/potions/leap_potion_2"
+    },
+    "leap_potion_1": {
+      "textures": "textures/items/herblore/potions/leap_potion_1"
+    },
+    "fire_resistance_potion_4": {
+      "textures": "textures/items/herblore/potions/fire_resistance_potion_4"
+    },
+    "fire_resistance_potion_3": {
+      "textures": "textures/items/herblore/potions/fire_resistance_potion_3"
+    },
+    "fire_resistance_potion_2": {
+      "textures": "textures/items/herblore/potions/fire_resistance_potion_2"
+    },
+    "fire_resistance_potion_1": {
+      "textures": "textures/items/herblore/potions/fire_resistance_potion_1"
+    },
+    "stamina_potion_4": {
+      "textures": "textures/items/herblore/potions/stamina_potion_4"
+    },
+    "stamina_potion_3": {
+      "textures": "textures/items/herblore/potions/stamina_potion_3"
+    },
+    "stamina_potion_2": {
+      "textures": "textures/items/herblore/potions/stamina_potion_2"
+    },
+    "stamina_potion_1": {
+      "textures": "textures/items/herblore/potions/stamina_potion_1"
+    },
+    "cure_potion_4": {
+      "textures": "textures/items/herblore/potions/cure_potion_4"
+    },
+    "cure_potion_3": {
+      "textures": "textures/items/herblore/potions/cure_potion_3"
+    },
+    "cure_potion_2": {
+      "textures": "textures/items/herblore/potions/cure_potion_2"
+    },
+    "cure_potion_1": {
+      "textures": "textures/items/herblore/potions/cure_potion_1"
+    },
+    "grow_potion_4": {
+      "textures": "textures/items/herblore/potions/grow_potion_4"
+    },
+    "grow_potion_3": {
+      "textures": "textures/items/herblore/potions/grow_potion_3"
+    },
+    "grow_potion_2": {
+      "textures": "textures/items/herblore/potions/grow_potion_2"
+    },
+    "grow_potion_1": {
+      "textures": "textures/items/herblore/potions/grow_potion_1"
+    },
+    "haste_potion_4": {
+      "textures": "textures/items/herblore/potions/haste_potion_4"
+    },
+    "haste_potion_3": {
+      "textures": "textures/items/herblore/potions/haste_potion_3"
+    },
+    "haste_potion_2": {
+      "textures": "textures/items/herblore/potions/haste_potion_2"
+    },
+    "haste_potion_1": {
+      "textures": "textures/items/herblore/potions/haste_potion_1"
+    },
+    "invisibility_potion_4": {
+      "textures": "textures/items/herblore/potions/invisibility_potion_4"
+    },
+    "invisibility_potion_3": {
+      "textures": "textures/items/herblore/potions/invisibility_potion_3"
+    },
+    "invisibility_potion_2": {
+      "textures": "textures/items/herblore/potions/invisibility_potion_2"
+    },
+    "invisibility_potion_1": {
+      "textures": "textures/items/herblore/potions/invisibility_potion_1"
+    },
+    "levitation_potion_4": {
+      "textures": "textures/items/herblore/potions/levitation_potion_4"
+    },
+    "levitation_potion_3": {
+      "textures": "textures/items/herblore/potions/levitation_potion_3"
+    },
+    "levitation_potion_2": {
+      "textures": "textures/items/herblore/potions/levitation_potion_2"
+    },
+    "levitation_potion_1": {
+      "textures": "textures/items/herblore/potions/levitation_potion_1"
+    },
+    "night_vision_potion_4": {
+      "textures": "textures/items/herblore/potions/night_vision_potion_4"
+    },
+    "night_vision_potion_3": {
+      "textures": "textures/items/herblore/potions/night_vision_potion_3"
+    },
+    "night_vision_potion_2": {
+      "textures": "textures/items/herblore/potions/night_vision_potion_2"
+    },
+    "night_vision_potion_1": {
+      "textures": "textures/items/herblore/potions/night_vision_potion_1"
+    },
+    "prayer_potion_4": {
+      "textures": "textures/items/herblore/potions/prayer_potion_4"
+    },
+    "prayer_potion_3": {
+      "textures": "textures/items/herblore/potions/prayer_potion_3"
+    },
+    "prayer_potion_2": {
+      "textures": "textures/items/herblore/potions/prayer_potion_2"
+    },
+    "prayer_potion_1": {
+      "textures": "textures/items/herblore/potions/prayer_potion_1"
+    },
+    "shrink_potion_4": {
+      "textures": "textures/items/herblore/potions/shrink_potion_4"
+    },
+    "shrink_potion_3": {
+      "textures": "textures/items/herblore/potions/shrink_potion_3"
+    },
+    "shrink_potion_2": {
+      "textures": "textures/items/herblore/potions/shrink_potion_2"
+    },
+    "shrink_potion_1": {
+      "textures": "textures/items/herblore/potions/shrink_potion_1"
+    },
+    "slow_falling_potion_4": {
+      "textures": "textures/items/herblore/potions/slow_falling_potion_4"
+    },
+    "slow_falling_potion_3": {
+      "textures": "textures/items/herblore/potions/slow_falling_potion_3"
+    },
+    "slow_falling_potion_2": {
+      "textures": "textures/items/herblore/potions/slow_falling_potion_2"
+    },
+    "slow_falling_potion_1": {
+      "textures": "textures/items/herblore/potions/slow_falling_potion_1"
+    },
+    "strength_potion_4": {
+      "textures": "textures/items/herblore/potions/strength_potion_4"
+    },
+    "strength_potion_3": {
+      "textures": "textures/items/herblore/potions/strength_potion_3"
+    },
+    "strength_potion_2": {
+      "textures": "textures/items/herblore/potions/strength_potion_2"
+    },
+    "strength_potion_1": {
+      "textures": "textures/items/herblore/potions/strength_potion_1"
+    },
+    "swiftness_potion_4": {
+      "textures": "textures/items/herblore/potions/swiftness_potion_4"
+    },
+    "swiftness_potion_3": {
+      "textures": "textures/items/herblore/potions/swiftness_potion_3"
+    },
+    "swiftness_potion_2": {
+      "textures": "textures/items/herblore/potions/swiftness_potion_2"
+    },
+    "swiftness_potion_1": {
+      "textures": "textures/items/herblore/potions/swiftness_potion_1"
+    },
+    "teleport_potion_4": {
+      "textures": "textures/items/herblore/potions/teleport_potion_4"
+    },
+    "teleport_potion_3": {
+      "textures": "textures/items/herblore/potions/teleport_potion_3"
+    },
+    "teleport_potion_2": {
+      "textures": "textures/items/herblore/potions/teleport_potion_2"
+    },
+    "teleport_potion_1": {
+      "textures": "textures/items/herblore/potions/teleport_potion_1"
+    },
+    "transformation_potion_4": {
+      "textures": "textures/items/herblore/potions/transformation_potion_4"
+    },
+    "transformation_potion_3": {
+      "textures": "textures/items/herblore/potions/transformation_potion_3"
+    },
+    "transformation_potion_2": {
+      "textures": "textures/items/herblore/potions/transformation_potion_2"
+    },
+    "transformation_potion_1": {
+      "textures": "textures/items/herblore/potions/transformation_potion_1"
+    },
+    "water_breathing_potion_4": {
+      "textures": "textures/items/herblore/potions/water_breathing_potion_4"
+    },
+    "water_breathing_potion_3": {
+      "textures": "textures/items/herblore/potions/water_breathing_potion_3"
+    },
+    "water_breathing_potion_2": {
+      "textures": "textures/items/herblore/potions/water_breathing_potion_2"
+    },
+    "water_breathing_potion_1": {
+      "textures": "textures/items/herblore/potions/water_breathing_potion_1"
+    },
+    "self_destruct_potion_4": {
+      "textures": "textures/items/herblore/potions/self_destruct_potion_4"
+    },
+    "self_destruct_potion_3": {
+      "textures": "textures/items/herblore/potions/self_destruct_potion_3"
+    },
+    "self_destruct_potion_2": {
+      "textures": "textures/items/herblore/potions/self_destruct_potion_2"
+    },
+    "self_destruct_potion_1": {
+      "textures": "textures/items/herblore/potions/self_destruct_potion_1"
+    },
+    "resistance_potion_4": {
+      "textures": "textures/items/herblore/potions/resistance_potion_4"
+    },
+    "resistance_potion_3": {
+      "textures": "textures/items/herblore/potions/resistance_potion_3"
+    },
+    "resistance_potion_2": {
+      "textures": "textures/items/herblore/potions/resistance_potion_2"
+    },
+    "resistance_potion_1": {
+      "textures": "textures/items/herblore/potions/resistance_potion_1"
+    },
+    "darkness_potion_4": {
+      "textures": "textures/items/herblore/potions/darkness_potion_4"
+    },
+    "darkness_potion_3": {
+      "textures": "textures/items/herblore/potions/darkness_potion_3"
+    },
+    "darkness_potion_2": {
+      "textures": "textures/items/herblore/potions/darkness_potion_2"
+    },
+    "darkness_potion_1": {
+      "textures": "textures/items/herblore/potions/darkness_potion_1"
+    },
+    "infested_potion_4": {
+      "textures": "textures/items/herblore/potions/infested_potion_4"
+    },
+    "infested_potion_3": {
+      "textures": "textures/items/herblore/potions/infested_potion_3"
+    },
+    "infested_potion_2": {
+      "textures": "textures/items/herblore/potions/infested_potion_2"
+    },
+    "infested_potion_1": {
+      "textures": "textures/items/herblore/potions/infested_potion_1"
+    },
+    "oozing_potion_4": {
+      "textures": "textures/items/herblore/potions/oozing_potion_4"
+    },
+    "oozing_potion_3": {
+      "textures": "textures/items/herblore/potions/oozing_potion_3"
+    },
+    "oozing_potion_2": {
+      "textures": "textures/items/herblore/potions/oozing_potion_2"
+    },
+    "oozing_potion_1": {
+      "textures": "textures/items/herblore/potions/oozing_potion_1"
+    },
+    "poison_potion_4": {
+      "textures": "textures/items/herblore/potions/poison_potion_4"
+    },
+    "poison_potion_3": {
+      "textures": "textures/items/herblore/potions/poison_potion_3"
+    },
+    "poison_potion_2": {
+      "textures": "textures/items/herblore/potions/poison_potion_2"
+    },
+    "poison_potion_1": {
+      "textures": "textures/items/herblore/potions/poison_potion_1"
+    },
+    "slowness_potion_4": {
+      "textures": "textures/items/herblore/potions/slowness_potion_4"
+    },
+    "slowness_potion_3": {
+      "textures": "textures/items/herblore/potions/slowness_potion_3"
+    },
+    "slowness_potion_2": {
+      "textures": "textures/items/herblore/potions/slowness_potion_2"
+    },
+    "slowness_potion_1": {
+      "textures": "textures/items/herblore/potions/slowness_potion_1"
+    },
+    "weakness_potion_4": {
+      "textures": "textures/items/herblore/potions/weakness_potion_4"
+    },
+    "weakness_potion_3": {
+      "textures": "textures/items/herblore/potions/weakness_potion_3"
+    },
+    "weakness_potion_2": {
+      "textures": "textures/items/herblore/potions/weakness_potion_2"
+    },
+    "weakness_potion_1": {
+      "textures": "textures/items/herblore/potions/weakness_potion_1"
+    },
+    "weaving_potion_4": {
+      "textures": "textures/items/herblore/potions/weaving_potion_4"
+    },
+    "weaving_potion_3": {
+      "textures": "textures/items/herblore/potions/weaving_potion_3"
+    },
+    "weaving_potion_2": {
+      "textures": "textures/items/herblore/potions/weaving_potion_2"
+    },
+    "weaving_potion_1": {
+      "textures": "textures/items/herblore/potions/weaving_potion_1"
+    },
+    "wind_potion_4": {
+      "textures": "textures/items/herblore/potions/wind_potion_4"
+    },
+    "wind_potion_3": {
+      "textures": "textures/items/herblore/potions/wind_potion_3"
+    },
+    "wind_potion_2": {
+      "textures": "textures/items/herblore/potions/wind_potion_2"
+    },
+    "wind_potion_1": {
+      "textures": "textures/items/herblore/potions/wind_potion_1"
+    },
+    "below_potion_4": {
+      "textures": "textures/items/herblore/potions/below_potion_4"
+    },
+    "below_potion_3": {
+      "textures": "textures/items/herblore/potions/below_potion_3"
+    },
+    "below_potion_2": {
+      "textures": "textures/items/herblore/potions/below_potion_2"
+    },
+    "below_potion_1": {
+      "textures": "textures/items/herblore/potions/below_potion_1"
+    },
+    "surface_potion_4": {
+      "textures": "textures/items/herblore/potions/surface_potion_4"
+    },
+    "surface_potion_3": {
+      "textures": "textures/items/herblore/potions/surface_potion_3"
+    },
+    "surface_potion_2": {
+      "textures": "textures/items/herblore/potions/surface_potion_2"
+    },
+    "surface_potion_1": {
+      "textures": "textures/items/herblore/potions/surface_potion_1"
+    },
+    "roar_potion_4": {
+      "textures": "textures/items/herblore/potions/roar_potion_4"
+    },
+    "roar_potion_3": {
+      "textures": "textures/items/herblore/potions/roar_potion_3"
+    },
+    "roar_potion_2": {
+      "textures": "textures/items/herblore/potions/roar_potion_2"
+    },
+    "roar_potion_1": {
+      "textures": "textures/items/herblore/potions/roar_potion_1"
+    },
+    "totem_of_preservation": {
+      "textures": "textures/items/totem_of_preservation"
+    },
+    "leather_chestplate": {
+      "textures": "textures/items/leather_chestplate"
+    },
+    "white_rose": {
+      "textures": "textures/blocks/farming/white_rose"
+    },
+    "uncharged_wither_core": {
+      "textures": "textures/items/uncharged_wither_core"
+    },
+    "charged_wither_core": {
+      "textures": "textures/items/charged_wither_core"
+    },
+    "adamant_nugget": {
+      "textures": "textures/items/ingots/adamant_nugget"
+    },
+    "steel_nugget": {
+      "textures": "textures/items/ingots/steel_nugget"
+    },
+    "rune_nugget": {
+      "textures": "textures/items/ingots/rune_nugget"
+    },
+    "mithril_nugget": {
+      "textures": "textures/items/ingots/mithril_nugget"
+    },
+    "black_nugget": {
+      "textures": "textures/items/ingots/black_nugget"
+    },
+    "copper_nugget": {
+      "textures": "textures/items/ingots/copper_nugget"
+    },
+    "beginner_bow": {
+      "textures": "textures/items/ranged/beginner_bow_standby"
+    },
+    "dark_oak_bow": {
+      "textures": "textures/items/ranged/dark_oak_bow_standby"
+    },
+    "cherry_bow": {
+      "textures": "textures/items/ranged/cherry_bow_standby"
+    },
+    "pale_bow": {
+      "textures": "textures/items/ranged/pale_bow_standby"
+    },
+    "mangrove_bow": {
+      "textures": "textures/items/ranged/mangrove_bow_standby"
+    },
+    "warped_bow": {
+      "textures": "textures/items/ranged/warped_bow_standby"
+    },
+    "crimson_bow": {
+      "textures": "textures/items/ranged/crimson_bow_standby"
+    },
+    "flint_arrow": {
+      "textures": "textures/items/ranged/flint_arrow"
+    },
+    "copper_arrow": {
+      "textures": "textures/items/ranged/copper_arrow"
+    },
+    "iron_arrow": {
+      "textures": "textures/items/ranged/iron_arrow"
+    },
+    "steel_arrow": {
+      "textures": "textures/items/ranged/steel_arrow"
+    },
+    "mithril_arrow": {
+      "textures": "textures/items/ranged/mithril_arrow"
+    },
+    "adamant_arrow": {
+      "textures": "textures/items/ranged/adamant_arrow"
+    },
+    "rune_arrow": {
+      "textures": "textures/items/ranged/rune_arrow"
+    },
+    "flint_arrow_tips": {
+      "textures": "textures/items/ranged/flint_arrow_tips"
+    },
+    "copper_arrow_tips": {
+      "textures": "textures/items/ranged/copper_arrow_tips"
+    },
+    "iron_arrow_tips": {
+      "textures": "textures/items/ranged/iron_arrow_tips"
+    },
+    "steel_arrow_tips": {
+      "textures": "textures/items/ranged/steel_arrow_tips"
+    },
+    "mithril_arrow_tips": {
+      "textures": "textures/items/ranged/mithril_arrow_tips"
+    },
+    "adamant_arrow_tips": {
+      "textures": "textures/items/ranged/adamant_arrow_tips"
+    },
+    "rune_arrow_tips": {
+      "textures": "textures/items/ranged/rune_arrow_tips"
+    },
+    "smithing_party_hat": {
+      "textures": "textures/items/exploration/smithing_party_hat"
+    },
+    "acacia_chest_boat_note": {
+      "textures": "textures/items/note_items/acacia_chest_boat_note"
+    },
+    "adamant_axe_note": {
+      "textures": "textures/items/note_items/adamant_axe_note"
+    },
+    "adamant_boots_note": {
+      "textures": "textures/items/note_items/adamant_boots_note"
+    },
+    "adamant_helm_note": {
+      "textures": "textures/items/note_items/adamant_helm_note"
+    },
+    "adamant_hoe_note": {
+      "textures": "textures/items/note_items/adamant_hoe_note"
+    },
+    "adamant_horse_armor_note": {
+      "textures": "textures/items/note_items/adamant_horse_armor_note"
+    },
+    "adamant_pickaxe_note": {
+      "textures": "textures/items/note_items/adamant_pickaxe_note"
+    },
+    "adamant_platebody_note": {
+      "textures": "textures/items/note_items/adamant_platebody_note"
+    },
+    "adamant_platelegs_note": {
+      "textures": "textures/items/note_items/adamant_platelegs_note"
+    },
+    "adamant_shovel_note": {
+      "textures": "textures/items/note_items/adamant_shovel_note"
+    },
+    "adamant_sword_note": {
+      "textures": "textures/items/note_items/adamant_sword_note"
+    },
+    "adventure_note": {
+      "textures": "textures/items/note_items/adventure_note"
+    },
+    "agility_skillcape_note": {
+      "textures": "textures/items/note_items/agility_skillcape_note"
+    },
+    "attack_skillcape_note": {
+      "textures": "textures/items/note_items/attack_skillcape_note"
+    },
+    "bamboo_chest_raft_note": {
+      "textures": "textures/items/note_items/bamboo_chest_raft_note"
+    },
+    "bamboo_raft_note": {
+      "textures": "textures/items/note_items/bamboo_raft_note"
+    },
+    "barbarianism_note": {
+      "textures": "textures/items/note_items/barbarianism_note"
+    },
+    "below_potion_1_note": {
+      "textures": "textures/items/note_items/below_potion_1_note"
+    },
+    "below_potion_2_note": {
+      "textures": "textures/items/note_items/below_potion_2_note"
+    },
+    "below_potion_3_note": {
+      "textures": "textures/items/note_items/below_potion_3_note"
+    },
+    "below_potion_4_note": {
+      "textures": "textures/items/note_items/below_potion_4_note"
+    },
+    "beneath_the_stronghold_note": {
+      "textures": "textures/items/note_items/beneath_the_stronghold_note"
+    },
+    "birch_chest_boat_note": {
+      "textures": "textures/items/note_items/birch_chest_boat_note"
+    },
+    "black_axe_note": {
+      "textures": "textures/items/note_items/black_axe_note"
+    },
+    "black_boots_note": {
+      "textures": "textures/items/note_items/black_boots_note"
+    },
+    "black_helm_note": {
+      "textures": "textures/items/note_items/black_helm_note"
+    },
+    "black_hoe_note": {
+      "textures": "textures/items/note_items/black_hoe_note"
+    },
+    "black_horse_armor_note": {
+      "textures": "textures/items/note_items/black_horse_armor_note"
+    },
+    "black_pickaxe_note": {
+      "textures": "textures/items/note_items/black_pickaxe_note"
+    },
+    "black_platebody_note": {
+      "textures": "textures/items/note_items/black_platebody_note"
+    },
+    "black_platelegs_note": {
+      "textures": "textures/items/note_items/black_platelegs_note"
+    },
+    "black_shovel_note": {
+      "textures": "textures/items/note_items/black_shovel_note"
+    },
+    "black_sword_note": {
+      "textures": "textures/items/note_items/black_sword_note"
+    },
+    "blindness_potion_1_note": {
+      "textures": "textures/items/note_items/blindness_potion_1_note"
+    },
+    "blindness_potion_2_note": {
+      "textures": "textures/items/note_items/blindness_potion_2_note"
+    },
+    "blindness_potion_3_note": {
+      "textures": "textures/items/note_items/blindness_potion_3_note"
+    },
+    "blindness_potion_4_note": {
+      "textures": "textures/items/note_items/blindness_potion_4_note"
+    },
+    "blood_red_party_hat_note": {
+      "textures": "textures/items/note_items/blood_red_party_hat_note"
+    },
+    "boat_acacia_note": {
+      "textures": "textures/items/note_items/boat_acacia_note"
+    },
+    "boat_birch_note": {
+      "textures": "textures/items/note_items/boat_birch_note"
+    },
+    "boat_darkoak_note": {
+      "textures": "textures/items/note_items/boat_darkoak_note"
+    },
+    "boat_dark_oak_note": {
+      "textures": "textures/items/note_items/boat_dark_oak_note"
+    },
+    "boat_jungle_note": {
+      "textures": "textures/items/note_items/boat_jungle_note"
+    },
+    "boat_note": {
+      "textures": "textures/items/note_items/boat_note"
+    },
+    "boat_oak_note": {
+      "textures": "textures/items/note_items/boat_oak_note"
+    },
+    "boat_spruce_note": {
+      "textures": "textures/items/note_items/boat_spruce_note"
+    },
+    "bordure_indented_banner_pattern_note": {
+      "textures": "textures/items/note_items/bordure_indented_banner_pattern_note"
+    },
+    "bronze_horse_armor_note": {
+      "textures": "textures/items/note_items/bronze_horse_armor_note"
+    },
+    "charged_wither_core_note": {
+      "textures": "textures/items/note_items/charged_wither_core_note"
+    },
+    "cherry_boat_note": {
+      "textures": "textures/items/note_items/cherry_boat_note"
+    },
+    "cherry_chest_boat_note": {
+      "textures": "textures/items/note_items/cherry_chest_boat_note"
+    },
+    "constitution_skillcape_note": {
+      "textures": "textures/items/note_items/constitution_skillcape_note"
+    },
+    "copper_axe_note": {
+      "textures": "textures/items/note_items/copper_axe_note"
+    },
+    "copper_boots_note": {
+      "textures": "textures/items/note_items/copper_boots_note"
+    },
+    "copper_helm_note": {
+      "textures": "textures/items/note_items/copper_helm_note"
+    },
+    "copper_hoe_note": {
+      "textures": "textures/items/note_items/copper_hoe_note"
+    },
+    "copper_pickaxe_note": {
+      "textures": "textures/items/note_items/copper_pickaxe_note"
+    },
+    "copper_platebody_note": {
+      "textures": "textures/items/note_items/copper_platebody_note"
+    },
+    "copper_platelegs_note": {
+      "textures": "textures/items/note_items/copper_platelegs_note"
+    },
+    "copper_shovel_note": {
+      "textures": "textures/items/note_items/copper_shovel_note"
+    },
+    "copper_sword_note": {
+      "textures": "textures/items/note_items/copper_sword_note"
+    },
+    "creeper_banner_pattern_note": {
+      "textures": "textures/items/note_items/creeper_banner_pattern_note"
+    },
+    "cure_potion_1_note": {
+      "textures": "textures/items/note_items/cure_potion_1_note"
+    },
+    "cure_potion_2_note": {
+      "textures": "textures/items/note_items/cure_potion_2_note"
+    },
+    "cure_potion_3_note": {
+      "textures": "textures/items/note_items/cure_potion_3_note"
+    },
+    "cure_potion_4_note": {
+      "textures": "textures/items/note_items/cure_potion_4_note"
+    },
+    "darkness_potion_1_note": {
+      "textures": "textures/items/note_items/darkness_potion_1_note"
+    },
+    "darkness_potion_2_note": {
+      "textures": "textures/items/note_items/darkness_potion_2_note"
+    },
+    "darkness_potion_3_note": {
+      "textures": "textures/items/note_items/darkness_potion_3_note"
+    },
+    "darkness_potion_4_note": {
+      "textures": "textures/items/note_items/darkness_potion_4_note"
+    },
+    "dark_green_party_hat_note": {
+      "textures": "textures/items/note_items/dark_green_party_hat_note"
+    },
+    "dark_oak_chest_boat_note": {
+      "textures": "textures/items/note_items/dark_oak_chest_boat_note"
+    },
+    "defense_skillcape_note": {
+      "textures": "textures/items/note_items/defense_skillcape_note"
+    },
+    "digging_skillcape_note": {
+      "textures": "textures/items/note_items/digging_skillcape_note"
+    },
+    "dirt_party_hat_note": {
+      "textures": "textures/items/note_items/dirt_party_hat_note"
+    },
+    "dogs_of_war_note": {
+      "textures": "textures/items/note_items/dogs_of_war_note"
+    },
+    "end_note": {
+      "textures": "textures/items/note_items/end_note"
+    },
+    "fancy_boots_note": {
+      "textures": "textures/items/note_items/fancy_boots_note"
+    },
+    "farming_skillcape_note": {
+      "textures": "textures/items/note_items/farming_skillcape_note"
+    },
+    "field_masoned_banner_pattern_note": {
+      "textures": "textures/items/note_items/field_masoned_banner_pattern_note"
+    },
+    "fighting_boots_note": {
+      "textures": "textures/items/note_items/fighting_boots_note"
+    },
+    "fire_resistance_potion_1_note": {
+      "textures": "textures/items/note_items/fire_resistance_potion_1_note"
+    },
+    "fire_resistance_potion_2_note": {
+      "textures": "textures/items/note_items/fire_resistance_potion_2_note"
+    },
+    "fire_resistance_potion_3_note": {
+      "textures": "textures/items/note_items/fire_resistance_potion_3_note"
+    },
+    "fire_resistance_potion_4_note": {
+      "textures": "textures/items/note_items/fire_resistance_potion_4_note"
+    },
+    "flower_banner_pattern_note": {
+      "textures": "textures/items/note_items/flower_banner_pattern_note"
+    },
+    "flow_banner_pattern_note": {
+      "textures": "textures/items/note_items/flow_banner_pattern_note"
+    },
+    "forest_green_party_hat_note": {
+      "textures": "textures/items/note_items/forest_green_party_hat_note"
+    },
+    "glass_bottle_note": {
+      "textures": "textures/items/note_items/glass_bottle_note"
+    },
+    "globe_banner_pattern_note": {
+      "textures": "textures/items/note_items/globe_banner_pattern_note"
+    },
+    "gold_axe_note": {
+      "textures": "textures/items/note_items/gold_axe_note"
+    },
+    "gold_boots_note": {
+      "textures": "textures/items/note_items/gold_boots_note"
+    },
+    "gold_helm_note": {
+      "textures": "textures/items/note_items/gold_helm_note"
+    },
+    "gold_hoe_note": {
+      "textures": "textures/items/note_items/gold_hoe_note"
+    },
+    "gold_pickaxe_note": {
+      "textures": "textures/items/note_items/gold_pickaxe_note"
+    },
+    "gold_platebody_note": {
+      "textures": "textures/items/note_items/gold_platebody_note"
+    },
+    "gold_platelegs_note": {
+      "textures": "textures/items/note_items/gold_platelegs_note"
+    },
+    "gold_shovel_note": {
+      "textures": "textures/items/note_items/gold_shovel_note"
+    },
+    "gold_sword_note": {
+      "textures": "textures/items/note_items/gold_sword_note"
+    },
+    "graceful_boots_note": {
+      "textures": "textures/items/note_items/graceful_boots_note"
+    },
+    "graceful_hood_note": {
+      "textures": "textures/items/note_items/graceful_hood_note"
+    },
+    "graceful_leggings_note": {
+      "textures": "textures/items/note_items/graceful_leggings_note"
+    },
+    "graceful_top_note": {
+      "textures": "textures/items/note_items/graceful_top_note"
+    },
+    "grow_potion_1_note": {
+      "textures": "textures/items/note_items/grow_potion_1_note"
+    },
+    "grow_potion_2_note": {
+      "textures": "textures/items/note_items/grow_potion_2_note"
+    },
+    "grow_potion_3_note": {
+      "textures": "textures/items/note_items/grow_potion_3_note"
+    },
+    "grow_potion_4_note": {
+      "textures": "textures/items/note_items/grow_potion_4_note"
+    },
+    "guster_banner_pattern_note": {
+      "textures": "textures/items/note_items/guster_banner_pattern_note"
+    },
+    "haste_potion_1_note": {
+      "textures": "textures/items/note_items/haste_potion_1_note"
+    },
+    "haste_potion_2_note": {
+      "textures": "textures/items/note_items/haste_potion_2_note"
+    },
+    "haste_potion_3_note": {
+      "textures": "textures/items/note_items/haste_potion_3_note"
+    },
+    "haste_potion_4_note": {
+      "textures": "textures/items/note_items/haste_potion_4_note"
+    },
+    "health_regeneration_potion_1_note": {
+      "textures": "textures/items/note_items/health_regeneration_potion_1_note"
+    },
+    "health_regeneration_potion_2_note": {
+      "textures": "textures/items/note_items/health_regeneration_potion_2_note"
+    },
+    "health_regeneration_potion_3_note": {
+      "textures": "textures/items/note_items/health_regeneration_potion_3_note"
+    },
+    "health_regeneration_potion_4_note": {
+      "textures": "textures/items/note_items/health_regeneration_potion_4_note"
+    },
+    "herblore_skillcape_note": {
+      "textures": "textures/items/note_items/herblore_skillcape_note"
+    },
+    "honey_bottle_note": {
+      "textures": "textures/items/note_items/honey_bottle_note"
+    },
+    "infested_potion_1_note": {
+      "textures": "textures/items/note_items/infested_potion_1_note"
+    },
+    "infested_potion_2_note": {
+      "textures": "textures/items/note_items/infested_potion_2_note"
+    },
+    "infested_potion_3_note": {
+      "textures": "textures/items/note_items/infested_potion_3_note"
+    },
+    "infested_potion_4_note": {
+      "textures": "textures/items/note_items/infested_potion_4_note"
+    },
+    "invisibility_potion_1_note": {
+      "textures": "textures/items/note_items/invisibility_potion_1_note"
+    },
+    "invisibility_potion_2_note": {
+      "textures": "textures/items/note_items/invisibility_potion_2_note"
+    },
+    "invisibility_potion_3_note": {
+      "textures": "textures/items/note_items/invisibility_potion_3_note"
+    },
+    "invisibility_potion_4_note": {
+      "textures": "textures/items/note_items/invisibility_potion_4_note"
+    },
+    "iron_axe_note": {
+      "textures": "textures/items/note_items/iron_axe_note"
+    },
+    "iron_boots_note": {
+      "textures": "textures/items/note_items/iron_boots_note"
+    },
+    "iron_helm_note": {
+      "textures": "textures/items/note_items/iron_helm_note"
+    },
+    "iron_hoe_note": {
+      "textures": "textures/items/note_items/iron_hoe_note"
+    },
+    "iron_horse_armor_note": {
+      "textures": "textures/items/note_items/iron_horse_armor_note"
+    },
+    "iron_pickaxe_note": {
+      "textures": "textures/items/note_items/iron_pickaxe_note"
+    },
+    "iron_platebody_note": {
+      "textures": "textures/items/note_items/iron_platebody_note"
+    },
+    "iron_platelegs_note": {
+      "textures": "textures/items/note_items/iron_platelegs_note"
+    },
+    "iron_shovel_note": {
+      "textures": "textures/items/note_items/iron_shovel_note"
+    },
+    "iron_sword_note": {
+      "textures": "textures/items/note_items/iron_sword_note"
+    },
+    "jump_potion_1_note": {
+      "textures": "textures/items/note_items/jump_potion_1_note"
+    },
+    "jump_potion_2_note": {
+      "textures": "textures/items/note_items/jump_potion_2_note"
+    },
+    "jump_potion_3_note": {
+      "textures": "textures/items/note_items/jump_potion_3_note"
+    },
+    "jump_potion_4_note": {
+      "textures": "textures/items/note_items/jump_potion_4_note"
+    },
+    "jungle_chest_boat_note": {
+      "textures": "textures/items/note_items/jungle_chest_boat_note"
+    },
+    "jungle_trouble_note": {
+      "textures": "textures/items/note_items/jungle_trouble_note"
+    },
+    "leap_potion_1_note": {
+      "textures": "textures/items/note_items/leap_potion_1_note"
+    },
+    "leap_potion_2_note": {
+      "textures": "textures/items/note_items/leap_potion_2_note"
+    },
+    "leap_potion_3_note": {
+      "textures": "textures/items/note_items/leap_potion_3_note"
+    },
+    "leap_potion_4_note": {
+      "textures": "textures/items/note_items/leap_potion_4_note"
+    },
+    "levitation_potion_1_note": {
+      "textures": "textures/items/note_items/levitation_potion_1_note"
+    },
+    "levitation_potion_2_note": {
+      "textures": "textures/items/note_items/levitation_potion_2_note"
+    },
+    "levitation_potion_3_note": {
+      "textures": "textures/items/note_items/levitation_potion_3_note"
+    },
+    "levitation_potion_4_note": {
+      "textures": "textures/items/note_items/levitation_potion_4_note"
+    },
+    "mangrove_boat_note": {
+      "textures": "textures/items/note_items/mangrove_boat_note"
+    },
+    "mangrove_chest_boat_note": {
+      "textures": "textures/items/note_items/mangrove_chest_boat_note"
+    },
+    "medieval_note": {
+      "textures": "textures/items/note_items/medieval_note"
+    },
+    "minecart_chest_note": {
+      "textures": "textures/items/note_items/minecart_chest_note"
+    },
+    "minecart_furnace_note": {
+      "textures": "textures/items/note_items/minecart_furnace_note"
+    },
+    "minecart_hopper_note": {
+      "textures": "textures/items/note_items/minecart_hopper_note"
+    },
+    "minecart_note": {
+      "textures": "textures/items/note_items/minecart_note"
+    },
+    "mining_skillcape_note": {
+      "textures": "textures/items/note_items/mining_skillcape_note"
+    },
+    "mithril_axe_note": {
+      "textures": "textures/items/note_items/mithril_axe_note"
+    },
+    "mithril_boots_note": {
+      "textures": "textures/items/note_items/mithril_boots_note"
+    },
+    "mithril_helm_note": {
+      "textures": "textures/items/note_items/mithril_helm_note"
+    },
+    "mithril_hoe_note": {
+      "textures": "textures/items/note_items/mithril_hoe_note"
+    },
+    "mithril_horse_armor_note": {
+      "textures": "textures/items/note_items/mithril_horse_armor_note"
+    },
+    "mithril_pickaxe_note": {
+      "textures": "textures/items/note_items/mithril_pickaxe_note"
+    },
+    "mithril_platebody_note": {
+      "textures": "textures/items/note_items/mithril_platebody_note"
+    },
+    "mithril_platelegs_note": {
+      "textures": "textures/items/note_items/mithril_platelegs_note"
+    },
+    "mithril_shovel_note": {
+      "textures": "textures/items/note_items/mithril_shovel_note"
+    },
+    "mithril_sword_note": {
+      "textures": "textures/items/note_items/mithril_sword_note"
+    },
+    "mojang_banner_pattern_note": {
+      "textures": "textures/items/note_items/mojang_banner_pattern_note"
+    },
+    "music_disc_11_note": {
+      "textures": "textures/items/note_items/music_disc_11_note"
+    },
+    "music_disc_13_note": {
+      "textures": "textures/items/note_items/music_disc_13_note"
+    },
+    "music_disc_5_note": {
+      "textures": "textures/items/note_items/music_disc_5_note"
+    },
+    "music_disc_blocks_note": {
+      "textures": "textures/items/note_items/music_disc_blocks_note"
+    },
+    "music_disc_cat_note": {
+      "textures": "textures/items/note_items/music_disc_cat_note"
+    },
+    "music_disc_chirp_note": {
+      "textures": "textures/items/note_items/music_disc_chirp_note"
+    },
+    "music_disc_creator_music_box_note": {
+      "textures": "textures/items/note_items/music_disc_creator_music_box_note"
+    },
+    "music_disc_creator_note": {
+      "textures": "textures/items/note_items/music_disc_creator_note"
+    },
+    "music_disc_far_note": {
+      "textures": "textures/items/note_items/music_disc_far_note"
+    },
+    "music_disc_lava_chicken_note": {
+      "textures": "textures/items/note_items/music_disc_lava_chicken_note"
+    },
+    "music_disc_mall_note": {
+      "textures": "textures/items/note_items/music_disc_mall_note"
+    },
+    "music_disc_mellohi_note": {
+      "textures": "textures/items/note_items/music_disc_mellohi_note"
+    },
+    "music_disc_otherside_note": {
+      "textures": "textures/items/note_items/music_disc_otherside_note"
+    },
+    "music_disc_pigstep_note": {
+      "textures": "textures/items/note_items/music_disc_pigstep_note"
+    },
+    "music_disc_stal_note": {
+      "textures": "textures/items/note_items/music_disc_stal_note"
+    },
+    "music_disc_strad_note": {
+      "textures": "textures/items/note_items/music_disc_strad_note"
+    },
+    "music_disc_tears_note": {
+      "textures": "textures/items/note_items/music_disc_tears_note"
+    },
+    "music_disc_wait_note": {
+      "textures": "textures/items/note_items/music_disc_wait_note"
+    },
+    "music_disc_ward_note": {
+      "textures": "textures/items/note_items/music_disc_ward_note"
+    },
+    "nether_realm_note": {
+      "textures": "textures/items/note_items/nether_realm_note"
+    },
+    "nether_star_note": {
+      "textures": "textures/items/note_items/nether_star_note"
+    },
+    "night_vision_potion_1_note": {
+      "textures": "textures/items/note_items/night_vision_potion_1_note"
+    },
+    "night_vision_potion_2_note": {
+      "textures": "textures/items/note_items/night_vision_potion_2_note"
+    },
+    "night_vision_potion_3_note": {
+      "textures": "textures/items/note_items/night_vision_potion_3_note"
+    },
+    "night_vision_potion_4_note": {
+      "textures": "textures/items/note_items/night_vision_potion_4_note"
+    },
+    "oak_chest_boat_note": {
+      "textures": "textures/items/note_items/oak_chest_boat_note"
+    },
+    "oozing_potion_1_note": {
+      "textures": "textures/items/note_items/oozing_potion_1_note"
+    },
+    "oozing_potion_2_note": {
+      "textures": "textures/items/note_items/oozing_potion_2_note"
+    },
+    "oozing_potion_3_note": {
+      "textures": "textures/items/note_items/oozing_potion_3_note"
+    },
+    "oozing_potion_4_note": {
+      "textures": "textures/items/note_items/oozing_potion_4_note"
+    },
+    "options_icon_note": {
+      "textures": "textures/items/note_items/options_icon_note"
+    },
+    "ore_party_hat_note": {
+      "textures": "textures/items/note_items/ore_party_hat_note"
+    },
+    "out_at_the_mines_note": {
+      "textures": "textures/items/note_items/out_at_the_mines_note"
+    },
+    "pale_oak_boat_note": {
+      "textures": "textures/items/note_items/pale_oak_boat_note"
+    },
+    "pale_oak_chest_boat_note": {
+      "textures": "textures/items/note_items/pale_oak_chest_boat_note"
+    },
+    "pharaoh_tomb_note": {
+      "textures": "textures/items/note_items/pharaoh_tomb_note"
+    },
+    "piglin_banner_pattern_note": {
+      "textures": "textures/items/note_items/piglin_banner_pattern_note"
+    },
+    "poison_potion_1_note": {
+      "textures": "textures/items/note_items/poison_potion_1_note"
+    },
+    "poison_potion_2_note": {
+      "textures": "textures/items/note_items/poison_potion_2_note"
+    },
+    "poison_potion_3_note": {
+      "textures": "textures/items/note_items/poison_potion_3_note"
+    },
+    "poison_potion_4_note": {
+      "textures": "textures/items/note_items/poison_potion_4_note"
+    },
+    "prayer_potion_1_note": {
+      "textures": "textures/items/note_items/prayer_potion_1_note"
+    },
+    "prayer_potion_2_note": {
+      "textures": "textures/items/note_items/prayer_potion_2_note"
+    },
+    "prayer_potion_3_note": {
+      "textures": "textures/items/note_items/prayer_potion_3_note"
+    },
+    "prayer_potion_4_note": {
+      "textures": "textures/items/note_items/prayer_potion_4_note"
+    },
+    "prayer_skillcape_note": {
+      "textures": "textures/items/note_items/prayer_skillcape_note"
+    },
+    "purple_party_hat_note": {
+      "textures": "textures/items/note_items/purple_party_hat_note"
+    },
+    "ranged_skillcape_note": {
+      "textures": "textures/items/note_items/ranged_skillcape_note"
+    },
+    "resistance_potion_1_note": {
+      "textures": "textures/items/note_items/resistance_potion_1_note"
+    },
+    "resistance_potion_2_note": {
+      "textures": "textures/items/note_items/resistance_potion_2_note"
+    },
+    "resistance_potion_3_note": {
+      "textures": "textures/items/note_items/resistance_potion_3_note"
+    },
+    "resistance_potion_4_note": {
+      "textures": "textures/items/note_items/resistance_potion_4_note"
+    },
+    "roar_potion_1_note": {
+      "textures": "textures/items/note_items/roar_potion_1_note"
+    },
+    "roar_potion_2_note": {
+      "textures": "textures/items/note_items/roar_potion_2_note"
+    },
+    "roar_potion_3_note": {
+      "textures": "textures/items/note_items/roar_potion_3_note"
+    },
+    "roar_potion_4_note": {
+      "textures": "textures/items/note_items/roar_potion_4_note"
+    },
+    "rogue_boots_note": {
+      "textures": "textures/items/note_items/rogue_boots_note"
+    },
+    "rogue_mask_note": {
+      "textures": "textures/items/note_items/rogue_mask_note"
+    },
+    "rogue_top_note": {
+      "textures": "textures/items/note_items/rogue_top_note"
+    },
+    "rogue_trousers_note": {
+      "textures": "textures/items/note_items/rogue_trousers_note"
+    },
+    "royal_blue_party_hat_note": {
+      "textures": "textures/items/note_items/royal_blue_party_hat_note"
+    },
+    "rune_axe_note": {
+      "textures": "textures/items/note_items/rune_axe_note"
+    },
+    "rune_boots_note": {
+      "textures": "textures/items/note_items/rune_boots_note"
+    },
+    "rune_helm_note": {
+      "textures": "textures/items/note_items/rune_helm_note"
+    },
+    "rune_hoe_note": {
+      "textures": "textures/items/note_items/rune_hoe_note"
+    },
+    "rune_horse_armor_note": {
+      "textures": "textures/items/note_items/rune_horse_armor_note"
+    },
+    "rune_pickaxe_note": {
+      "textures": "textures/items/note_items/rune_pickaxe_note"
+    },
+    "rune_platebody_note": {
+      "textures": "textures/items/note_items/rune_platebody_note"
+    },
+    "rune_platelegs_note": {
+      "textures": "textures/items/note_items/rune_platelegs_note"
+    },
+    "rune_shovel_note": {
+      "textures": "textures/items/note_items/rune_shovel_note"
+    },
+    "rune_sword_note": {
+      "textures": "textures/items/note_items/rune_sword_note"
+    },
+    "sea_shanty_note": {
+      "textures": "textures/items/note_items/sea_shanty_note"
+    },
+    "self_destruct_potion_1_note": {
+      "textures": "textures/items/note_items/self_destruct_potion_1_note"
+    },
+    "self_destruct_potion_2_note": {
+      "textures": "textures/items/note_items/self_destruct_potion_2_note"
+    },
+    "self_destruct_potion_3_note": {
+      "textures": "textures/items/note_items/self_destruct_potion_3_note"
+    },
+    "self_destruct_potion_4_note": {
+      "textures": "textures/items/note_items/self_destruct_potion_4_note"
+    },
+    "shears_note": {
+      "textures": "textures/items/note_items/shears_note"
+    },
+    "shrink_potion_1_note": {
+      "textures": "textures/items/note_items/shrink_potion_1_note"
+    },
+    "shrink_potion_2_note": {
+      "textures": "textures/items/note_items/shrink_potion_2_note"
+    },
+    "shrink_potion_3_note": {
+      "textures": "textures/items/note_items/shrink_potion_3_note"
+    },
+    "shrink_potion_4_note": {
+      "textures": "textures/items/note_items/shrink_potion_4_note"
+    },
+    "silver_party_hat_note": {
+      "textures": "textures/items/note_items/silver_party_hat_note"
+    },
+    "skillmasters_sword_note": {
+      "textures": "textures/items/note_items/skillmasters_sword_note"
+    },
+    "skull_banner_pattern_note": {
+      "textures": "textures/items/note_items/skull_banner_pattern_note"
+    },
+    "slowness_potion_1_note": {
+      "textures": "textures/items/note_items/slowness_potion_1_note"
+    },
+    "slowness_potion_2_note": {
+      "textures": "textures/items/note_items/slowness_potion_2_note"
+    },
+    "slowness_potion_3_note": {
+      "textures": "textures/items/note_items/slowness_potion_3_note"
+    },
+    "slowness_potion_4_note": {
+      "textures": "textures/items/note_items/slowness_potion_4_note"
+    },
+    "slow_falling_potion_1_note": {
+      "textures": "textures/items/note_items/slow_falling_potion_1_note"
+    },
+    "slow_falling_potion_2_note": {
+      "textures": "textures/items/note_items/slow_falling_potion_2_note"
+    },
+    "slow_falling_potion_3_note": {
+      "textures": "textures/items/note_items/slow_falling_potion_3_note"
+    },
+    "slow_falling_potion_4_note": {
+      "textures": "textures/items/note_items/slow_falling_potion_4_note"
+    },
+    "smithing_party_hat_note": {
+      "textures": "textures/items/note_items/smithing_party_hat_note"
+    },
+    "smithing_skillcape_note": {
+      "textures": "textures/items/note_items/smithing_skillcape_note"
+    },
+    "spooky_note": {
+      "textures": "textures/items/note_items/spooky_note"
+    },
+    "spruce_chest_boat_note": {
+      "textures": "textures/items/note_items/spruce_chest_boat_note"
+    },
+    "stamina_potion_1_note": {
+      "textures": "textures/items/note_items/stamina_potion_1_note"
+    },
+    "stamina_potion_2_note": {
+      "textures": "textures/items/note_items/stamina_potion_2_note"
+    },
+    "stamina_potion_3_note": {
+      "textures": "textures/items/note_items/stamina_potion_3_note"
+    },
+    "stamina_potion_4_note": {
+      "textures": "textures/items/note_items/stamina_potion_4_note"
+    },
+    "steel_axe_note": {
+      "textures": "textures/items/note_items/steel_axe_note"
+    },
+    "steel_boots_note": {
+      "textures": "textures/items/note_items/steel_boots_note"
+    },
+    "steel_helm_note": {
+      "textures": "textures/items/note_items/steel_helm_note"
+    },
+    "steel_hoe_note": {
+      "textures": "textures/items/note_items/steel_hoe_note"
+    },
+    "steel_horse_armor_note": {
+      "textures": "textures/items/note_items/steel_horse_armor_note"
+    },
+    "steel_pickaxe_note": {
+      "textures": "textures/items/note_items/steel_pickaxe_note"
+    },
+    "steel_platebody_note": {
+      "textures": "textures/items/note_items/steel_platebody_note"
+    },
+    "steel_platelegs_note": {
+      "textures": "textures/items/note_items/steel_platelegs_note"
+    },
+    "steel_shovel_note": {
+      "textures": "textures/items/note_items/steel_shovel_note"
+    },
+    "steel_sword_note": {
+      "textures": "textures/items/note_items/steel_sword_note"
+    },
+    "stratosphere_note": {
+      "textures": "textures/items/note_items/stratosphere_note"
+    },
+    "strength_potion_1_note": {
+      "textures": "textures/items/note_items/strength_potion_1_note"
+    },
+    "strength_potion_2_note": {
+      "textures": "textures/items/note_items/strength_potion_2_note"
+    },
+    "strength_potion_3_note": {
+      "textures": "textures/items/note_items/strength_potion_3_note"
+    },
+    "strength_potion_4_note": {
+      "textures": "textures/items/note_items/strength_potion_4_note"
+    },
+    "surface_potion_1_note": {
+      "textures": "textures/items/note_items/surface_potion_1_note"
+    },
+    "surface_potion_2_note": {
+      "textures": "textures/items/note_items/surface_potion_2_note"
+    },
+    "surface_potion_3_note": {
+      "textures": "textures/items/note_items/surface_potion_3_note"
+    },
+    "surface_potion_4_note": {
+      "textures": "textures/items/note_items/surface_potion_4_note"
+    },
+    "swiftness_potion_1_note": {
+      "textures": "textures/items/note_items/swiftness_potion_1_note"
+    },
+    "swiftness_potion_2_note": {
+      "textures": "textures/items/note_items/swiftness_potion_2_note"
+    },
+    "swiftness_potion_3_note": {
+      "textures": "textures/items/note_items/swiftness_potion_3_note"
+    },
+    "swiftness_potion_4_note": {
+      "textures": "textures/items/note_items/swiftness_potion_4_note"
+    },
+    "teleport_potion_1_note": {
+      "textures": "textures/items/note_items/teleport_potion_1_note"
+    },
+    "teleport_potion_2_note": {
+      "textures": "textures/items/note_items/teleport_potion_2_note"
+    },
+    "teleport_potion_3_note": {
+      "textures": "textures/items/note_items/teleport_potion_3_note"
+    },
+    "teleport_potion_4_note": {
+      "textures": "textures/items/note_items/teleport_potion_4_note"
+    },
+    "thieving_skillcape_note": {
+      "textures": "textures/items/note_items/thieving_skillcape_note"
+    },
+    "totem_of_undying_note": {
+      "textures": "textures/items/note_items/totem_of_undying_note"
+    },
+    "transformation_potion_1_note": {
+      "textures": "textures/items/note_items/transformation_potion_1_note"
+    },
+    "transformation_potion_2_note": {
+      "textures": "textures/items/note_items/transformation_potion_2_note"
+    },
+    "transformation_potion_3_note": {
+      "textures": "textures/items/note_items/transformation_potion_3_note"
+    },
+    "transformation_potion_4_note": {
+      "textures": "textures/items/note_items/transformation_potion_4_note"
+    },
+    "tree_party_hat_note": {
+      "textures": "textures/items/note_items/tree_party_hat_note"
+    },
+    "uncharged_wither_core_note": {
+      "textures": "textures/items/note_items/uncharged_wither_core_note"
+    },
+    "village_note": {
+      "textures": "textures/items/note_items/village_note"
+    },
+    "water_bottle_note": {
+      "textures": "textures/items/note_items/water_bottle_note"
+    },
+    "water_breathing_potion_1_note": {
+      "textures": "textures/items/note_items/water_breathing_potion_1_note"
+    },
+    "water_breathing_potion_2_note": {
+      "textures": "textures/items/note_items/water_breathing_potion_2_note"
+    },
+    "water_breathing_potion_3_note": {
+      "textures": "textures/items/note_items/water_breathing_potion_3_note"
+    },
+    "water_breathing_potion_4_note": {
+      "textures": "textures/items/note_items/water_breathing_potion_4_note"
+    },
+    "weakness_potion_1_note": {
+      "textures": "textures/items/note_items/weakness_potion_1_note"
+    },
+    "weakness_potion_2_note": {
+      "textures": "textures/items/note_items/weakness_potion_2_note"
+    },
+    "weakness_potion_3_note": {
+      "textures": "textures/items/note_items/weakness_potion_3_note"
+    },
+    "weakness_potion_4_note": {
+      "textures": "textures/items/note_items/weakness_potion_4_note"
+    },
+    "weaving_potion_1_note": {
+      "textures": "textures/items/note_items/weaving_potion_1_note"
+    },
+    "weaving_potion_2_note": {
+      "textures": "textures/items/note_items/weaving_potion_2_note"
+    },
+    "weaving_potion_3_note": {
+      "textures": "textures/items/note_items/weaving_potion_3_note"
+    },
+    "weaving_potion_4_note": {
+      "textures": "textures/items/note_items/weaving_potion_4_note"
+    },
+    "wind_potion_1_note": {
+      "textures": "textures/items/note_items/wind_potion_1_note"
+    },
+    "wind_potion_2_note": {
+      "textures": "textures/items/note_items/wind_potion_2_note"
+    },
+    "wind_potion_3_note": {
+      "textures": "textures/items/note_items/wind_potion_3_note"
+    },
+    "wind_potion_4_note": {
+      "textures": "textures/items/note_items/wind_potion_4_note"
+    },
+    "woodcutting_skillcape_note": {
+      "textures": "textures/items/note_items/woodcutting_skillcape_note"
+    },
+    "wooden_axe_note": {
+      "textures": "textures/items/note_items/wooden_axe_note"
+    },
+    "wooden_hoe_note": {
+      "textures": "textures/items/note_items/wooden_hoe_note"
+    },
+    "wooden_pickaxe_note": {
+      "textures": "textures/items/note_items/wooden_pickaxe_note"
+    },
+    "wooden_shovel_note": {
+      "textures": "textures/items/note_items/wooden_shovel_note"
+    },
+    "wooden_sword_note": {
+      "textures": "textures/items/note_items/wooden_sword_note"
+    },
+    "zamorak_zoo_note": {
+      "textures": "textures/items/note_items/zamorak_zoo_note"
+    },
+    "bow_note": {
+      "textures": "textures/items/note_items/bow_note"
+    },
+    "cod_bucket_note": {
+      "textures": "textures/items/note_items/cod_bucket_note"
+    },
+    "crossbow_note": {
+      "textures": "textures/items/note_items/crossbow_note"
+    },
+    "elytra_note": {
+      "textures": "textures/items/note_items/elytra_note"
+    },
+    "fishing_rod_note": {
+      "textures": "textures/items/note_items/fishing_rod_note"
+    },
+    "flint_and_steel_note": {
+      "textures": "textures/items/note_items/flint_and_steel_note"
+    },
+    "gold_horse_armor_note": {
+      "textures": "textures/items/note_items/gold_horse_armor_note"
+    },
+    "lava_bucket_note": {
+      "textures": "textures/items/note_items/lava_bucket_note"
+    },
+    "milk_bucket_note": {
+      "textures": "textures/items/note_items/milk_bucket_note"
+    },
+    "powder_snow_bucket_note": {
+      "textures": "textures/items/note_items/powder_snow_bucket_note"
+    },
+    "pufferfish_bucket_note": {
+      "textures": "textures/items/note_items/pufferfish_bucket_note"
+    },
+    "saddle_note": {
+      "textures": "textures/items/note_items/saddle_note"
+    },
+    "salmon_bucket_note": {
+      "textures": "textures/items/note_items/salmon_bucket_note"
+    },
+    "shield_note": {
+      "textures": "textures/items/note_items/shield_note"
+    },
+    "tadpole_bucket_note": {
+      "textures": "textures/items/note_items/tadpole_bucket_note"
+    },
+    "water_bucket_note": {
+      "textures": "textures/items/note_items/water_bucket_note"
+    },
+    "copper_crossbow": {
+      "textures": "textures/items/ranged/copper_crossbow_standby"
+    },
+    "copper_crossbow_loaded": {
+      "textures": "textures/items/ranged/copper_crossbow_loaded"
+    },
+    "wooden_spear": {
+      "textures": "textures/items/spears/wooden_spear"
+    },
+    "copper_spear": {
+      "textures": "textures/items/spears/copper_spear"
+    },
+    "iron_spear": {
+      "textures": "textures/items/spears/iron_spear"
+    },
+    "gold_spear": {
+      "textures": "textures/items/spears/gold_spear"
+    },
+    "steel_spear": {
+      "textures": "textures/items/spears/steel_spear"
+    },
+    "black_spear": {
+      "textures": "textures/items/spears/black_spear"
+    },
+    "mithril_spear": {
+      "textures": "textures/items/spears/mithril_spear"
+    },
+    "adamant_spear": {
+      "textures": "textures/items/spears/adamant_spear"
+    },
+    "rune_spear": {
+      "textures": "textures/items/spears/rune_spear"
+    },
+    "wooden_spear_note": {
+      "textures": "textures/items/note_items/wooden_spear_note"
+    },
+    "copper_spear_note": {
+      "textures": "textures/items/note_items/copper_spear_note"
+    },
+    "iron_spear_note": {
+      "textures": "textures/items/note_items/iron_spear_note"
+    },
+    "gold_spear_note": {
+      "textures": "textures/items/note_items/gold_spear_note"
+    },
+    "steel_spear_note": {
+      "textures": "textures/items/note_items/steel_spear_note"
+    },
+    "black_spear_note": {
+      "textures": "textures/items/note_items/black_spear_note"
+    },
+    "mithril_spear_note": {
+      "textures": "textures/items/note_items/mithril_spear_note"
+    },
+    "adamant_spear_note": {
+      "textures": "textures/items/note_items/adamant_spear_note"
+    },
+    "rune_spear_note": {
+      "textures": "textures/items/note_items/rune_spear_note"
+    }
+  }
+}

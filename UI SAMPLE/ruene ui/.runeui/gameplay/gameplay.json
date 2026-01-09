@@ -1,0 +1,474 @@
+{ "namespace": "runeui-gameplay",
+  "core_hud_element": {
+    "type": "panel",
+    "bindings": [
+      { "binding_name": "#show_survival_ui",
+        "binding_name_override": "#visible"
+    }],
+    "controls": [
+      { "huds@runeui-gameplay.element_huds": {}},
+      { "debugger@runeui-gameplay.debugger": {}}
+
+  ]},
+  "debugger": {
+    "ignored": true,
+    "type": "label",
+    "text": "#textdebug",
+    "debug": "red",
+    "$clip_texture_preserved": "%.24s",
+    "$clip_preserved": "%.13s",
+    "bindings": [
+      { "binding_type": "view",
+        "source_control_name": "koala_title_data_control",
+        "source_property_name": "#preserved_text",
+        "target_property_name": "#preserved_text"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(('§z') + ('textures/ui/health_orb_fg' + (#preserved_text - ($clip_texture_preserved * #preserved_text))))",
+        "target_property_name": "#textures"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(('§z') + ('%.2s' * ((#preserved_text - ('%.13s' * #preserved_text))))",
+        "target_property_name": "#texture"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(#preserved_text - ($clip_preserved * #preserved_text))",
+        "target_property_name": "#clip_ratio_value"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(#clip_ratio_value / 20)",
+        "target_property_name": "#clip_ratio"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(('§z') + ( #textures ))",
+        "target_property_name": "#textdebug"
+      }
+    ]
+  },
+  "element_huds": {
+    "type": "panel",
+    "controls": [
+      { "health": {
+          "type": "image",
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "texture": "textures/ui/hud_bg",
+          "size": [ 28, 28 ],
+          "uv_size": [ 28, 28 ],
+          "uv": [ 0, 0 ],
+          "offset": [ -140, -22 ],
+          "controls": [
+            { "foreground@element_foreground_renderer_adv": {
+                "$clip_max": 20.0,
+                "$clip_texture_source": "textures/ui/health_orb_fg",
+                "$clip_texture_preserved": "%.24s",
+                "$clip_preserved": "%.13s"
+            }},
+            { "label@element_label_color_renderer": {
+                "offset": [ 0.5, -19 ],
+                "$clip_preserved": "%.13s",
+                "$label_preserved": "%.3s"
+            }}
+      ]}},
+      { "armor": {
+          "type": "image",
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "texture": "textures/ui/hud_bg",
+          "size": [ 28, 28 ],
+          "uv_size": [ 28, 28 ],
+          "uv": [ 28, 0 ],
+          "offset": [ -115, -3 ],
+          "controls": [
+            { "foreground@element_foreground_renderer": {
+                "$clip_max": 20.0,
+                "$clip_texture_source": "textures/ui/armor_orb_fg",
+                "$clip_preserved": "%.45s"
+            }},
+            { "label@element_label_renderer": {
+              "offset": [ 0.5, -19 ],
+              "$label_preserved": "%.31s",
+              "color": [ 0.8196, 0.8588, 0.8509 ]
+            }}
+      ]}},
+      { "prayer": {
+          "type": "image",
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "texture": "textures/ui/hud_bg",
+          "size": [ 28, 28 ],
+          "uv_size": [ 28, 28 ],
+          "uv": [ 56, 0 ],
+          "offset": [ 115, -3 ],
+          "controls": [
+            { "foreground@element_foreground_renderer_adv": {
+                "$clip_max": 20.0,
+                "$clip_texture_source": "textures/ui/prayer_orb_fg",
+                "$clip_texture_preserved": "%.83s",
+                "$clip_preserved": "%.68s"
+            }},
+            { "label@element_label_color_renderer": {
+              "offset": [ 0.5, -19 ],
+              "$clip_preserved": "%.68s",
+              "$label_preserved": "%.54s"
+            }}
+      ]}},
+      { "stamina": {
+          "type": "image",
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "texture": "textures/ui/hud_bg",
+          "size": [ 28, 28 ],
+          "uv_size": [ 28, 28 ],
+          "uv": [ 84, 0 ],
+          "offset": [ 140, -22 ],
+          "controls": [
+            { "foreground@element_foreground_renderer_adv": {
+                "$clip_max": 20.0,
+                "$clip_texture_source": "textures/ui/stamina_orb_fg",
+                "$clip_texture_preserved": "%.144s",
+                "$clip_preserved": "%.131s"
+            }},
+            { "label@element_label_color_renderer": {
+              "offset": [ 0.5, -19 ],
+              "$clip_preserved": "%.131s",
+              "$label_preserved": "%.118s"
+            }}
+      ]}},
+      { "prayer_buff_1@element_image_renderer": {
+          "$image_texture_preserved": "%.87s",
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [ -16, -38 ]
+      }},
+      { "prayer_buff_2@element_image_renderer": {
+          "$image_texture_preserved": "%.92s",
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [ 0, -38 ]
+      }},
+      { "prayer_buff_3@element_image_renderer": {
+          "$image_texture_preserved": "%.97s",
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [ 16, -38 ]
+      }},
+      { "thieving_state_1@element_image_renderer_adv": {
+          "$image_size": [ 52, 5 ],
+          "$image_texture_source": "textures/ui/thieving_bar",
+          "$image_texture_preserved": "%.148s",
+          "$image_preserved": "%.148s",
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [ -52, -60 ]
+      }},
+      { "thieving_state_2@element_image_renderer_adv": {
+          "$image_size": [ 52, 5 ],
+          "$image_texture_source": "textures/ui/thieving_bar",
+          "$image_texture_preserved": "%.152s",
+          "$image_preserved": "%.152s",
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [ 0, -60 ]
+      }},
+      { "thieving_state_3@element_image_renderer_adv": {
+          "$image_size": [ 52, 5 ],
+          "$image_texture_source": "textures/ui/thieving_bar",
+          "$image_texture_preserved": "%.156s",
+          "$image_preserved": "%.156s",
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [ 52, -60 ]
+      }}
+  ]},
+  "element_foreground_renderer": {
+    "type": "image",
+    "texture": "$clip_texture_source",
+    "clip_direction": "down",
+    "clip_pixelperfect": false,
+    "size": "$clip_size",
+    "$clip_size|default": [ 20, 20 ],
+    "$clip_max|default": 20.0,
+    "$clip_texture_source|default": "textures/ui/health_orb_fg",
+    "$clip_preserved|default": "%.13s",
+    "bindings": [
+      { "binding_type": "view",
+        "source_control_name": "koala_title_data_control",
+        "source_property_name": "#preserved_text",
+        "target_property_name": "#preserved_text"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(#preserved_text - ($clip_preserved * #preserved_text))",
+        "target_property_name": "#clip_ratio_value"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(#clip_ratio_value / $clip_max)",
+        "target_property_name": "#clip_ratio"
+      }
+  ]},
+  "element_foreground_renderer_adv@runeui-gameplay.element_foreground_renderer": {
+    "texture": "#texture",
+    "$clip_texture_preserved|default": "%.24s",
+    "bindings": [
+      { "binding_type": "view",
+        "source_control_name": "koala_title_data_control",
+        "source_property_name": "#preserved_text",
+        "target_property_name": "#preserved_text"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(('§z') + ($clip_texture_source + (#preserved_text - ($clip_texture_preserved * #preserved_text))))",
+        "target_property_name": "#texture"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(#preserved_text - ($clip_preserved * #preserved_text))",
+        "target_property_name": "#clip_ratio_value"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(#clip_ratio_value / $clip_max)",
+        "target_property_name": "#clip_ratio"
+      }
+  ]},
+  "element_foreground_label": {
+    "type": "label",
+    "text": "#text",
+    "size": [ "default", 10 ],
+    "color": "$experience_text_color",
+    "bindings": [
+      { "binding_type": "view",
+        "source_control_name": "koala_title_data_control",
+        "source_property_name": "#preserved_text",
+        "target_property_name": "#preserved_text"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(#preserved_text - ($label_preserved * #preserved_text))",
+        "target_property_name": "#value"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(#preserved_text - ($clip_preserved * #preserved_text))",
+        "target_property_name": "#check"
+      },
+      { "binding_type": "view",
+        "source_property_name": "('§z' + #value)",
+        "target_property_name": "#text"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(#check < $min_value)",
+        "target_property_name": "#visible"
+      }
+  ]},
+  "element_label_color_renderer": {
+    "type": "panel",
+    "size": [ "100%c", "100%c" ],
+    "$label_preserved|default": "%.3s",
+    "$min_value|default": 15,
+    "$clip_preserved|default": "%.13s",
+    "controls": [
+      { "green@runeui-gameplay.element_foreground_label": {
+          "layer": 4,
+          "color": "$experience_text_color",
+          "$min_value": 5
+      }},
+      { "yellow@runeui-gameplay.element_foreground_label": {
+          "layer": 3,
+          "color": [ 0.9254, 0.9137, 0.1843 ],
+          "$min_value": 10
+      }},
+      { "orange@runeui-gameplay.element_foreground_label": {
+          "layer": 2,
+          "color": [ 0.9254, 0.6705, 0.1843 ],
+          "$min_value": 15
+      }},
+      { "red@runeui-gameplay.element_label_renderer": {
+          "layer": 1,
+          "color": [ 0.9254, 0.2941, 0.1843 ]
+      }}
+  ]},
+  "element_label_color_renderer_core": {
+    "type": "label",
+    "text": "#text",
+    "shadow": true,
+    "color": "$experience_text_color",
+    "$label_preserved|default": "%.3s",
+    "bindings": [
+      { "binding_type": "view",
+        "source_control_name": "koala_title_data_control",
+        "source_property_name": "#preserved_text",
+        "target_property_name": "#preserved_text"
+      },
+      { "binding_type": "view",
+        "source_property_name": "('§z' + (#preserved_text - ($label_preserved * #preserved_text)))",
+        "target_property_name": "#text"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(#preserved_text - ($image_preserved * #preserved_text))",
+        "target_property_name": "#visible"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(#preserved_text - ($clip_preserved * #preserved_text))",
+        "target_property_name": "#clip_ratio_value"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(#clip_ratio_value / $clip_max)",
+        "target_property_name": "#clip_ratio"
+      }
+  ]},
+  "element_label_renderer": {
+    "type": "label",
+    "text": "#text",
+    "color": "$experience_text_color",
+    "shadow": true,
+    "$label_preserved|default": "%.3s",
+    "bindings": [
+      { "binding_type": "view",
+        "source_control_name": "koala_title_data_control",
+        "source_property_name": "#preserved_text",
+        "target_property_name": "#preserved_text"
+      },
+      { "binding_type": "view",
+        "source_property_name": "('§z' + (#preserved_text - ($label_preserved * #preserved_text)))",
+        "target_property_name": "#text"
+      }
+  ]},
+  "element_image_renderer": {
+    "type": "image",
+    "size": "$image_size",
+    "$image_size|default": [ 14, 14 ],
+    "$image_texture_source|default": "textures/ui/prayers/",
+    "$image_texture_preserved|default": "%.87s",
+    "$image_preserved|default": "%.107s",
+    "bindings": [
+      { "binding_type": "view",
+        "source_control_name": "koala_title_data_control",
+        "source_property_name": "#preserved_text",
+        "target_property_name": "#preserved_text"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(('§z') + ($image_texture_source + (#preserved_text - ($image_texture_preserved * #preserved_text))))",
+        "target_property_name": "#texture"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(#preserved_text - ($image_preserved * #preserved_text)) = 1",
+        "target_property_name": "#visible"
+      }
+  ]},
+  "element_image_renderer_adv@runeui-gameplay.element_image_renderer": {
+    "bindings": [
+      { "binding_type": "view",
+        "source_control_name": "koala_title_data_control",
+        "source_property_name": "#preserved_text",
+        "target_property_name": "#preserved_text"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(('§z') + ( $image_texture_source + ( #preserved_text - ($image_texture_preserved * #preserved_text))) )",
+        "target_property_name": "#texture"
+      },
+      { "binding_type": "view",
+        "source_property_name": "(('§z') + ( #preserved_text - ($image_preserved * #preserved_text)) ) < 3",
+        "target_property_name": "#visible"
+      }
+  ]},
+  "item_text_element": {
+    "type": "panel",
+    "size": [ "100%c", "100%c" ],
+    "anchor_from": "bottom_middle",
+    "anchor_to": "bottom_middle",
+    "layer": 999,
+    "controls": [
+      { "item_text_aligner": {
+          "type": "stack_panel",
+          "size": [ "100%c", "100%c" ],
+          "orientation": "vertical",
+          "offset": [ 0, -42 ],
+          "use_child_anchors": true,
+          "controls": [
+            { "exp_toast@runeui-exp_toast.root_panel": {}},
+            { "craft_bg": {
+                "type": "panel",
+                "size": [ 82, 10 ],
+                "bindings": [
+                  { "binding_type": "view",
+                    "source_control_name": "koala_title_data_control",
+                    "source_property_name": "#preserved_text",
+                    "target_property_name": "#preserved_text"
+                  },
+                  { "binding_type": "view",
+                    "source_property_name": "(('§z') + ( #preserved_text - ('%.172s' * #preserved_text)) > 0 )",
+                    "target_property_name": "#visible"
+                }],
+                "controls": [
+                  { "background": {
+                      "type": "image",
+                      "size": [ 82, 4 ],
+                      "anchor_from": "bottom_left",
+                      "anchor_to": "bottom_left",
+                      "bindings": [
+                        { "binding_type": "view",
+                          "source_control_name": "koala_title_data_control",
+                          "source_property_name": "#preserved_text",
+                          "target_property_name": "#preserved_text"
+                        },
+                        { "binding_type": "view",
+                          "source_property_name": "(('§z') + ('textures/ui/craft_bg_' + (#preserved_text - ('%.172s' * #preserved_text))))",
+                          "target_property_name": "#texture"
+                      }]
+                  }},
+                  { "foreground@element_foreground_renderer": {
+                      "clip_direction": "right",
+                      "anchor_from": "bottom_left",
+                      "anchor_to": "bottom_left",
+                      "offset": [ 1, -1 ],
+                      "$clip_max": 40.0,
+                      "$clip_texture_source": "textures/ui/craft_fg",
+                      "$clip_preserved": "%.186s",
+                      "$clip_size": [ 80, 2 ]
+                  }},
+                  { "craft_count": {
+                      "type": "label",
+                      "text": "#text",
+                      "offset": [ 84, 3 ],
+                      "anchor_from": "bottom_left",
+                      "anchor_to": "bottom_left",
+                      "bindings": [
+                        { "binding_type": "view",
+                          "source_control_name": "koala_title_data_control",
+                          "source_property_name": "#preserved_text",
+                          "target_property_name": "#preserved_text"
+                        },
+                        { "binding_type": "view",
+                          "source_property_name": "('x' + '§z' + (#preserved_text - ('%.202s' * #preserved_text)))",
+                          "target_property_name": "#text"
+                      }]
+                  }},
+                  { "craft_icon": {
+                      "type": "image",
+                      "anchor_from": "bottom_left",
+                      "anchor_to": "bottom_left",
+                      "size": [ 16, 16 ],
+                      "offset": [ -10, 5 ],
+                      "bindings": [
+                        { "binding_type": "view",
+                          "source_control_name": "koala_title_data_control",
+                          "source_property_name": "#preserved_text",
+                          "target_property_name": "#preserved_text"
+                        },
+                        { "binding_type": "view",
+                          "source_property_name": "(('§z') + ('textures/ui/crafting_icon_' + ( #preserved_text - ('%.172s' * #preserved_text) )) )",
+                          "target_property_name": "#texture"
+                      }]
+                  }}
+            ]}},
+            { "item_text_factory": {
+                "type": "factory",
+                "size": [ 100, 10 ],
+                "control_ids": {
+                  "item_text": "@hud.item_name_text_root",
+                  "jukebox_text": "@hud.jukebox_popup_text"
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

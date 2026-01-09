@@ -1,0 +1,1091 @@
+{
+  "namespace": "durability",
+  "durability_viewer": {
+    "type": "panel",
+    "anchor_from": "bottom_middle",
+    "anchor_to": "bottom_middle",
+    "size": [
+      1,
+      20
+    ],
+    "offset": [
+      -130.5,
+      -1.5
+    ],
+    "controls": [
+      {
+        "durability_viewer_panel@durability.durability_viewer_panel": {}
+      }
+    ]
+  },
+  "durability_viewer_panel": {
+    "type": "panel",
+    "anchor_from": "right_middle",
+    "anchor_to": "right_middle",
+    "size": [
+      "100%c",
+      17
+    ],
+    "controls": [
+      {
+        "durability_viewer_collection_panel@durability.durability_viewer_collection_panel": {}
+      }
+    ]
+  },
+  "durability_viewer_collection_panel": {
+    "type": "image",
+    "size": [
+      "100%c",
+      "100%"
+    ],
+    "$hotbar_collection_name|default": "hotbar_items",
+    "bindings": [
+      {
+        "binding_type": "global",
+        "binding_name": "#hud_visible",
+        "binding_name_override": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "durability_viewer_collection_panel_wrapper": {
+          "type": "panel",
+          "size": [
+            "100%c",
+            "100%"
+          ],
+          "controls": [
+            {
+              "durability_viewer_hotbar_collection@durability.durability_viewer_hotbar_collection": {}
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "durability_viewer_hotbar_collection": {
+    "type": "stack_panel",
+    "size": [
+      "100%c",
+      10
+    ],
+    "collection_name": "$hotbar_collection_name",
+    "offset": [
+      5,
+      0
+    ],
+    "controls": [
+      {
+        "0@durability.durability_viewer_grid": {
+          "collection_index": 0
+        }
+      },
+      {
+        "1@durability.durability_viewer_grid": {
+          "collection_index": 1
+        }
+      },
+      {
+        "2@durability.durability_viewer_grid": {
+          "collection_index": 2
+        }
+      },
+      {
+        "3@durability.durability_viewer_grid": {
+          "collection_index": 3
+        }
+      },
+      {
+        "4@durability.durability_viewer_grid": {
+          "collection_index": 4
+        }
+      },
+      {
+        "5@durability.durability_viewer_grid": {
+          "collection_index": 5
+        }
+      },
+      {
+        "6@durability.durability_viewer_grid": {
+          "collection_index": 6
+        }
+      },
+      {
+        "7@durability.durability_viewer_grid": {
+          "collection_index": 7
+        }
+      },
+      {
+        "8@durability.durability_viewer_grid": {
+          "collection_index": 8
+        }
+      }
+    ]
+  },
+  "durability_viewer_grid": {
+    "type": "panel",
+    "layer": 10,
+    "size": [
+      "100%c",
+      0
+    ],
+    "$item_collection_name": "$hotbar_collection_name",
+    "controls": [
+      {
+        "durability_viewer_background": {
+          "type": "panel",
+          "offset": [
+            0,
+            3.5
+          ],
+          "size": [
+            "100%cm+2px",
+            20
+          ],
+          "bindings": [
+            {
+              "binding_name": "#item_durability_total_amount",
+              "binding_type": "collection",
+              "binding_collection_name": "hotbar_items"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#item_durability_total_amount > 0)",
+              "target_property_name": "#condition1"
+            },
+            {
+              "binding_name": "#slot_selected",
+              "binding_name_override": "#condition2",
+              "binding_type": "collection",
+              "binding_collection_name": "hotbar_items"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#condition1 and #condition2)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "durability_viewer_background_content@durability.durability_viewer_background_content": {
+                "offset": [
+                  0,
+                  -5.5
+                ]
+              }
+            },
+            {
+              "percent_text@durability.percent_text": {
+                "offset": [
+                  0,
+                  6.5
+                ],
+                "anchor_from": "right_middle",
+                "anchor_to": "right_middle",
+                "layer": 10
+              }
+            },
+            {
+              "hotbar_hud_item_icon@common.item_renderer": {
+                "offset": [
+                  22,
+                  0.5
+                ],
+                "$item_collection_name": "$hotbar_collection_name",
+                "property_bag": {
+                  "force_update": true
+                },
+                "size": [
+                  20,
+                  20
+                ],
+                "controls": [
+                  {
+                    "bgggfdg": {
+                      "type": "image",
+                      "size": [
+                        "100%+2px",
+                        "100%+3px"
+                      ],
+                      "texture": "textures/ui/White",
+                      "alpha": 0.4,
+                      "layer": -1,
+                      "color": [
+                        1.0,
+                        1.0,
+                        1.0
+                      ],
+                      "controls": [
+                        {
+                          "low_warning": {
+                            "type": "panel",
+                            "size": [
+                              "100%cm",
+                              "100%cm"
+                            ],
+                            "bindings": [
+                              {
+                                "binding_name": "#slot_selected",
+                                "binding_name_override": "#visible",
+                                "binding_type": "collection",
+                                "binding_collection_name": "$hotbar_collection_name"
+                              }
+                            ],
+                            "controls": [
+                              {
+                                "w@durability.percent_template": {
+                                  "text": "",
+                                  "$min_ratio": -1,
+                                  "$max_ratio": 19
+                                }
+                              }
+                            ],
+                            "$shadow": false,
+                            "layer": 15,
+                            "anchor_from": "top_left",
+                            "anchor_to": "top_left",
+                            "offset": [
+                              0.5,
+                              1.5
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "anchor_from": "right_middle",
+                "anchor_to": "right_middle"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "durability_viewer_background_content": {
+    "type": "panel",
+    "layer": 10,
+    "size": [
+      "100%c",
+      10
+    ],
+    "controls": [
+      {
+        "durability_viewer_current_label": {
+          "shadow": true,
+          "type": "label",
+          "text": "#text",
+          "bindings": [
+            {
+              "binding_name": "#slot_selected",
+              "binding_name_override": "#visible",
+              "binding_type": "collection",
+              "binding_collection_name": "$hotbar_collection_name"
+            },
+            {
+              "binding_name": "#item_durability_current_amount",
+              "binding_type": "collection",
+              "binding_collection_name": "hotbar_items"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "((#current_value < #item_durability_current_amount) - (#current_value > #item_durability_current_amount) + #current_value)",
+              "target_property_name": "#current_value"
+            },
+            {
+              "binding_name": "#item_durability_total_amount",
+              "binding_type": "collection",
+              "binding_collection_name": "hotbar_items"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "((#total_value < #item_durability_total_amount) - (#total_value > #item_durability_total_amount) + #total_value)",
+              "target_property_name": "#total_value"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "('§z' + #current_value + '/' + #total_value)",
+              "target_property_name": "#text"
+            }
+          ],
+          "controls": [
+            {
+              "bgggfdg": {
+                "type": "image",
+                "size": [
+                  "100%+2px",
+                  "100%+1px"
+                ],
+                "texture": "textures/ui/.texture_assets/.hud_images/hud_tip_text_background_f1",
+                "alpha": 0.45,
+                "layer": -1
+              }
+            }
+          ],
+          "layer": 10
+        }
+      }
+    ]
+  },
+  "percent_text": {
+    "type": "panel",
+    "size": [
+      "100%cm",
+      "100%cm"
+    ],
+    "controls": [
+      {
+        "bgggfdg": {
+          "type": "image",
+          "size": [
+            "100%sm+2px",
+            "100%sm+1px"
+          ],
+          "texture": "textures/ui/.texture_assets/.hud_images/hud_tip_text_background_f1",
+          "alpha": 0.45,
+          "layer": -1
+        }
+      },
+      {
+        "101@$template": {
+          "text": "0%",
+          "$min_ratio": 0,
+          "$max_ratio": 0
+        }
+      },
+      {
+        "100@$template": {
+          "text": "1%",
+          "$min_ratio": 0.01,
+          "$max_ratio": 1
+        }
+      },
+      {
+        "99@$template": {
+          "text": "2%",
+          "$min_ratio": 1,
+          "$max_ratio": 2
+        }
+      },
+      {
+        "98@$template": {
+          "text": "3%",
+          "$min_ratio": 2,
+          "$max_ratio": 3
+        }
+      },
+      {
+        "97@$template": {
+          "text": "4%",
+          "$min_ratio": 3,
+          "$max_ratio": 4
+        }
+      },
+      {
+        "96@$template": {
+          "text": "5%",
+          "$min_ratio": 4,
+          "$max_ratio": 5
+        }
+      },
+      {
+        "95@$template": {
+          "text": "6%",
+          "$min_ratio": 5,
+          "$max_ratio": 6
+        }
+      },
+      {
+        "94@$template": {
+          "text": "7%",
+          "$min_ratio": 6,
+          "$max_ratio": 7
+        }
+      },
+      {
+        "93@$template": {
+          "text": "8%",
+          "$min_ratio": 7,
+          "$max_ratio": 8
+        }
+      },
+      {
+        "92@$template": {
+          "text": "9%",
+          "$min_ratio": 8,
+          "$max_ratio": 9
+        }
+      },
+      {
+        "91@$template": {
+          "text": "10%",
+          "$min_ratio": 9,
+          "$max_ratio": 10
+        }
+      },
+      {
+        "90@$template": {
+          "text": "11%",
+          "$min_ratio": 10,
+          "$max_ratio": 11
+        }
+      },
+      {
+        "89@$template": {
+          "text": "12%",
+          "$min_ratio": 11,
+          "$max_ratio": 12
+        }
+      },
+      {
+        "88@$template": {
+          "text": "13%",
+          "$min_ratio": 12,
+          "$max_ratio": 13
+        }
+      },
+      {
+        "87@$template": {
+          "text": "14%",
+          "$min_ratio": 13,
+          "$max_ratio": 14
+        }
+      },
+      {
+        "86@$template": {
+          "text": "15%",
+          "$min_ratio": 14,
+          "$max_ratio": 15
+        }
+      },
+      {
+        "85@$template": {
+          "text": "16%",
+          "$min_ratio": 15,
+          "$max_ratio": 16
+        }
+      },
+      {
+        "84@$template": {
+          "text": "17%",
+          "$min_ratio": 16,
+          "$max_ratio": 17
+        }
+      },
+      {
+        "83@$template": {
+          "text": "18%",
+          "$min_ratio": 17,
+          "$max_ratio": 18
+        }
+      },
+      {
+        "82@$template": {
+          "text": "19%",
+          "$min_ratio": 18,
+          "$max_ratio": 19
+        }
+      },
+      {
+        "81@$template": {
+          "text": "20%",
+          "$min_ratio": 19,
+          "$max_ratio": 20
+        }
+      },
+      {
+        "80_0@$template": {
+          "text": "21%",
+          "$min_ratio": 20,
+          "$max_ratio": 21
+        }
+      },
+      {
+        "79@$template": {
+          "text": "22%",
+          "$min_ratio": 21,
+          "$max_ratio": 22
+        }
+      },
+      {
+        "78@$template": {
+          "text": "23%",
+          "$min_ratio": 22,
+          "$max_ratio": 23
+        }
+      },
+      {
+        "77@$template": {
+          "text": "24%",
+          "$min_ratio": 23,
+          "$max_ratio": 24
+        }
+      },
+      {
+        "76@$template": {
+          "text": "25%",
+          "$min_ratio": 24,
+          "$max_ratio": 25
+        }
+      },
+      {
+        "75@$template": {
+          "text": "26%",
+          "$min_ratio": 25,
+          "$max_ratio": 26
+        }
+      },
+      {
+        "74@$template": {
+          "text": "27%",
+          "$min_ratio": 26,
+          "$max_ratio": 27
+        }
+      },
+      {
+        "73@$template": {
+          "text": "28%",
+          "$min_ratio": 27,
+          "$max_ratio": 28
+        }
+      },
+      {
+        "72@$template": {
+          "text": "29%",
+          "$min_ratio": 28,
+          "$max_ratio": 29
+        }
+      },
+      {
+        "71@$template": {
+          "text": "30%",
+          "$min_ratio": 29,
+          "$max_ratio": 30
+        }
+      },
+      {
+        "70@$template": {
+          "text": "31%",
+          "$min_ratio": 30,
+          "$max_ratio": 31
+        }
+      },
+      {
+        "69@$template": {
+          "text": "32%",
+          "$min_ratio": 31,
+          "$max_ratio": 32
+        }
+      },
+      {
+        "68@$template": {
+          "text": "33%",
+          "$min_ratio": 32,
+          "$max_ratio": 33
+        }
+      },
+      {
+        "67@$template": {
+          "text": "34%",
+          "$min_ratio": 33,
+          "$max_ratio": 34
+        }
+      },
+      {
+        "66@$template": {
+          "text": "35%",
+          "$min_ratio": 34,
+          "$max_ratio": 35
+        }
+      },
+      {
+        "65@$template": {
+          "text": "36%",
+          "$min_ratio": 35,
+          "$max_ratio": 36
+        }
+      },
+      {
+        "64@$template": {
+          "text": "37%",
+          "$min_ratio": 36,
+          "$max_ratio": 37
+        }
+      },
+      {
+        "63@$template": {
+          "text": "38%",
+          "$min_ratio": 37,
+          "$max_ratio": 38
+        }
+      },
+      {
+        "62@$template": {
+          "text": "39%",
+          "$min_ratio": 38,
+          "$max_ratio": 39
+        }
+      },
+      {
+        "61@$template": {
+          "text": "40%",
+          "$min_ratio": 39,
+          "$max_ratio": 40
+        }
+      },
+      {
+        "60@$template": {
+          "text": "41%",
+          "$min_ratio": 40,
+          "$max_ratio": 41
+        }
+      },
+      {
+        "59@$template": {
+          "text": "42%",
+          "$min_ratio": 41,
+          "$max_ratio": 42
+        }
+      },
+      {
+        "58@$template": {
+          "text": "43%",
+          "$min_ratio": 42,
+          "$max_ratio": 43
+        }
+      },
+      {
+        "57@$template": {
+          "text": "44%",
+          "$min_ratio": 43,
+          "$max_ratio": 44
+        }
+      },
+      {
+        "56@$template": {
+          "text": "45%",
+          "$min_ratio": 44,
+          "$max_ratio": 45
+        }
+      },
+      {
+        "55@$template": {
+          "text": "46%",
+          "$min_ratio": 45,
+          "$max_ratio": 46
+        }
+      },
+      {
+        "54@$template": {
+          "text": "47%",
+          "$min_ratio": 46,
+          "$max_ratio": 47
+        }
+      },
+      {
+        "53@$template": {
+          "text": "48%",
+          "$min_ratio": 47,
+          "$max_ratio": 48
+        }
+      },
+      {
+        "52@$template": {
+          "text": "49%",
+          "$min_ratio": 48,
+          "$max_ratio": 49
+        }
+      },
+      {
+        "51@$template": {
+          "text": "50%",
+          "$min_ratio": 49,
+          "$max_ratio": 50
+        }
+      },
+      {
+        "50@$template": {
+          "text": "51%",
+          "$min_ratio": 50,
+          "$max_ratio": 51
+        }
+      },
+      {
+        "49@$template": {
+          "text": "52%",
+          "$min_ratio": 51,
+          "$max_ratio": 52
+        }
+      },
+      {
+        "48@$template": {
+          "text": "53%",
+          "$min_ratio": 52,
+          "$max_ratio": 53
+        }
+      },
+      {
+        "47@$template": {
+          "text": "54%",
+          "$min_ratio": 53,
+          "$max_ratio": 54
+        }
+      },
+      {
+        "46@$template": {
+          "text": "55%",
+          "$min_ratio": 54,
+          "$max_ratio": 55
+        }
+      },
+      {
+        "45@$template": {
+          "text": "56%",
+          "$min_ratio": 55,
+          "$max_ratio": 56
+        }
+      },
+      {
+        "44@$template": {
+          "text": "57%",
+          "$min_ratio": 56,
+          "$max_ratio": 57
+        }
+      },
+      {
+        "43@$template": {
+          "text": "58%",
+          "$min_ratio": 57,
+          "$max_ratio": 58
+        }
+      },
+      {
+        "42@$template": {
+          "text": "59%",
+          "$min_ratio": 58,
+          "$max_ratio": 59
+        }
+      },
+      {
+        "41@$template": {
+          "text": "60%",
+          "$min_ratio": 59,
+          "$max_ratio": 60
+        }
+      },
+      {
+        "40@$template": {
+          "text": "61%",
+          "$min_ratio": 60,
+          "$max_ratio": 61
+        }
+      },
+      {
+        "39@$template": {
+          "text": "62%",
+          "$min_ratio": 61,
+          "$max_ratio": 62
+        }
+      },
+      {
+        "38@$template": {
+          "text": "63%",
+          "$min_ratio": 62,
+          "$max_ratio": 63
+        }
+      },
+      {
+        "37@$template": {
+          "text": "64%",
+          "$min_ratio": 63,
+          "$max_ratio": 64
+        }
+      },
+      {
+        "36@$template": {
+          "text": "65%",
+          "$min_ratio": 64,
+          "$max_ratio": 65
+        }
+      },
+      {
+        "35@$template": {
+          "text": "66%",
+          "$min_ratio": 65,
+          "$max_ratio": 66
+        }
+      },
+      {
+        "34@$template": {
+          "text": "67%",
+          "$min_ratio": 66,
+          "$max_ratio": 67
+        }
+      },
+      {
+        "33@$template": {
+          "text": "68%",
+          "$min_ratio": 67,
+          "$max_ratio": 68
+        }
+      },
+      {
+        "32@$template": {
+          "text": "69%",
+          "$min_ratio": 68,
+          "$max_ratio": 69
+        }
+      },
+      {
+        "31@$template": {
+          "text": "70%",
+          "$min_ratio": 69,
+          "$max_ratio": 70
+        }
+      },
+      {
+        "30@$template": {
+          "text": "71%",
+          "$min_ratio": 70,
+          "$max_ratio": 71
+        }
+      },
+      {
+        "29@$template": {
+          "text": "72%",
+          "$min_ratio": 71,
+          "$max_ratio": 72
+        }
+      },
+      {
+        "28@$template": {
+          "text": "73%",
+          "$min_ratio": 72,
+          "$max_ratio": 73
+        }
+      },
+      {
+        "27@$template": {
+          "text": "74%",
+          "$min_ratio": 73,
+          "$max_ratio": 74
+        }
+      },
+      {
+        "26@$template": {
+          "text": "75%",
+          "$min_ratio": 74,
+          "$max_ratio": 75
+        }
+      },
+      {
+        "25@$template": {
+          "text": "76%",
+          "$min_ratio": 75,
+          "$max_ratio": 76
+        }
+      },
+      {
+        "24@$template": {
+          "text": "77%",
+          "$min_ratio": 76,
+          "$max_ratio": 77
+        }
+      },
+      {
+        "23@$template": {
+          "text": "78%",
+          "$min_ratio": 77,
+          "$max_ratio": 78
+        }
+      },
+      {
+        "22@$template": {
+          "text": "79%",
+          "$min_ratio": 78,
+          "$max_ratio": 79
+        }
+      },
+      {
+        "21@$template": {
+          "text": "80%",
+          "$min_ratio": 79,
+          "$max_ratio": 80
+        }
+      },
+      {
+        "20@$template": {
+          "text": "81%",
+          "$min_ratio": 80,
+          "$max_ratio": 81
+        }
+      },
+      {
+        "19@$template": {
+          "text": "82%",
+          "$min_ratio": 81,
+          "$max_ratio": 82
+        }
+      },
+      {
+        "18@$template": {
+          "text": "83%",
+          "$min_ratio": 82,
+          "$max_ratio": 83
+        }
+      },
+      {
+        "17@$template": {
+          "text": "84%",
+          "$min_ratio": 83,
+          "$max_ratio": 84
+        }
+      },
+      {
+        "16@$template": {
+          "text": "85%",
+          "$min_ratio": 84,
+          "$max_ratio": 85
+        }
+      },
+      {
+        "15@$template": {
+          "text": "86%",
+          "$min_ratio": 85,
+          "$max_ratio": 86
+        }
+      },
+      {
+        "14@$template": {
+          "text": "87%",
+          "$min_ratio": 86,
+          "$max_ratio": 87
+        }
+      },
+      {
+        "13@$template": {
+          "text": "88%",
+          "$min_ratio": 87,
+          "$max_ratio": 88
+        }
+      },
+      {
+        "12@$template": {
+          "text": "89%",
+          "$min_ratio": 88,
+          "$max_ratio": 89
+        }
+      },
+      {
+        "11@$template": {
+          "text": "90%",
+          "$min_ratio": 89,
+          "$max_ratio": 90
+        }
+      },
+      {
+        "80@$template": {
+          "text": "91%",
+          "$min_ratio": 90,
+          "$max_ratio": 91
+        }
+      },
+      {
+        "9@$template": {
+          "text": "92%",
+          "$min_ratio": 91,
+          "$max_ratio": 92
+        }
+      },
+      {
+        "8@$template": {
+          "text": "93%",
+          "$min_ratio": 92,
+          "$max_ratio": 93
+        }
+      },
+      {
+        "7@$template": {
+          "text": "94%",
+          "$min_ratio": 93,
+          "$max_ratio": 94
+        }
+      },
+      {
+        "6@$template": {
+          "text": "95%",
+          "$min_ratio": 94,
+          "$max_ratio": 95
+        }
+      },
+      {
+        "5@$template": {
+          "text": "96%",
+          "$min_ratio": 95,
+          "$max_ratio": 96
+        }
+      },
+      {
+        "4@$template": {
+          "text": "97%",
+          "$min_ratio": 96,
+          "$max_ratio": 97
+        }
+      },
+      {
+        "3@$template": {
+          "text": "98%",
+          "$min_ratio": 97,
+          "$max_ratio": 98
+        }
+      },
+      {
+        "2@$template": {
+          "text": "99%",
+          "$min_ratio": 98,
+          "$max_ratio": 99.99999
+        }
+      },
+      {
+        "1@$template": {
+          "text": "100%",
+          "$min_ratio": 100,
+          "$max_ratio": 100
+        }
+      }
+    ],
+    "$template": "durability.percent_template",
+    "bindings": [
+      {
+        "binding_name": "#slot_selected",
+        "binding_name_override": "#visible",
+        "binding_type": "collection",
+        "binding_collection_name": "$hotbar_collection_name"
+      }
+    ]
+  },
+  "percent_template": {
+    "type": "label",
+    "bindings": [
+      {
+        "binding_name": "#item_durability_current_amount",
+        "binding_type": "collection",
+        "binding_collection_name": "hotbar_items"
+      },
+      {
+        "binding_name": "#item_durability_total_amount",
+        "binding_type": "collection",
+        "binding_collection_name": "hotbar_items"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(((((#item_durability_current_amount / #item_durability_total_amount) * 100) > $min_ratio) and (((#item_durability_current_amount / #item_durability_total_amount) * 100) < $max_ratio)) or (((#item_durability_current_amount / #item_durability_total_amount) * 100) = $max_ratio))",
+        "target_property_name": "#visible"
+      }
+    ],
+    "localize": false,
+    "shadow": "$shadow",
+    "$shadow|default": true
+  }
+}

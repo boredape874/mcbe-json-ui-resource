@@ -1,0 +1,30 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "JSON UI #4",
+        "description": "JSON UI Custom Buttons Example",
+        "uuid": "ff290f18-a270-477f-abcd-13fc37fa9bad",
+        "version": [0, 0, 1],
+        "min_engine_version": [1, 20, 0]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "3e1a32e2-c580-4920-8057-424e2764d9bb",
+            "version": [1, 0, 0]
+        },
+        {
+            "type": "script",
+            "uuid": "db7397bd-a1a5-4f48-933c-e88d1af1f1fe",
+            "entry": "scripts/main.js",
+            "version": [1, 0, 0]
+        }
+    ],
+    "dependencies": [
+        { "module_name": "@minecraft/server", "version": "1.6.0" },
+        { "module_name": "@minecraft/server-ui", "version": "1.1.0" }
+    ],
+    "metadata": {
+        "url": "https://www.youtube.com/watch?v=Hrpp2Ihg8lU"
+    }
+}

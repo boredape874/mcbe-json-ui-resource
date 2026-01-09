@@ -1,0 +1,11 @@
+// VERSION: 2.11.10550.1 (v1.21.113)
+{
+  "namespace": "rainbowpieui_compatibility_config",
+
+  // Only override compatibility panels 
+  "compatibility_variables": {
+    "$compatibility_target_version": 12111300,
+    "$compatibility_max_version": 12111900,
+    "$compatibility_min_version": 12111000
+  }
+}

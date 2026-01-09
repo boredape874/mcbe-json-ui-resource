@@ -1,0 +1,29 @@
+{
+  "pocket_tab_help_button/help_button": {
+    "ignored": true
+  },
+  "pocket_tab_close_and_help_button/help_button": {
+    "ignored": true
+  },
+  "tab_close_and_help_button/help_button": {
+    "ignored": true
+  },
+  "hud_tab_left": {
+    "type": "input_panel",
+    "prevent_touch_input": true,
+    "controls": [
+      {
+        "tb@common_tabs.tab_left": {}
+      }
+    ]
+  },
+  "hud_tab_right": {
+    "type": "input_panel",
+    "prevent_touch_input": true,
+    "controls": [
+      {
+        "tb@common_tabs.tab_right": {}
+      }
+    ]
+  }
+}

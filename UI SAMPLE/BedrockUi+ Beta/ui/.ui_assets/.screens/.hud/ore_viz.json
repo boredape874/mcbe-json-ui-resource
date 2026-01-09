@@ -1,0 +1,1441 @@
+{
+  "namespace": "ore_viz",
+  "ore_visualizer": {
+    "type": "panel",
+    "anchor_from": "top_right",
+    "anchor_to": "top_right",
+    "size": [
+      100.5,
+      60
+    ],
+    "offset": [
+      -12.5,
+      9.5
+    ],
+    "controls": [
+      {
+        "bord": {
+          "type": "image",
+          "texture": "textures/ui/.texture_assets/.ore_visualizer/border",
+          "size": [
+            "100%+8px",
+            "100%+8px"
+          ],
+          "allow_clipping": false
+        }
+      },
+      {
+        "bg": {
+          "type": "image",
+          "texture": "textures/ui/.texture_assets/.ore_visualizer/bg"
+        }
+      },
+      {
+        "ore_stack@ore_viz.ore_visualizer_stack_panel": {}
+      },
+      {
+        "ore_inf": {
+          "type": "panel",
+          "size": [
+            45,
+            92
+          ],
+          "controls": [
+            {
+              "wrapmain": {
+                "type": "stack_panel",
+                "size": [
+                  41,
+                  87
+                ],
+                "controls": [
+                  {
+                    "wraps": {
+                      "type": "panel",
+                      "size": [
+                        10,
+                        87
+                      ],
+                      "controls": [
+                        {
+                          "us": {
+                            "type": "stack_panel",
+                            "controls": [
+                              {
+                                "iron_panel": {
+                                  "type": "panel",
+                                  "size": [
+                                    10,
+                                    10
+                                  ],
+                                  "controls": [
+                                    {
+                                      "iron_add_best@ore_viz.ore_best_template": {
+                                        "$best_height": 232,
+                                        "$best_position": true,
+                                        "$ore": "textures/items/iron_ingot"
+                                      }
+                                    },
+                                    {
+                                      "iron_add@ore_viz.ore_avg_template": {
+                                        "$minimum_height": 79,
+                                        "$ignored_height": 232,
+                                        "$maximum_height": 257,
+                                        "$ore": "textures/items/iron_ingot"
+                                      }
+                                    },
+                                    {
+                                      "iron_best@ore_viz.ore_best_template": {
+                                        "$best_height": 16,
+                                        "$best_position": true,
+                                        "$ore": "textures/items/iron_ingot"
+                                      }
+                                    },
+                                    {
+                                      "iron@ore_viz.ore_avg_template": {
+                                        "$minimum_height": -65,
+                                        "$ignored_height": 16,
+                                        "$maximum_height": 73,
+                                        "$ore": "textures/items/iron_ingot"
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "apdawg@common.empty_panel": {
+                                  "size": "$icon_padding_size"
+                                }
+                              },
+                              {
+                                "coal_panel": {
+                                  "type": "panel",
+                                  "size": [
+                                    10,
+                                    10
+                                  ],
+                                  "controls": [
+                                    {
+                                      "coal_upper@ore_viz.ore_best_static_template": {
+                                        "$minimum_height": 135,
+                                        "$maximum_height": 257,
+                                        "$ore": "textures/items/coal",
+                                        "$best_position": true
+                                      }
+                                    },
+                                    {
+                                      "coal@ore_viz.ore_avg_template": {
+                                        "$minimum_height": -1,
+                                        "$ignored_height": 96,
+                                        "$maximum_height": 257,
+                                        "$ore": "textures/items/coal"
+                                      }
+                                    },
+                                    {
+                                      "coal_best@ore_viz.ore_best_template": {
+                                        "$best_height": 96,
+                                        "$best_position": true,
+                                        "$ore": "textures/items/coal"
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "aapadawg@common.empty_panel": {
+                                  "size": "$icon_padding_size"
+                                }
+                              },
+                              {
+                                "gold_panel": {
+                                  "type": "panel",
+                                  "size": [
+                                    10,
+                                    10
+                                  ],
+                                  "controls": [
+                                    {
+                                      "gold_bl@ore_viz.ore_best_static_template": {
+                                        "$minimum_height": 32,
+                                        "$maximum_height": 257,
+                                        "$ore": "textures/items/gold_ingot",
+                                        "$best_position": true
+                                      }
+                                    },
+                                    {
+                                      "gold@ore_viz.ore_avg_template": {
+                                        "$minimum_height": -65,
+                                        "$ignored_height": -16,
+                                        "$maximum_height": 33,
+                                        "$ore": "textures/items/gold_ingot"
+                                      }
+                                    },
+                                    {
+                                      "gold_best@ore_viz.ore_best_template": {
+                                        "$best_height": -16,
+                                        "$best_position": true,
+                                        "$ore": "textures/items/gold_ingot"
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "eadaapadawg@common.empty_panel": {
+                                  "size": "$icon_padding_size"
+                                }
+                              },
+                              {
+                                "copper_panel": {
+                                  "type": "panel",
+                                  "size": [
+                                    10,
+                                    10
+                                  ],
+                                  "controls": [
+                                    {
+                                      "copper@ore_viz.ore_avg_template": {
+                                        "$minimum_height": -17,
+                                        "$ignored_height": 48,
+                                        "$maximum_height": 113,
+                                        "$ore": "textures/items/copper_ingot"
+                                      }
+                                    },
+                                    {
+                                      "copper_best@ore_viz.ore_best_template": {
+                                        "$best_height": 48,
+                                        "$best_position": true,
+                                        "$ore": "textures/items/copper_ingot"
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "ehadaapaidawg@common.empty_panel": {
+                                  "size": "$icon_padding_size"
+                                }
+                              },
+                              {
+                                "diamond_panel": {
+                                  "type": "panel",
+                                  "size": [
+                                    10,
+                                    10
+                                  ],
+                                  "controls": [
+                                    {
+                                      "diamond@ore_viz.ore_avg_template": {
+                                        "$minimum_height": -65,
+                                        "$ignored_height": -56,
+                                        "$maximum_height": 16,
+                                        "$ore": "textures/items/diamond"
+                                      }
+                                    },
+                                    {
+                                      "diamond_best@ore_viz.ore_best_template": {
+                                        "$best_height": -56,
+                                        "$best_position": true,
+                                        "$ore": "textures/items/diamond"
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "ehadaapainidawg@common.empty_panel": {
+                                  "size": "$icon_padding_size"
+                                }
+                              },
+                              {
+                                "redstone_panel": {
+                                  "type": "panel",
+                                  "size": [
+                                    10,
+                                    10
+                                  ],
+                                  "controls": [
+                                    {
+                                      "redstone@ore_viz.ore_avg_template": {
+                                        "$minimum_height": -65,
+                                        "$ignored_height": -56,
+                                        "$maximum_height": 17,
+                                        "$ore": "textures/items/redstone_dust"
+                                      }
+                                    },
+                                    {
+                                      "redstone_best@ore_viz.ore_best_template": {
+                                        "$best_height": -56,
+                                        "$best_position": true,
+                                        "$ore": "textures/items/redstone_dust"
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "ehadaapainidawgbr@common.empty_panel": {
+                                  "size": "$icon_padding_size"
+                                }
+                              },
+                              {
+                                "lapis_panel": {
+                                  "type": "panel",
+                                  "size": [
+                                    10,
+                                    10
+                                  ],
+                                  "controls": [
+                                    {
+                                      "lapis@ore_viz.ore_avg_template": {
+                                        "$minimum_height": -65,
+                                        "$ignored_height": 0,
+                                        "$maximum_height": 65,
+                                        "$ore": "textures/items/dye_powder_blue"
+                                      }
+                                    },
+                                    {
+                                      "lapis_best@ore_viz.ore_best_template": {
+                                        "$best_height": 0,
+                                        "$best_position": true,
+                                        "$ore": "textures/items/dye_powder_blue"
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "ehadaapainidawgbruh@common.empty_panel": {
+                                  "size": "$icon_padding_size"
+                                }
+                              },
+                              {
+                                "emerald_panel": {
+                                  "type": "panel",
+                                  "size": [
+                                    10,
+                                    10
+                                  ],
+                                  "controls": [
+                                    {
+                                      "emerald@ore_viz.ore_avg_template": {
+                                        "$minimum_height": -15,
+                                        "$ignored_height": 232,
+                                        "$maximum_height": 257,
+                                        "$ore": "textures/items/emerald"
+                                      }
+                                    },
+                                    {
+                                      "emerald_best@ore_viz.ore_best_template": {
+                                        "$best_height": 232,
+                                        "$best_position": true,
+                                        "$ore": "textures/items/emerald"
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ],
+                            "orientation": "vertical"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "ks": {
+                      "type": "panel",
+                      "size": [
+                        1,
+                        1
+                      ]
+                    }
+                  },
+                  {
+                    "inn": {
+                      "type": "panel",
+                      "size": [
+                        30,
+                        87
+                      ],
+                      "controls": [
+                        {
+                          "us@ore_viz.us": {}
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "orientation": "horizontal"
+              }
+            }
+          ],
+          "anchor_from": "bottom_right",
+          "anchor_to": "bottom_right",
+          "allow_clipping": false,
+          "offset": [
+            0,
+            100.5
+          ]
+        }
+      }
+    ],
+    "clips_children": true,
+    "$padding_size": [
+      2,
+      0
+    ],
+    "$icon_padding_size": [
+      0,
+      1
+    ],
+    "$bar_size": [
+      8.01,
+      "100%"
+    ]
+  },
+  "ore_visualizer_stack_panel": {
+    "type": "stack_panel",
+    "orientation": "horizontal",
+    "controls": [
+      {
+        "iron_panel": {
+          "type": "panel",
+          "controls": [
+            {
+              "iron_upper@ore_chart_template": {
+                "$chart_length_limit": 3,
+                "$min_height_calc": -77,
+                "$max_height_calc": 103,
+                "$best_height": 232,
+                "$min_height": 79,
+                "$max_height": 257,
+                "$chart_texture": "textures/ui/.texture_assets/.ore_visualizer/iron"
+              }
+            },
+            {
+              "iron_lower@ore_chart_template": {
+                "$chart_length_limit": 2,
+                "$min_height_calc": 26,
+                "$max_height_calc": 42,
+                "$best_height": 16,
+                "$min_height": -25,
+                "$max_height": 57,
+                "$chart_texture": "textures/ui/.texture_assets/.ore_visualizer/iron"
+              }
+            },
+            {
+              "iron_static@static_ore_chart_template": {
+                "$min_height": -65,
+                "$max_height": 73,
+                "$chart_texture": "textures/ui/.texture_assets/.ore_visualizer/iron",
+                "$chart_length": [
+                  8,
+                  10
+                ]
+              }
+            }
+          ],
+          "size": "$bar_size"
+        }
+      },
+      {
+        "pawgwtd@t.p": {
+          "size": "$padding_size"
+        }
+      },
+      {
+        "coal_panel": {
+          "type": "panel",
+          "controls": [
+            {
+              "coal@ore_chart_template": {
+                "$chart_length_limit": 3,
+                "$min_height_calc": 3,
+                "$max_height_calc": 66,
+                "$best_height": 96,
+                "$min_height": -1,
+                "$max_height": 192,
+                "$chart_texture": "textures/ui/.texture_assets/.ore_visualizer/coal"
+              }
+            },
+            {
+              "coal_static@static_ore_chart_template": {
+                "$min_height": 135,
+                "$max_height": 257,
+                "$chart_texture": "textures/ui/.texture_assets/.ore_visualizer/coal",
+                "$chart_length": [
+                  8,
+                  26
+                ]
+              }
+            }
+          ],
+          "size": "$bar_size"
+        }
+      },
+      {
+        "pawgjjwwtd@t.p": {
+          "size": "$padding_size"
+        }
+      },
+      {
+        "gold_panel": {
+          "type": "panel",
+          "controls": [
+            {
+              "gold@ore_chart_template": {
+                "$chart_length_limit": 3,
+                "$min_height_calc": 67,
+                "$max_height_calc": 34,
+                "$best_height": -16,
+                "$min_height": -65,
+                "$max_height": 32,
+                "$chart_texture": "textures/ui/.texture_assets/.ore_visualizer/gold"
+              }
+            },
+            {
+              "gold_static@static_ore_chart_template": {
+                "$min_height": -65,
+                "$max_height": -47,
+                "$chart_texture": "textures/ui/.texture_assets/.ore_visualizer/gold",
+                "$chart_length": [
+                  8,
+                  8
+                ]
+              }
+            },
+            {
+              "gold_static_badlands@static_ore_chart_template": {
+                "$min_height": 32,
+                "$max_height": 257,
+                "$chart_texture": "textures/ui/.texture_assets/.ore_visualizer/gold",
+                "$chart_length": [
+                  8,
+                  21
+                ],
+                "alpha": 0.5
+              }
+            }
+          ],
+          "size": "$bar_size"
+        }
+      },
+      {
+        "paaaad@t.p": {
+          "size": "$padding_size"
+        }
+      },
+      {
+        "copper@ore_chart_template": {
+          "$chart_length_limit": 3,
+          "$min_height_calc": 18,
+          "$max_height_calc": 44,
+          "$best_height": 48,
+          "$min_height": -17,
+          "$max_height": 113,
+          "$chart_texture": "textures/ui/.texture_assets/.ore_visualizer/copper"
+        }
+      },
+      {
+        "pad@t.p": {
+          "size": "$padding_size"
+        }
+      },
+      {
+        "diamond@ore_single_chart_template": {
+          "$chart_length_limit": 6,
+          "$min_height_calc": 166,
+          "$max_height_calc": 34,
+          "$best_height": -64,
+          "$min_height": -65,
+          "$max_height": 16,
+          "$chart_texture": "textures/ui/.texture_assets/.ore_visualizer/diamond"
+        }
+      },
+      {
+        "paadadasd@t.p": {
+          "size": "$padding_size"
+        }
+      },
+      {
+        "redstone_panel@ore_chart_template": {
+          "type": "panel",
+          "controls": [
+            {
+              "redstone@ore_single_chart_template": {
+                "$chart_length_limit": 4,
+                "$min_height_calc": 132,
+                "$max_height_calc": 34,
+                "$best_height": -64,
+                "$min_height": -65,
+                "$max_height": -31,
+                "$chart_texture": "textures/ui/.texture_assets/.ore_visualizer/redstone"
+              }
+            },
+            {
+              "redstone_static@static_ore_chart_template": {
+                "$min_height": -65,
+                "$max_height": 17,
+                "$chart_texture": "textures/ui/.texture_assets/.ore_visualizer/redstone",
+                "$chart_length": [
+                  8,
+                  14
+                ]
+              }
+            }
+          ],
+          "size": "$bar_size"
+        }
+      },
+      {
+        "pajwjwd@t.p": {
+          "size": "$padding_size"
+        }
+      },
+      {
+        "lapis_panel": {
+          "type": "panel",
+          "controls": [
+            {
+              "lapis@ore_chart_template": {
+                "$chart_length_limit": 3,
+                "$min_height_calc": 35,
+                "$max_height_calc": 23,
+                "$best_height": 0,
+                "$min_height": -33,
+                "$max_height": 33,
+                "$chart_texture": "textures/ui/.texture_assets/.ore_visualizer/lapis"
+              }
+            },
+            {
+              "lapis_static@static_ore_chart_template": {
+                "$min_height": -65,
+                "$max_height": 65,
+                "$chart_texture": "textures/ui/.texture_assets/.ore_visualizer/lapis",
+                "$chart_length": [
+                  8,
+                  6
+                ]
+              }
+            }
+          ],
+          "size": "$bar_size"
+        }
+      },
+      {
+        "pad1@t.p": {
+          "size": "$padding_size"
+        }
+      },
+      {
+        "emerald@ore_chart_template": {
+          "$chart_length_limit": 15,
+          "$min_height_calc": 31,
+          "$max_height_calc": 35,
+          "$best_height": 232,
+          "$min_height": -15,
+          "$max_height": 257,
+          "$chart_texture": "textures/ui/.texture_assets/.ore_visualizer/emerald"
+        }
+      }
+    ]
+  },
+  "ore_chart_template": {
+    "type": "panel",
+    "controls": [
+      {
+        "i": {
+          "type": "stack_panel",
+          "size": [
+            "100%",
+            1.01
+          ],
+          "controls": [
+            {
+              "bindsp": {
+                "type": "stack_panel",
+                "size": [
+                  "100%",
+                  1.01
+                ],
+                "bindings": [
+                  {
+                    "binding_type": "view",
+                    "source_control_name": "player_pos",
+                    "source_property_name": "(#y_coord > $min_height)",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "controls": [
+                  {
+                    "bind": {
+                      "type": "image",
+                      "texture": "$chart_texture",
+                      "size": [
+                        "100%",
+                        0
+                      ],
+                      "use_anchored_offset": true,
+                      "bindings": [
+                        {
+                          "binding_type": "view",
+                          "source_control_name": "player_pos",
+                          "source_property_name": "((#y_coord + $min_height_calc) / $chart_length_limit)",
+                          "target_property_name": "#size_binding_y"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_control_name": "player_pos",
+                          "source_property_name": "(not (#y_coord > $best_height))",
+                          "target_property_name": "#visible"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "player_pos",
+              "source_property_name": "(not (#y_coord > 256))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle"
+        }
+      },
+      {
+        "yo": {
+          "type": "stack_panel",
+          "size": [
+            "100%",
+            1.01
+          ],
+          "controls": [
+            {
+              "bindwsp": {
+                "type": "stack_panel",
+                "size": [
+                  "100%",
+                  1.01
+                ],
+                "bindings": [
+                  {
+                    "binding_type": "view",
+                    "source_control_name": "player_pos",
+                    "source_property_name": "(not (#y_coord > $max_height))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "controls": [
+                  {
+                    "bindw": {
+                      "type": "image",
+                      "texture": "$chart_texture",
+                      "size": [
+                        "100%",
+                        0
+                      ],
+                      "use_anchored_offset": true,
+                      "bindings": [
+                        {
+                          "binding_type": "view",
+                          "source_control_name": "player_pos",
+                          "source_property_name": "(((#y_coord + $min_height_calc) / $chart_length_limit)",
+                          "target_property_name": "#au"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "('-' + #au)",
+                          "target_property_name": "#auu"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "(#auu + $max_height_calc)",
+                          "target_property_name": "#size_binding_y"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_control_name": "player_pos",
+                          "source_property_name": "(#y_coord > $best_height)",
+                          "target_property_name": "#visible"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "player_pos",
+              "source_property_name": "(not (#y_coord > 256)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle"
+        }
+      }
+    ],
+    "size": "$bar_size"
+  },
+  "ore_single_chart_template": {
+    "type": "panel",
+    "controls": [
+      {
+        "yo": {
+          "type": "stack_panel",
+          "size": [
+            "100%",
+            1.01
+          ],
+          "controls": [
+            {
+              "bindwsp": {
+                "type": "stack_panel",
+                "size": [
+                  "100%",
+                  1.01
+                ],
+                "bindings": [
+                  {
+                    "binding_type": "view",
+                    "source_control_name": "player_pos",
+                    "source_property_name": "(not (#y_coord > $max_height))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "controls": [
+                  {
+                    "bindw": {
+                      "type": "image",
+                      "texture": "$chart_texture",
+                      "size": [
+                        "100%",
+                        0
+                      ],
+                      "use_anchored_offset": true,
+                      "bindings": [
+                        {
+                          "binding_type": "view",
+                          "source_control_name": "player_pos",
+                          "source_property_name": "(((#y_coord + $min_height_calc) / $chart_length_limit)",
+                          "target_property_name": "#au"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "('-' + #au)",
+                          "target_property_name": "#auu"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "(#auu + $max_height_calc)",
+                          "target_property_name": "#size_binding_y"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_control_name": "player_pos",
+                          "source_property_name": "(#y_coord > $best_height)",
+                          "target_property_name": "#visible"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "player_pos",
+              "source_property_name": "(not (#y_coord > 256)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle"
+        }
+      }
+    ],
+    "size": "$bar_size"
+  },
+  "static_ore_chart_template": {
+    "type": "image",
+    "size": "$chart_length",
+    "texture": "$chart_texture",
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "player_pos",
+        "source_property_name": "((#y_coord > $min_height) and (#y_coord < $max_height))",
+        "target_property_name": "#visible"
+      }
+    ],
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle"
+  },
+  "ore_best_template": {
+    "type": "panel",
+    "controls": [
+      {
+        "best_hl": {
+          "type": "panel",
+          "controls": [
+            {
+              "up": {
+                "type": "image",
+                "texture": "$ore",
+                "color": [
+                  1000000.0,
+                  1000000.0,
+                  0.0
+                ],
+                "offset": [
+                  0,
+                  -1
+                ],
+                "size": [
+                  10,
+                  10
+                ]
+              }
+            },
+            {
+              "right": {
+                "type": "image",
+                "texture": "$ore",
+                "color": [
+                  1000000.0,
+                  1000000.0,
+                  0.0
+                ],
+                "offset": [
+                  1,
+                  0
+                ],
+                "size": [
+                  10,
+                  10
+                ]
+              }
+            },
+            {
+              "down": {
+                "type": "image",
+                "texture": "$ore",
+                "color": [
+                  1000000.0,
+                  1000000.0,
+                  0.0
+                ],
+                "offset": [
+                  0,
+                  1
+                ],
+                "size": [
+                  10,
+                  10
+                ]
+              }
+            },
+            {
+              "left": {
+                "type": "image",
+                "texture": "$ore",
+                "color": [
+                  1000000.0,
+                  1000000.0,
+                  0.0
+                ],
+                "offset": [
+                  -1,
+                  0
+                ],
+                "size": [
+                  10,
+                  10
+                ]
+              }
+            }
+          ],
+          "size": [
+            10,
+            10
+          ]
+        }
+      },
+      {
+        "best": {
+          "type": "image",
+          "texture": "$ore",
+          "size": [
+            10,
+            10
+          ]
+        }
+      }
+    ],
+    "size": [
+      10,
+      10
+    ],
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "player_pos",
+        "source_property_name": "(#y_coord = $best_height)",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+  "ore_best_static_template": {
+    "type": "panel",
+    "controls": [
+      {
+        "best_hl": {
+          "type": "panel",
+          "controls": [
+            {
+              "up": {
+                "type": "image",
+                "texture": "$ore",
+                "color": [
+                  1000000.0,
+                  1000000.0,
+                  0.0
+                ],
+                "offset": [
+                  0,
+                  -1
+                ],
+                "size": [
+                  10,
+                  10
+                ]
+              }
+            },
+            {
+              "right": {
+                "type": "image",
+                "texture": "$ore",
+                "color": [
+                  1000000.0,
+                  1000000.0,
+                  0.0
+                ],
+                "offset": [
+                  1,
+                  0
+                ],
+                "size": [
+                  10,
+                  10
+                ]
+              }
+            },
+            {
+              "down": {
+                "type": "image",
+                "texture": "$ore",
+                "color": [
+                  1000000.0,
+                  1000000.0,
+                  0.0
+                ],
+                "offset": [
+                  0,
+                  1
+                ],
+                "size": [
+                  10,
+                  10
+                ]
+              }
+            },
+            {
+              "left": {
+                "type": "image",
+                "texture": "$ore",
+                "color": [
+                  1000000.0,
+                  1000000.0,
+                  0.0
+                ],
+                "offset": [
+                  -1,
+                  0
+                ],
+                "size": [
+                  10,
+                  10
+                ]
+              }
+            }
+          ],
+          "size": [
+            10,
+            10
+          ]
+        }
+      },
+      {
+        "best": {
+          "type": "image",
+          "texture": "$ore",
+          "size": [
+            10,
+            10
+          ]
+        }
+      }
+    ],
+    "size": [
+      10,
+      10
+    ],
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "player_pos",
+        "source_property_name": "((#y_coord > $minimum_height) and (#y_coord < $maximum_height))",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+  "ore_avg_template": {
+    "type": "image",
+    "texture": "$ore",
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "player_pos",
+        "source_property_name": "((#y_coord > $minimum_height) and (#y_coord < $maximum_height) and (not (#y_coord = $ignored_height)))",
+        "target_property_name": "#visible"
+      }
+    ],
+    "size": [
+      10,
+      10
+    ]
+  },
+  "text_template": {
+    "type": "stack_panel",
+    "size": [
+      20,
+      10
+    ],
+    "controls": [
+      {
+        "text_calc": {
+          "type": "label",
+          "text": "#text",
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "player_pos",
+              "source_property_name": "#y_coord",
+              "target_property_name": "#a"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#a - $best_height)",
+              "target_property_name": "#b"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "('§r' + #b)",
+              "target_property_name": "#text"
+            }
+          ],
+          "layer": 999,
+          "$best_height|default": 0
+        }
+      },
+      {
+        "pds": {
+          "type": "panel",
+          "size": [
+            "fill",
+            10
+          ]
+        }
+      },
+      {
+        "symbol": {
+          "type": "panel",
+          "size": [
+            5,
+            10
+          ],
+          "controls": [
+            {
+              "up": {
+                "type": "image",
+                "texture": "textures/ui/.texture_assets/.ore_visualizer/toup",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "bindings": [
+                  {
+                    "binding_type": "view",
+                    "source_control_name": "player_pos",
+                    "source_property_name": "#y_coord",
+                    "target_property_name": "#ava"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(#ava < $best_height)",
+                    "target_property_name": "#visible"
+                  }
+                ]
+              }
+            },
+            {
+              "down": {
+                "type": "image",
+                "texture": "textures/ui/.texture_assets/.ore_visualizer/todown",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "bindings": [
+                  {
+                    "binding_type": "view",
+                    "source_control_name": "player_pos",
+                    "source_property_name": "#y_coord",
+                    "target_property_name": "#ava"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(#ava > $best_height)",
+                    "target_property_name": "#visible"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "player_pos",
+        "source_property_name": "#y_coord",
+        "target_property_name": "#av"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "((#av > $minimum_visible_height) and (#av < $maximum_visible_height))",
+        "target_property_name": "#visible"
+      }
+    ],
+    "$minimum_visible_height|default": "$minimum_height",
+    "$maximum_visible_height|default": "$maximum_height",
+    "orientation": "horizontal"
+  },
+  "us": {
+    "type": "stack_panel",
+    "controls": [
+      {
+        "iron_panel": {
+          "type": "panel",
+          "size": [
+            30,
+            10
+          ],
+          "controls": [
+            {
+              "iron2@ore_viz.text_template": {
+                "$minimum_height": 79,
+                "$best_height": 232,
+                "$maximum_height": 257
+              }
+            },
+            {
+              "iron1@ore_viz.text_template": {
+                "$best_height": 16,
+                "$maximum_height": 57,
+                "$maximum_visible_height": 73,
+                "$minimum_height": -25,
+                "$minimum_visible_height": -9
+              }
+            }
+          ]
+        }
+      },
+      {
+        "apdawg@common.empty_panel": {
+          "size": "$icon_padding_size"
+        }
+      },
+      {
+        "coal_panel": {
+          "type": "panel",
+          "size": [
+            30,
+            10
+          ],
+          "controls": [
+            {
+              "coal@ore_viz.text_template": {
+                "$minimum_height": -1,
+                "$best_height": 96,
+                "$maximum_height": 257
+              }
+            }
+          ]
+        }
+      },
+      {
+        "aapadawg@common.empty_panel": {
+          "size": "$icon_padding_size"
+        }
+      },
+      {
+        "gold_panel": {
+          "type": "panel",
+          "size": [
+            30,
+            10
+          ],
+          "controls": [
+            {
+              "gold@ore_viz.text_template": {
+                "$minimum_height": -65,
+                "$best_height": -16,
+                "$maximum_height": 33
+              }
+            }
+          ]
+        }
+      },
+      {
+        "eadaapadawg@common.empty_panel": {
+          "size": "$icon_padding_size"
+        }
+      },
+      {
+        "copper_panel": {
+          "type": "panel",
+          "size": [
+            30,
+            10
+          ],
+          "controls": [
+            {
+              "copper@ore_viz.text_template": {
+                "$minimum_height": -17,
+                "$best_height": 48,
+                "$maximum_height": 113
+              }
+            }
+          ]
+        }
+      },
+      {
+        "ehadaapaidawg@common.empty_panel": {
+          "size": "$icon_padding_size"
+        }
+      },
+      {
+        "diamond_panel": {
+          "type": "panel",
+          "size": [
+            30,
+            10
+          ],
+          "controls": [
+            {
+              "diamond@ore_viz.text_template": {
+                "$minimum_height": -65,
+                "$best_height": -56,
+                "$maximum_height": 16
+              }
+            }
+          ]
+        }
+      },
+      {
+        "ehadaapainidawg@common.empty_panel": {
+          "size": "$icon_padding_size"
+        }
+      },
+      {
+        "redstone_panel": {
+          "type": "panel",
+          "size": [
+            30,
+            10
+          ],
+          "controls": [
+            {
+              "redstone@ore_viz.text_template": {
+                "$minimum_height": -65,
+                "$best_height": -56,
+                "$maximum_height": 17
+              }
+            }
+          ]
+        }
+      },
+      {
+        "ehadaapainidawgbr@common.empty_panel": {
+          "size": "$icon_padding_size"
+        }
+      },
+      {
+        "lapis_panel": {
+          "type": "panel",
+          "size": [
+            30,
+            10
+          ],
+          "controls": [
+            {
+              "lapis@ore_viz.text_template": {
+                "$minimum_height": -65,
+                "$ignored_height": 0,
+                "$maximum_height": 65
+              }
+            }
+          ]
+        }
+      },
+      {
+        "ehadaapainidawgbruh@common.empty_panel": {
+          "size": "$icon_padding_size"
+        }
+      },
+      {
+        "emerald_panel": {
+          "type": "panel",
+          "size": [
+            30,
+            10
+          ],
+          "controls": [
+            {
+              "emerald@ore_viz.text_template": {
+                "$minimum_height": -15,
+                "$best_height": 232,
+                "$maximum_height": 257
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "orientation": "vertical"
+  }
+}

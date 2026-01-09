@@ -1,0 +1,693 @@
+// VERSION: 2.11.10550.1 (v1.21.113)
+{
+  "$rainbowpieui_ci": false,
+  "$rainbowpieui_commit_id": "local~hash",
+  "$rainbowpieui_branch_type": "release",
+  "$rainbowpieui_branch_name": "local~branch",
+  "$rainbowpieui_branch_display_name": "Release",
+
+  "$rainbowpieui_engine_version": "211000",
+  "$rainbowpieui_patch_version": "10550",
+  "$rainbowpieui_hotfix_version": "1",
+  "$rainbowpieui_engine_version_name": "2.11",
+  "$rainbowpieui_full_version_name": "2.11.10550.master",
+  "$rainbowpieui_codename": "cookiecat",
+  "$rainbowpieui_watermark": true,
+  "$rainbowpieui_bool": true,
+
+  "$rainbowpieui_version_minecraft_subpacks": "v1.21.11x",
+  "$rainbowpieui_version_minecraft_target": "v1.21.113",
+  "$rainbowpieui_version_minecraft_bigver": "v1.21",
+  "$rainbowpieui_version_minecraft_max": "v1.21.119",
+  "$rainbowpieui_version_minecraft_min": "v1.21.110",
+
+  "$mintui_bool": true,
+  "$mintui_base_name": "MintUI",
+  "$mintui_base_branch": "cookiecat",
+  "$mintui_base_major_version": "3",
+  "$mintui_base_minor_version": "2",
+  "$mintui_base_version": "3172",
+  "$mintui_pack_name": "Rainbow Pie UI",
+  "$mintui_pack_description": "Minecraft UI Pack\n§ehttps://mintraspberry.cool/rainbowpieui",
+  "$mintui_pack_uuid": "82d610e8-0968-4c0a-a47e-38e6663ee6ff",
+  "$mintui_pack_version": "2.11.10550",
+
+  // String
+  "$rainbowpie_ui_string_about_description": "This UI made by Mintraspberry Cool with VSCode.\nOpen source so that everyone can use it freely.\nGithub: §ehttps://github.com/MintCoolMC/MCBE_RainbowPieUI2§r\nIf you want to support me, check out the link below.\n§ehttps://mintraspberry.cool/donate§r",
+
+  // Alert
+  "$rainbowpie_ui_alert_enabled": false,
+  "$rainbowpie_ui_alert_title": "",
+  "$rainbowpie_ui_alert_text": "",
+
+  "$rainbowpie_ui_animation_container_transition_time": 0.25,
+  "$rainbowpie_ui_animation_container_transition_effect_exit": "out_quart",
+  "$rainbowpie_ui_animation_container_transition_effect_entrance": "out_quart",
+  "$rainbowpie_ui_animation_container_v2_transition_time": 0.25,
+  "$rainbowpie_ui_animation_container_v2_transition_effect_exit": "out_quart",
+  "$rainbowpie_ui_animation_container_v2_transition_effect_entrance": "out_quart",
+  "$rainbowpie_ui_animation_transition_time": 0.25,
+  "$rainbowpie_ui_animation_header_transition_effect_exit": "out_quart",
+  "$rainbowpie_ui_animation_header_transition_effect_entrance": "out_quart",
+  "$rainbowpie_ui_animation_transition_effect_exit": "out_quart",
+  "$rainbowpie_ui_animation_transition_effect_entrance": "out_quart",
+  "$rainbowpie_ui_animation_chat_transition_time": 0.25,
+
+  // Flags
+  "$rainbowpie_ui_flag_resourcepack_identifier": "", // 兼容其他资源包时的标记
+  "$rainbowpie_ui_flag_resourcepack_displayname": "", // 兼容其他资源包时的显示名称
+  "$rainbowpie_ui_flag_server_identifier": "", // 兼容服务器时的标记
+  "$rainbowpie_ui_flag_server_displayname": "", // 兼容服务器时的显示名称
+  "$rainbowpie_ui_flag_notification_features_disabled": false,
+  "$rainbowpie_ui_flag_notification_features_disabled_reason": "", // resourcepack; server
+  "$rainbowpie_ui_flag_server_infomation_enabled": false,
+  "$rainbowpie_ui_flag_server_infomation_logo_name": "",
+  "$rainbowpie_ui_flag_server_infomation_server_name": "",
+  "$rainbowpie_ui_flag_server_infomation_link_website": "",
+  "$rainbowpie_ui_flag_server_infomation_link_support": "",
+  "$rainbowpie_ui_flag_server_infomation_description": "",
+  "$rainbowpie_ui_flag_custom_server_icon": false,
+  "$rainbowpie_ui_flag_custom_server_icon_name": "",
+  "$rainbowpie_ui_flag_bg_mask_ingame": true, // 在游戏内是否显示mask
+  "$rainbowpie_ui_flag_bg_mask": true, // 在游戏外是否显示mask
+  "$rainbowpie_ui_flag_overlay_screen": "toast_screen.toast_screen_content,debug_screen.content_panel,hud.hud_content,", // 覆盖界面
+  "$rainbowpie_ui_flag_overlay_screen_alias": "debug_screen,toast_screen,hud,", // 覆盖界面
+  "$rainbowpie_ui_flag_watermark_ignore": "release,prerelease",
+  "$rainbowpie_ui_flag_watermark_awalys": "dev",
+  "$rainbowpie_ui_flag_settings_account_panel": true,
+  "$rainbowpie_ui_flag_settings_quick_perspective": false,
+  "$rainbowpie_ui_flag_tablist_selfTag": true,
+  "$rainbowpie_ui_flag_play_bottom_panel": true,
+  "$rainbowpie_ui_flag_about_verison_infomation": true,
+
+  "$rainbowpie_ui_flag_pause_myinfo_disabled": true,
+  "$rainbowpie_ui_flag_pause_tab_scoreboard": false,
+  "$rainbowpie_ui_flag_pause_quit_doubleclick": true,
+
+  "$rainbowpie_ui_flag_hud_hotbar_mode": 1,
+  "$rainbowpie_ui_flag_hud_hidehud_clickspace": true,
+  "$rainbowpie_ui_flag_hud_chat_halfscreen": true, // Chat Panel Half Screen
+  "$rainbowpie_ui_flag_hud_hotbar_rounded": false,
+  "$rainbowpie_ui_flag_hud_expbar_empty_text": "o.0", // When exp is empty, display this text
+
+  "$rainbowpie_ui_flag_icon_maker": false,
+  "$rainbowpie_ui_flag_input_enable_profanity_filter": true,
+  "$rainbowpie_ui_flag_dropdown_default_show_button": true,
+  "$rainbowpie_ui_flag_disconnect_ui_modified": true,
+  "$rainbowpie_ui_flag_inventory_debug": false,
+  "$rainbowpie_ui_flag_persona_debug": false,
+  "$rainbowpie_ui_flag_disable_spatial_pattern_fix": true,
+  "$rainbowpie_ui_flag_inventory_cell_highlight_border": true,
+
+  "$rainbowpie_ui_flag_start_splash_text": true,
+  "$rainbowpie_ui_flag_pause_splash_text": false,
+
+  "$rainbowpie_ui_flag_dialog_ingame_oqaque": false,
+  "$rainbowpie_ui_flag_inventory_oqaque": false,
+
+  "$rainbowpie_ui_flag_chat_use_ui_font": true,
+  "$rainbowpie_ui_flag_server_form_force": false,
+  "$rainbowpie_ui_flag_host_options_advanced": true,
+  "$rainbowpie_ui_flag_chat_message_profanity_filter": true,
+
+  "$rainbowpie_ui_flag_start_dialog_alert": false,
+  "$rainbowpie_ui_flag_start_dialog_alert_title": "",
+  "$rainbowpie_ui_flag_start_dialog_alert_text": "",
+  "$rainbowpie_ui_flag_start_dialog_alert_button": "gui.ok",
+
+  "$rainbowpie_ui_flag_start_design02_gradient": false,
+  "$rainbowpie_ui_flag_start_pixelart": true,
+  "$rainbowpie_ui_flag_start_gathering_panel_ignored": false,
+  "$rainbowpie_ui_flag_start_gathering_denylist": "SoulSteel,", // hide gathering panel for these button texts
+
+  "$rainbowpie_ui_flag_durabilityview_title": true,
+
+  "$rainbowpie_ui_flag_screenbackground_gradient": true,
+  "$rainbowpie_ui_flag_ingamebackground_gradient": true,
+  "$rainbowpie_ui_flag_inventorybackground_gradient": true,
+
+  "$rainbowpie_ui_flag_scoreboard_default_font": false,
+  "$rainbowpie_ui_flag_chatui_default_font": false,
+  "$rainbowpie_ui_flag_hudtitle_default_font": false,
+  "$rainbowpie_ui_flag_huditemname_default_font": false,
+  "$rainbowpie_ui_flag_hudbossname_default_font": false,
+  "$rainbowpie_ui_flag_flying_item_renderer": false, // Use flying_item_renderer on mouse mode
+  "$rainbowpie_ui_flag_sign_edit_preview_enabled": true,
+  "$rainbowpie_ui_flag_hud_durability_warning": true,
+  "$rainbowpie_ui_flag_inventory_compass_postion": 1, // 0:TOP 1:BOTTOM
+  "$rainbowpie_ui_flag_inventory_stack_count_font": "OldSmoothFont",
+  "$rainbowpie_ui_flag_disable_custom_chat_ui": false,
+
+  // Item ID Flags
+  "$rainbowpie_ui_flag_item_clock_id": 419,
+  "$rainbowpie_ui_flag_item_compass_id": 417,
+  "$rainbowpie_ui_flag_item_recovery_compass_id": 682,
+  "$rainbowpie_ui_flag_item_chest": 54,
+  "$rainbowpie_ui_flag_item_hopper": 560,
+  "$rainbowpie_ui_flag_item_dropper": 125,
+  "$rainbowpie_ui_flag_item_dispenser": 23,
+  "$rainbowpie_ui_flag_item_crafter": -313,
+  
+  // Unnamed Flags
+  "$rainbowpie_ui_flag_71042f58": false, // Disable background on selector
+  "$rainbowpie_ui_flag_54edd49d": true, // Resource Packs Tab Mode
+  "$rainbowpie_ui_flag_840d1a5c": true, // Resource Packs Hide More
+  "$rainbowpie_ui_flag_8dcce82d": true, // StartV2 UI
+  "$rainbowpie_ui_flag_6d2ac350": true, // New chat for touch
+  "$rainbowpie_ui_flag_6bb756a3": true, // New dialog style for popup dialog
+  "$rainbowpie_ui_flag_b3c44822": true, // Rainbow Pie UI Chat Settings
+  "$rainbowpie_ui_flag_0ffd0593": false, // HUD Paper doll
+  "$rainbowpie_ui_flag_d9ed3763": true, // New HUD Tab list
+  "$rainbowpie_ui_flag_82f66bc6": false, // Chat Extra Message Panel Animation
+  "$rainbowpie_ui_flag_84d26622": true, // Show All dropdown
+  "$rainbowpie_ui_flag_688c902f": true, // All dropdown using rainbowpie style
+  "$rainbowpie_ui_flag_d39385b8": false, // Dialog style DisconnectUI
+  "$rainbowpie_ui_flag_05aab186": true, // Hide Recommended Skin Packs
+  "$rainbowpie_ui_flag_d28dfac0": true, // Persona Screen Blur Panel
+  "$rainbowpie_ui_flag_ca81cc28": true, // Trade2 Result Item Name Panel
+  "$rainbowpie_ui_flag_e9c6dfdb": true, // Storage management Tab
+  "$rainbowpie_ui_flag_d36e5f2a": false, // InGame dialog background
+  "$rainbowpie_ui_flag_86c54726": true, // Custom HoverText
+  "$rainbowpie_ui_flag_a3a3e4ee": true, // Background Noise
+  "$rainbowpie_ui_flag_1dc354bd": false, // InGame Background Noise
+  "$rainbowpie_ui_flag_3f247b1e": false, // Dialog Title Center
+  "$rainbowpie_ui_flag_3f611894": false, // Inventory Title Center
+  "$rainbowpie_ui_flag_9ce040c1": true, // Inventory Durability Panel
+  "$rainbowpie_ui_flag_84df7492": true, // New UI animation for inventory and containers (InventoryUI)
+  "$rainbowpie_ui_flag_149baa36": true, // Set hud chat max line to 10
+  "$rainbowpie_ui_flag_fbadd01f": false, // StartV2 UI animations
+  "$rainbowpie_ui_flag_be13f8d7": true, // StartV2 UI Get Started Button
+  "$rainbowpie_ui_flag_135972c6": true, // UI Error Check
+  "$rainbowpie_ui_flag_82d2c0e7": true, // Background Information
+  "$rainbowpie_ui_flag_1c167cde": false, // Start V2 Topbar
+  "$rainbowpie_ui_flag_282dd0a5": true, // StartUI Back To Vanilla Button
+  "$rainbowpie_ui_flag_56cd0456": true, // PauseUI Back To Vanilla Button
+  "$rainbowpie_ui_flag_3e35fb2e": true,
+  "$rainbowpie_ui_flag_3520da91": true, // EASTER EGGS
+  "$rainbowpie_ui_flag_9920f05c": true, // Inventory UI Compass Panel
+  "$rainbowpie_ui_flag_2f8a5e27": true, // StartUI Play button more option
+  "$rainbowpie_ui_flag_50d7b9e9": true, // StartUI Servers Button
+  "$rainbowpie_ui_flag_1d6d26cc": true, // StartUI Store Button Art
+  "$rainbowpie_ui_flag_d6bb54d8": true, // InventoryUI Global Item Search
+  "$rainbowpie_ui_flag_c448d476": false, // ProgressUI World loading background blur
+  "$rainbowpie_ui_flag_72873fec": true, // InventoryUI new recipe book ui animaion
+  "$rainbowpie_ui_flag_ef158e0f": true, // InventoryUI vanilla search bar button
+  "$rainbowpie_ui_flag_29bdcf8a": true, // InventoryUI Global Item Fastplace
+  "$rainbowpie_ui_flag_a012c161": true, // Chat Message Edit and Copy (Experimental)
+  "$rainbowpie_ui_flag_ae054b5d": false, // New player joined world (Experimental)
+  "$rainbowpie_ui_flag_99d9851a": true, // Button border glint
+  "$rainbowpie_ui_flag_522748cc": true, // Android style Progress Bar (from ElytraUI)
+  "$rainbowpie_ui_flag_111d8c96": true, // Pause UI Profile Button (Mouse only)
+  "$rainbowpie_ui_flag_31e1a20e": false, // ProgressUI Dimension background disabled; set false by default, Because the game flickers when switching dimensions
+  "$rainbowpie_ui_flag_c48fd864": true, // Disconnect Text Edit
+  "$rainbowpie_ui_flag_b00b6372": true, // PauseUI Skin Button Next Profile Button
+  "$rainbowpie_ui_flag_79f6bcad": true, // Language Selector Flags (WorldTown)
+  "$rainbowpie_ui_flag_317055aa": true, // PauseUI Total Players (Player Count)
+  "$rainbowpie_ui_flag_1597ee9b": true, // Advanced Host Time Tweaker
+  "$rainbowpie_ui_flag_6a8911d5": true, // Features Disabled Notification
+  "$rainbowpie_ui_flag_1fa7dfd7": true, // NEW HUD TabList Header
+  "$rainbowpie_ui_flag_75ad0b10": true, // HUD Boss Health Percentage
+  "$rainbowpie_ui_flag_dc165cd2": true, // Hidden Boss Health Percentage When Percentage is 100.0%
+  "$rainbowpie_ui_flag_73085b33": true, // Crafting Helper
+  "$rainbowpie_ui_flag_5354b722": true, // Only display locator_bar when holding [TAB] key (Keyboard Only)
+  "$rainbowpie_ui_flag_19efcc11": true,
+  "$rainbowpie_ui_flag_988450b0": true, // Independent Time Tweaker
+  "$rainbowpie_ui_flag_fb3b5106": true, // Independent Cmd Helper
+  "$rainbowpie_ui_flag_64fd7c05": true,
+  "$rainbowpie_ui_flag_f733129c": true,
+  "$rainbowpie_ui_flag_a3e3c9d0": true, // Force disable title text background
+  "$rainbowpie_ui_flag_64981341": true, // Color Picker (Type ".color" in your chat but don't send it)
+  "$rainbowpie_ui_flag_3eb56fef": false, // InventoryUI animation quick exit
+  "$rainbowpie_ui_flag_5e1f3f4e": true, // HUD Hotbar Animation
+  
+  // Debug
+  "$rainbowpie_ui_debug": false,
+  "$rainbowpie_ui_debug_screen_animation": false,
+  "$rainbowpie_ui_debug_screen_content": true,
+  "$rainbowpie_ui_debug_errcheck_debug": false,
+  // 仅控制不同的UI显示，不会影响bindings中的判定，留空保持默认
+  "$rainbowpie_ui_debug_ui_device_override": "", // windows;windows_arm;windows_mobile;android;apple_ios;apple_osx;apple_tv;console;console_xboxone;console_ps4
+  "$rainbowpie_ui_debug_ui_input_override": "", // touch;mouse;game_pad
+  "$rainbowpie_ui_debug_ui_new_video_settings": false,
+  "$rainbowpie_ui_debug_ui_debug": false,
+  "$rainbowpie_ui_debug_ui_var_override": false, // 启用后将使用下面的值
+  "$rainbowpie_ui_debug_ui_var_override_file_picking_supported": true,
+  "$rainbowpie_ui_debug_ui_var_override_world_archive_support": true,
+  "$rainbowpie_ui_debug_ui_var_override_is_low_memory_device": false,
+  "$rainbowpie_ui_debug_ui_var_override_pre_release": true,
+  "$rainbowpie_ui_debug_ui_var_override_trial": false,
+  "$rainbowpie_ui_debug_ui_var_override_is_publish": true,
+  "$rainbowpie_ui_debug_ui_var_override_education_edition": false,
+  
+  // Path
+  "$rainbowpie_ui_path_home": "textures/RainbowPieUI",
+  "$rainbowpie_ui_path_theme": "textures/RainbowPieUI/theme",
+  "$rainbowpie_ui_path_overrides": "textures/RainbowPieUI/overrides",
+
+  // Rainbow Pie UI Features
+  "$rainbowpie_ui_feature_markbest": true,
+  "$rainbowpie_ui_feature_background_mask": true,
+  "$rainbowpie_ui_feature_background_blur": true,
+  "$rainbowpie_ui_feature_settings_themedIcon": true,
+  "$rainbowpie_ui_feature_hud_tablist": true,
+  "$rainbowpie_ui_feature_gamepad_connect_tip": false, // 暂时没有做完
+  "$rainbowpie_ui_feature_musicplayer": true,
+  "$rainbowpie_ui_feature_command_chat": true,
+  "$rainbowpie_ui_feature_inventory_durability": true,
+  "$rainbowpie_ui_feature_hud_durability": true,
+
+  // Rainbow Pie UI Internal Modules
+  "$rainbowpie_ui_module_chest_fastpick": true,
+  "$rainbowpie_ui_module_hud_block_counter": false,
+  "$rainbowpie_ui_module_hud_bow_helper": true,
+  "$rainbowpie_ui_module_hud_compass": true,
+  "$rainbowpie_ui_module_hud_selected_item_id": false,
+  "$rainbowpie_ui_module_inventory_actions": true,
+
+  // Rainbow Pie UI ModuleFlags
+  "$rainbowpie_ui_moduleflag_chest_fastpick_redstone_blocks": true,
+  "$rainbowpie_ui_moduleflag_hud_block_counter_blockids": "id1,id2,id3,id4,id5,id35,id-552,id-553,id-554,id-555,id-556,id-557,id-558,id-559,id-560,id-561,id-562,id-563,id-564,id-565,id-566,id236,id-635,id-634,id-642,id-639,id-641,id-628,id-631,id-632,id-640,id-636,id-630,id-638,id-637,id-629,id-633,id-722,id-719,id172,id159,id-731,id-730,id-738,id-735,id-737,id-724,id-727,id-728,id-736,id-732,id-726,id-734,id-733,id-725,id-729,id20,id241,id-680,id-679,id-687,id-684,id-686,id-673,id-676,id-677,id-685,id-681,id-675,id-683,id-682,id-674,id-678,",
+  "$rainbowpie_ui_moduleflag_hud_bow_helper_bowids": "id324,id608,",
+  "$rainbowpie_ui_moduleflag_hud_bow_helper_arrowids": "id325,",
+  "$rainbowpie_ui_moduleflag_inventory_actions_delete_item_enabled": true,
+  "$rainbowpie_ui_moduleflag_inventory_actions_delete_all_item_enabled": true,
+  "$rainbowpie_ui_moduleflag_inventory_actions_drop_item_enabled": true,
+  "$rainbowpie_ui_moduleflag_inventory_actions_drop_all_item_enabled": true,
+  "$rainbowpie_ui_moduleflag_inventory_actions_quick_craft_enabled": true,
+  "$rainbowpie_ui_moduleflag_inventory_actions_armor_switch_enabled": false,
+  "$rainbowpie_ui_moduleflag_inventory_actions_armor_ids_helmet": "id360,id364,id368,id376,id372,id646,",
+  "$rainbowpie_ui_moduleflag_inventory_actions_armor_ids_chestplate": "id361,id365,id369,id377,id373,id647,",
+  "$rainbowpie_ui_moduleflag_inventory_actions_armor_ids_leggings": "id362,id366,id370,id378,id374,id648,",
+  "$rainbowpie_ui_moduleflag_inventory_actions_armor_ids_boots": "id363,id367,id371,id379,id375,id649,",
+  "$rainbowpie_ui_flag_bce3269f": true, // InventoryUI new touch mode drop
+
+  // Theme System //
+  "$rainbowpie_ui_themesystem_version": "1095",
+
+  // Theme Info //
+  "$rainbowpie_ui_theme_icon": "textures/MintUI/pack_icon",
+  "$rainbowpie_ui_theme_name": "rainbowpie.ui.theme.default_name",
+  "$rainbowpie_ui_theme_author": "rainbowpie.ui.theme.default_auther",
+  "$rainbowpie_ui_theme_desc": "rainbowpie.ui.theme.default_description",
+  "$rainbowpie_ui_theme_description": "rainbowpie.ui.theme.default_description",
+  "$rainbowpie_ui_theme_background_name": "Mushisland",
+  "$rainbowpie_ui_theme_background_description": "Minecraft Java v1.21.4\nBliss Shader with Distant Horizons\nWorld: Terra Bukkit Plugin\n§eShot by Mintraspberry Cool",
+  "$rainbowpie_ui_theme_version": "1095",
+
+  // Theme Background //
+  "$rainbowpie_ui_theme_background_mask_texture_ingame": "textures/MintUI/background/background_mask",
+  "$rainbowpie_ui_theme_background_mask_texture": "", // 如需使用请添加，默认不使用。default: "textures/MintUI/background/background_mask"
+  "$rainbowpie_ui_theme_background_noise_texture": "textures/MintUI/background/background_noise",
+  "$rainbowpie_ui_theme_background_blur_texture": "textures/MintUI/background/background_blur",
+  "$rainbowpie_ui_theme_background_texture": "textures/MintUI/background/background",
+
+  // Theme Global Variables //
+  "$rainbowpie_ui_theme_global_title_text": "§4R§ca§6i§en§ab§bo§5w §6Pie§r",
+  "$rainbowpie_ui_theme_global_title_text_font": "MinecraftTen",
+  "$rainbowpie_ui_theme_global_title_text_scale": 3.0,
+  "$rainbowpie_ui_theme_global_text_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_global_background_color": [ 0.011, 0.011, 0.011 ],
+  "$rainbowpie_ui_theme_global_background_alpha": 0.3,
+  "$rainbowpie_ui_theme_global_font_name": "SmoothFontLatin",
+  "$rainbowpie_ui_theme_global_font_backup_name": "default",
+
+  // Theme Driven Variables //
+  "$rainbowpie_ui_theme_driven_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_driven_alpha": 0.25,
+
+  // Theme HoverText Variables //
+  "$rainbowpie_ui_theme_hovertext_background_color": [ 0.011, 0.011, 0.011 ],
+  "$rainbowpie_ui_theme_hovertext_background_alpha": 0.8,
+  "$rainbowpie_ui_theme_hovertext_text_color": [ 1.0, 1.0, 1.0 ],
+
+  "$rainbowpie_ui_theme_hovertext_bgicon_enabled": false,
+  "$rainbowpie_ui_theme_hovertext_bgicon_texture": "textures/items/apple",
+  "$rainbowpie_ui_theme_hovertext_bgicon_anchor": "bottom_right",
+  "$rainbowpie_ui_theme_hovertext_bgicon_size": [ 14, "100%x" ],
+  "$rainbowpie_ui_theme_hovertext_bgicon_offset": [ -4, 0 ],
+  "$rainbowpie_ui_theme_hovertext_bgicon_alpha": 0.4,
+  "$rainbowpie_ui_theme_hovertext_bgicon_fill": false,
+
+  // Theme HUD Item Name Variables //
+  "$rainbowpie_ui_theme_hud_itemname_background_color": [ 0.011, 0.011, 0.011 ],
+  "$rainbowpie_ui_theme_hud_itemname_background_alpha": 0.5,
+  "$rainbowpie_ui_theme_hud_itemname_text_color": [ 1.0, 1.0, 1.0 ],
+
+  // Theme Toast Variables //
+  "$rainbowpie_ui_theme_toast_background_color": [ 0.011, 0.011, 0.011 ],
+  "$rainbowpie_ui_theme_toast_background_alpha": 0.5,
+  "$rainbowpie_ui_theme_toast_text_color": [ 1.0, 1.0, 1.0 ],
+
+  // Theme Sidebar Variables //
+  "$rainbowpie_ui_theme_sidebar_background_color": [ 0.011, 0.011, 0.011 ],
+  "$rainbowpie_ui_theme_sidebar_background_alpha": 0.2,
+
+  "$rainbowpie_ui_theme_sidebar_oqaque_background_color": [ 0.011, 0.011, 0.011 ],
+  "$rainbowpie_ui_theme_sidebar_oqaque_background_alpha": 0.3,
+
+  "$rainbowpie_ui_theme_sidebar_verbose_background_color": [ 0.011, 0.011, 0.011 ],
+  "$rainbowpie_ui_theme_sidebar_verbose_background_alpha": 0.3,
+  "$rainbowpie_ui_theme_sidebar_verbose_button_text_color": [ 1.0, 1.0, 1.0 ],
+
+  "$rainbowpie_ui_theme_sidebar_verbose_oqaque_background_color": [ 0.12941176470588237, 0.12941176470588237, 0.12941176470588237 ],
+  "$rainbowpie_ui_theme_sidebar_verbose_oqaque_background_alpha": 1,
+  "$rainbowpie_ui_theme_sidebar_verbose_oqaque_button_text_color": [ 1.0, 1.0, 1.0 ],
+
+  // Theme Dialog Variables //
+  "$rainbowpie_ui_theme_dialog_header_color": [ 0.12941176470588237, 0.12941176470588237, 0.12941176470588237 ],
+  "$rainbowpie_ui_theme_dialog_header_alpha": 0.3,
+  "$rainbowpie_ui_theme_dialog_background_color": [ 0.12941176470588237, 0.12941176470588237, 0.12941176470588237 ],
+  "$rainbowpie_ui_theme_dialog_background_alpha": 0.7,
+  "$rainbowpie_ui_theme_dialog_title_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_dialog_content_background_color": [ 0.0, 0.0, 0.0 ],
+  "$rainbowpie_ui_theme_dialog_content_background_alpha": 0.4,
+  "$rainbowpie_ui_theme_dialog_content_color": [ 1.0, 1.0, 1.0 ],
+
+  // Theme Close Button Variables //
+  "$rainbowpie_ui_theme_closebutton_default_background_color": [ 0.011, 0.011, 0.011 ],
+  "$rainbowpie_ui_theme_closebutton_default_background_alpha": 0.0,
+  "$rainbowpie_ui_theme_closebutton_default_color": [ 1.0, 1.0, 1.0 ],
+
+  "$rainbowpie_ui_theme_closebutton_hover_background_color": [ 0.9019607843137256, 0.10196078431372548, 0.10196078431372548 ],
+  "$rainbowpie_ui_theme_closebutton_hover_background_alpha": 0.4,
+  "$rainbowpie_ui_theme_closebutton_hover_color": [ 1.0, 1.0, 1.0 ],
+
+  "$rainbowpie_ui_theme_closebutton_pressed_background_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_closebutton_pressed_background_alpha": 0.4,
+  "$rainbowpie_ui_theme_closebutton_pressed_color": [ 0.9019607843137256, 0.10196078431372548, 0.10196078431372548 ],
+
+  // Theme Topbar Variables //
+  "$rainbowpie_ui_theme_topbar_background_color": [ 0.011, 0.011, 0.011 ],
+  "$rainbowpie_ui_theme_topbar_background_alpha": 0.4,
+  "$rainbowpie_ui_theme_topbar_splitline_color": [ 0.011, 0.011, 0.011 ],
+  "$rainbowpie_ui_theme_topbar_splitline_alpha": 0.0,
+  "$rainbowpie_ui_theme_topbar_text_color": [ 1.0, 1.0, 1.0 ],
+
+  // Theme Background and Text Variables //
+  "$rainbowpie_ui_theme_text_background_color": [ 0.011, 0.011, 0.011 ],
+  "$rainbowpie_ui_theme_text_background_alpha": 0.4,
+  "$rainbowpie_ui_theme_text_text_color": [ 1.0, 1.0, 1.0 ],
+
+  // Theme Background and Title Variables //
+  "$rainbowpie_ui_theme_title_background_color": [ 0.011, 0.011, 0.011 ],
+  "$rainbowpie_ui_theme_title_background_alpha": 0.5,
+  "$rainbowpie_ui_theme_title_text_color": [ 1.0, 1.0, 1.0 ],
+
+  // Theme Text Edit Box Variables //
+  "$rainbowpie_ui_theme_input_default_background_color": [ 0.011, 0.011, 0.011 ],
+  "$rainbowpie_ui_theme_input_default_background_alpha": 0.4,
+  "$rainbowpie_ui_theme_input_default_btbar_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_input_default_btbar_alpha": 0.4,
+
+  "$rainbowpie_ui_theme_input_hover_background_color": [ 0.1725490196078431, 0.1725490196078431, 0.1725490196078431 ],
+  "$rainbowpie_ui_theme_input_hover_background_alpha": 0.4,
+  "$rainbowpie_ui_theme_input_hover_btbar_color": [ 0.4862745098039216, 0.5686274509803922, 0.7607843137254902 ],
+  "$rainbowpie_ui_theme_input_hover_btbar_alpha": 1,
+
+  "$rainbowpie_ui_theme_input_locked_background_color": [ 0.1725490196078431, 0.1725490196078431, 0.1725490196078431 ],
+  "$rainbowpie_ui_theme_input_locked_background_alpha": 0.4,
+  "$rainbowpie_ui_theme_input_locked_btbar_color": [ 0.7, 0.7, 0.7 ],
+  "$rainbowpie_ui_theme_input_locked_btbar_alpha": 0.4,
+
+  "$rainbowpie_ui_theme_input_text_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_input_placeholder_color": [ 0.8510, 0.8510, 0.8510 ],
+
+  // Theme Scrollbar Variables //
+  "$rainbowpie_ui_theme_scrollbar_background_color": [ 0.011, 0.011, 0.011 ],
+  "$rainbowpie_ui_theme_scrollbar_background_alpha": 0.4,
+  "$rainbowpie_ui_theme_scrollbar_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_scrollbar_alpha": 1,
+
+  // Theme Slider Variables //
+  "$rainbowpie_ui_theme_slider_default_background_color": [ 0.011, 0.011, 0.011 ],
+  "$rainbowpie_ui_theme_slider_default_background_alpha": 0.4,
+
+  "$rainbowpie_ui_theme_slider_hover_background_color": [ 0.4862745098039216, 0.5686274509803922, 0.7607843137254902 ],
+  "$rainbowpie_ui_theme_slider_hover_background_alpha": 0.2,
+
+  "$rainbowpie_ui_theme_slider_locked_background_color": [ 0.8, 0.8, 0.8 ],
+  "$rainbowpie_ui_theme_slider_locked_background_alpha": 0.4,
+
+  "$rainbowpie_ui_theme_slider_default_progress_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_slider_default_progress_alpha": 0.7,
+
+  "$rainbowpie_ui_theme_slider_hover_progress_color": [ 0.623529411764706, 0.670588235294118, 0.780392156862745 ],
+  "$rainbowpie_ui_theme_slider_hover_progress_alpha": 0.7,
+
+  "$rainbowpie_ui_theme_slider_locked_progress_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_slider_locked_progress_alpha": 0.7,
+
+
+  "$rainbowpie_ui_theme_slider_default_button_color": [ 0.8470588235294118, 0.8588235294117647, 0.8588235294117647 ],
+  "$rainbowpie_ui_theme_slider_default_button_alpha": 1.0,
+
+  "$rainbowpie_ui_theme_slider_hover_button_color": [ 0.623529411764706, 0.670588235294118, 0.780392156862745 ],
+  "$rainbowpie_ui_theme_slider_hover_button_alpha": 1.0,
+
+  "$rainbowpie_ui_theme_slider_locked_button_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_slider_locked_button_alpha": 0.7,
+
+  "$rainbowpie_ui_theme_slider_text_default_color": [ 0.5, 0.5, 0.5 ],
+  "$rainbowpie_ui_theme_slider_text_hover_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_slider_text_locked_color": [ 0.7, 0.7, 0.7 ],
+
+  "$rainbowpie_ui_theme_slider_step_default_default_color": [ 0.623529411764706, 0.670588235294118, 0.780392156862745 ],
+  "$rainbowpie_ui_theme_slider_step_progress_default_color": [ 0.4, 0.4, 0.4 ],
+  "$rainbowpie_ui_theme_slider_step_default_hover_color": [ 0.3, 0.3, 0.3 ],
+  "$rainbowpie_ui_theme_slider_step_progress_hover_color": [ 0.4862745098039216, 0.5686274509803922, 0.7607843137254902 ],
+
+  // Theme Progress Loading Bar Variables //
+  "$rainbowpie_ui_theme_progress_empty_color": [ 0.141176, 0.396078, 0.129411 ],
+  "$rainbowpie_ui_theme_progress_full_color": [ 0.129411, 0.694117, 0.211764 ],
+  
+  "$rainbowpie_ui_theme_progress_empty_alpha": 0.4,
+  "$rainbowpie_ui_theme_progress_full_alpha": 0.4,
+
+  // Theme Experience Bar Variables //
+  "$rainbowpie_ui_theme_experience_empty_color": [ 0.141176, 0.396078, 0.129411 ],
+  "$rainbowpie_ui_theme_experience_full_color": [ 0.129411, 0.694117, 0.211764 ],
+  
+  "$rainbowpie_ui_theme_experience_empty_alpha": 0.5,
+  "$rainbowpie_ui_theme_experience_full_alpha": 0.6,
+
+  // Theme Button Variables //
+  "$rainbowpie_ui_theme_button_background_default_color": [ 0.011, 0.011, 0.011 ],
+  "$rainbowpie_ui_theme_button_background_hover_color": [ 0.4862745098039216, 0.5686274509803922, 0.7607843137254902 ],
+  "$rainbowpie_ui_theme_button_background_pressed_color": [ 0.4862745098039216, 0.5686274509803922, 0.7607843137254902 ],
+  "$rainbowpie_ui_theme_button_background_locked_color": [ 0.4588235294117647, 0.4588235294117647, 0.4588235294117647 ],
+
+  "$rainbowpie_ui_theme_button_background_default_alpha": 0.5,
+  "$rainbowpie_ui_theme_button_background_hover_alpha": 0.4,
+  "$rainbowpie_ui_theme_button_background_pressed_alpha": 0.3,
+  "$rainbowpie_ui_theme_button_background_locked_alpha": 0.3,
+
+  "$rainbowpie_ui_theme_button_default_offset": [ 0, 0 ],
+  "$rainbowpie_ui_theme_button_hover_offset": [ 0, 0 ],
+  "$rainbowpie_ui_theme_button_pressed_offset": [ 0, 0 ],
+  "$rainbowpie_ui_theme_button_locked_offset": [ 0, 0 ],
+
+  "$rainbowpie_ui_theme_button_text_default_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_button_text_hover_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_button_text_pressed_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_button_text_locked_color": [ 0.7, 0.7, 0.7 ],
+
+  "$rainbowpie_ui_theme_button_border_default_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_button_border_default_alpha": 0.5,
+
+  // Theme Toggle Variables //
+  "$rainbowpie_ui_theme_toggle_background_default_default_color": [ 0.011, 0.011, 0.011 ],
+  "$rainbowpie_ui_theme_toggle_background_locked_default_color": [ 0.4588235294117647, 0.4588235294117647, 0.4588235294117647 ],
+  "$rainbowpie_ui_theme_toggle_background_locked_checked_color": [ 0.4588235294117647, 0.4588235294117647, 0.4588235294117647 ],
+  "$rainbowpie_ui_theme_toggle_background_locked_checked_btbar_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_toggle_background_checked_default_color": [ 0.011, 0.011, 0.011 ],
+  "$rainbowpie_ui_theme_toggle_background_checked_default_btbar_color": [ 0.4862745098039216, 0.5686274509803922, 0.7607843137254902 ],
+  "$rainbowpie_ui_theme_toggle_background_checked_hover_color": [ 0.1725490196078431, 0.1725490196078431, 0.1725490196078431 ],
+  "$rainbowpie_ui_theme_toggle_background_checked_hover_btbar_color": [ 0.4862745098039216, 0.5686274509803922, 0.7607843137254902 ],
+  "$rainbowpie_ui_theme_toggle_background_unchecked_default_color": [ 0.011, 0.011, 0.011 ],
+  "$rainbowpie_ui_theme_toggle_background_unchecked_hover_color": [ 0.1725490196078431, 0.1725490196078431, 0.1725490196078431 ],
+  "$rainbowpie_ui_theme_toggle_background_unchecked_hover_btbar_color": [ 1.0, 1.0, 1.0 ],
+
+  "$rainbowpie_ui_theme_toggle_background_default_default_alpha": 0.5,
+  "$rainbowpie_ui_theme_toggle_background_locked_default_alpha": 0.3,
+  "$rainbowpie_ui_theme_toggle_background_locked_checked_alpha": 0.3,
+  "$rainbowpie_ui_theme_toggle_background_locked_checked_btbar_alpha": 1.0,
+  "$rainbowpie_ui_theme_toggle_background_checked_default_alpha": 0.4,
+  "$rainbowpie_ui_theme_toggle_background_checked_default_btbar_alpha": 1.0,
+  "$rainbowpie_ui_theme_toggle_background_checked_hover_alpha": 0.5,
+  "$rainbowpie_ui_theme_toggle_background_checked_hover_btbar_alpha": 1.0,
+  "$rainbowpie_ui_theme_toggle_background_unchecked_default_alpha": 0.5,
+  "$rainbowpie_ui_theme_toggle_background_unchecked_hover_alpha": 0.5,
+  "$rainbowpie_ui_theme_toggle_background_unchecked_hover_btbar_alpha": 1.0,
+
+  "$rainbowpie_ui_theme_toggle_text_default_default_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_toggle_text_checked_default_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_toggle_text_checked_hover_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_toggle_text_unchecked_hover_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_toggle_text_locked_checked_color": [ 0.7, 0.7, 0.7 ],
+
+  // Theme Inventory Variables //
+  "$rainbowpie_ui_theme_inventory_global_background_color": [ 0.0, 0.0, 0.0 ],
+  "$rainbowpie_ui_theme_inventory_global_background_alpha": 0.2,
+
+  "$rainbowpie_ui_theme_inventory_background_enabled": true,
+  "$rainbowpie_ui_theme_inventory_background_color": [ 0.12941176470588237, 0.12941176470588237, 0.12941176470588237 ],
+  "$rainbowpie_ui_theme_inventory_background_alpha": 0.5,
+  "$rainbowpie_ui_theme_inventory_title_color": [ 1.0, 1.0, 1.0 ],
+
+  "$rainbowpie_ui_theme_inventory_content_background_color": [ 0.0, 0.0, 0.0 ],
+  "$rainbowpie_ui_theme_inventory_content_background_alpha": 0.4,
+
+  "$rainbowpie_ui_theme_inventory_header_color": [ 0.12941176470588237, 0.12941176470588237, 0.12941176470588237 ],
+  "$rainbowpie_ui_theme_inventory_header_alpha": 0.3,
+  "$rainbowpie_ui_theme_inventory_header_title_color": [ 1.0, 1.0, 1.0 ],
+
+  "$rainbowpie_ui_theme_inventory_cell_default_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_inventory_cell_default_alpha": 0.4,
+
+  "$rainbowpie_ui_theme_inventory_cell_red_color": [ 0.8509803921568627, 0.3019607843137255, 0.3019607843137255 ],
+  "$rainbowpie_ui_theme_inventory_cell_red_alpha": 0.4,
+
+  "$rainbowpie_ui_theme_inventory_cell_highlight_color": [ 0.3843137254901961, 0.7098039215686275, 0.192156862745098 ],
+  "$rainbowpie_ui_theme_inventory_cell_highlight_alpha": 0.4,
+
+  "$rainbowpie_ui_theme_inventory_cell_highlight_border_color": [ 1.0, 1.0, 1.0 ],
+  "$rainbowpie_ui_theme_inventory_cell_highlight_border_alpha": 0.5,
+
+  "$rainbowpie_ui_theme_inventory_bgicon_enabled": true,
+  "$rainbowpie_ui_theme_inventory_bgicon_texture_inventory": "",
+  "$rainbowpie_ui_theme_inventory_bgicon_texture_container": "",
+  "$rainbowpie_ui_theme_inventory_bgicon_anchor": "bottom_right",
+  "$rainbowpie_ui_theme_inventory_bgicon_size": [ "42%", "100%x" ], // Please always use % ; Since the X-axis is fixed, it is recommended to use the percentage of the X-axis on the Y-axis
+  "$rainbowpie_ui_theme_inventory_bgicon_offset": [ 0, "-8.503401360544218%y" ], // Please always use % ; Since the X-axis is fixed, it is recommended to use the percentage of the X-axis on the Y-axis
+  "$rainbowpie_ui_theme_inventory_bgicon_alpha": 0.8,
+  "$rainbowpie_ui_theme_inventory_bgicon_fill": false,
+  
+  // Inventory Background Icon Variables //
+
+  // Crafting (Player Inventory)
+  "$rainbowpie_ui_theme_inventory_bgicon_crafting_texture": "",
+  "$rainbowpie_ui_theme_inventory_bgicon_crafting_anchor": "bottom_right",
+  "$rainbowpie_ui_theme_inventory_bgicon_crafting_size": [ "42%", "100%x" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_crafting_offset": [ 0, "-8.503401360544218%y" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_crafting_alpha": 0.8,
+  "$rainbowpie_ui_theme_inventory_bgicon_crafting_fill": false,
+
+  // Crafting (CraftingTable)
+  "$rainbowpie_ui_theme_inventory_bgicon_craftingtable_texture": "",
+  "$rainbowpie_ui_theme_inventory_bgicon_craftingtable_anchor": "bottom_right",
+  "$rainbowpie_ui_theme_inventory_bgicon_craftingtable_size": [ "42%", "100%x" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_craftingtable_offset": [ 0, "-8.503401360544218%y" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_craftingtable_alpha": 0.8,
+  "$rainbowpie_ui_theme_inventory_bgicon_craftingtable_fill": false,
+
+  // Chest (Small)
+  "$rainbowpie_ui_theme_inventory_bgicon_chest_texture": "",
+  "$rainbowpie_ui_theme_inventory_bgicon_chest_anchor": "bottom_right",
+  "$rainbowpie_ui_theme_inventory_bgicon_chest_size": [ "42%", "100%x" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_chest_offset": [ 0, "-8.503401360544218%y" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_chest_alpha": 0.8,
+  "$rainbowpie_ui_theme_inventory_bgicon_chest_fill": false,
+
+  // Chest (Large)
+  "$rainbowpie_ui_theme_inventory_bgicon_chestlarge_texture": "",
+  "$rainbowpie_ui_theme_inventory_bgicon_chestlarge_anchor": "bottom_right",
+  "$rainbowpie_ui_theme_inventory_bgicon_chestlarge_size": [ "42%", "100%x" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_chestlarge_offset": [ 0, "-8.503401360544218%y" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_chestlarge_alpha": 0.8,
+  "$rainbowpie_ui_theme_inventory_bgicon_chestlarge_fill": false,
+
+  // Ender Chest
+  "$rainbowpie_ui_theme_inventory_bgicon_chestender_texture": "",
+  "$rainbowpie_ui_theme_inventory_bgicon_chestender_anchor": "bottom_right",
+  "$rainbowpie_ui_theme_inventory_bgicon_chestender_size": [ "42%", "100%x" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_chestender_offset": [ 0, "-8.503401360544218%y" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_chestender_alpha": 0.8,
+  "$rainbowpie_ui_theme_inventory_bgicon_chestender_fill": false,
+
+  // Shulker Box
+  "$rainbowpie_ui_theme_inventory_bgicon_chestshulkerbox_texture": "",
+  "$rainbowpie_ui_theme_inventory_bgicon_chestshulkerbox_anchor": "bottom_right",
+  "$rainbowpie_ui_theme_inventory_bgicon_chestshulkerbox_size": [ "42%", "100%x" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_chestshulkerbox_offset": [ 0, "-8.503401360544218%y" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_chestshulkerbox_alpha": 0.8,
+  "$rainbowpie_ui_theme_inventory_bgicon_chestshulkerbox_fill": false,
+
+  // Barrel
+  "$rainbowpie_ui_theme_inventory_bgicon_chestbarrel_texture": "",
+  "$rainbowpie_ui_theme_inventory_bgicon_chestbarrel_anchor": "bottom_right",
+  "$rainbowpie_ui_theme_inventory_bgicon_chestbarrel_size": [ "42%", "100%x" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_chestbarrel_offset": [ 0, "-8.503401360544218%y" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_chestbarrel_alpha": 0.8,
+  "$rainbowpie_ui_theme_inventory_bgicon_chestbarrel_fill": false,
+
+  // Furnace
+  "$rainbowpie_ui_theme_inventory_bgicon_furnace_texture": "",
+  "$rainbowpie_ui_theme_inventory_bgicon_furnace_anchor": "bottom_right",
+  "$rainbowpie_ui_theme_inventory_bgicon_furnace_size": [ "42%", "100%x" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_furnace_offset": [ 0, "-8.503401360544218%y" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_furnace_alpha": 0.8,
+  "$rainbowpie_ui_theme_inventory_bgicon_furnace_fill": false,
+
+  // Blast Furnace
+  "$rainbowpie_ui_theme_inventory_bgicon_furnaceblast_texture": "",
+  "$rainbowpie_ui_theme_inventory_bgicon_furnaceblast_anchor": "bottom_right",
+  "$rainbowpie_ui_theme_inventory_bgicon_furnaceblast_size": [ "42%", "100%x" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_furnaceblast_offset": [ 0, "-8.503401360544218%y" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_furnaceblast_alpha": 0.8,
+  "$rainbowpie_ui_theme_inventory_bgicon_furnaceblast_fill": false,
+
+  // Smoker
+  "$rainbowpie_ui_theme_inventory_bgicon_furnacesmoker_texture": "",
+  "$rainbowpie_ui_theme_inventory_bgicon_furnacesmoker_anchor": "bottom_right",
+  "$rainbowpie_ui_theme_inventory_bgicon_furnacesmoker_size": [ "42%", "100%x" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_furnacesmoker_offset": [ 0, "-8.503401360544218%y" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_furnacesmoker_alpha": 0.8,
+  "$rainbowpie_ui_theme_inventory_bgicon_furnacesmoker_fill": false,
+
+  // Brewing Stand
+  "$rainbowpie_ui_theme_inventory_bgicon_brewingstand_texture": "",
+  "$rainbowpie_ui_theme_inventory_bgicon_brewingstand_anchor": "bottom_right",
+  "$rainbowpie_ui_theme_inventory_bgicon_brewingstand_size": [ "42%", "100%x" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_brewingstand_offset": [ 0, "-8.503401360544218%y" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_brewingstand_alpha": 0.8,
+  "$rainbowpie_ui_theme_inventory_bgicon_brewingstand_fill": false,
+
+  // Anvil
+  "$rainbowpie_ui_theme_inventory_bgicon_anvil_texture": "",
+  "$rainbowpie_ui_theme_inventory_bgicon_anvil_anchor": "bottom_right",
+  "$rainbowpie_ui_theme_inventory_bgicon_anvil_size": [ "42%", "100%x" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_anvil_offset": [ 0, "-8.503401360544218%y" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_anvil_alpha": 0.8,
+  "$rainbowpie_ui_theme_inventory_bgicon_anvil_fill": false,
+
+  // Grindstone
+  "$rainbowpie_ui_theme_inventory_bgicon_grindstone_texture": "",
+  "$rainbowpie_ui_theme_inventory_bgicon_grindstone_anchor": "bottom_right",
+  "$rainbowpie_ui_theme_inventory_bgicon_grindstone_size": [ "42%", "100%x" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_grindstone_offset": [ 0, "-8.503401360544218%y" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_grindstone_alpha": 0.8,
+  "$rainbowpie_ui_theme_inventory_bgicon_grindstone_fill": false,
+
+  // Enchanting
+  "$rainbowpie_ui_theme_inventory_bgicon_enchanting_texture": "",
+  "$rainbowpie_ui_theme_inventory_bgicon_enchanting_anchor": "bottom_right",
+  "$rainbowpie_ui_theme_inventory_bgicon_enchanting_size": [ "42%", "100%x" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_enchanting_offset": [ 0, "-8.503401360544218%y" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_enchanting_alpha": 0.8,
+  "$rainbowpie_ui_theme_inventory_bgicon_enchanting_fill": false,
+
+  // Smithing Table 2
+  "$rainbowpie_ui_theme_inventory_bgicon_smithingtable2_texture": "",
+  "$rainbowpie_ui_theme_inventory_bgicon_smithingtable2_anchor": "bottom_right",
+  "$rainbowpie_ui_theme_inventory_bgicon_smithingtable2_size": [ "42%", "100%x" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_smithingtable2_offset": [ 0, "-8.503401360544218%y" ],
+  "$rainbowpie_ui_theme_inventory_bgicon_smithingtable2_alpha": 0.8,
+  "$rainbowpie_ui_theme_inventory_bgicon_smithingtable2_fill": false,
+
+  // Theme End
+
+  // Compatibility
+  // Modify bbui's default mod settings
+  "$rainbowpie_ui_compatibility_var_override_d5e1b7c2": true
+}
+

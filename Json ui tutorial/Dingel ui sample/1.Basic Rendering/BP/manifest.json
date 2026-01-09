@@ -1,0 +1,30 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "JSON UI #1",
+        "description": "JSON UI Intro",
+        "uuid": "2e36634d-c3a9-4796-aa3c-cd3f8cc749f3",
+        "version": [0, 0, 1],
+        "min_engine_version": [1, 20, 0]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "5d3dc1ab-2c41-4843-a3d2-d883f4f2d00b",
+            "version": [1, 0, 0]
+        },
+        {
+            "type": "script",
+            "uuid": "db7397bd-a1a5-4f48-933c-e88d1af1f1fe",
+            "entry": "scripts/main.js",
+            "version": [1, 0, 0]
+        }
+    ],
+    "dependencies": [
+        { "module_name": "@minecraft/server", "version": "1.6.0" },
+        { "module_name": "@minecraft/server-ui", "version": "1.1.0" }
+    ],
+    "metadata": {
+        "url": "https://youtu.be/QhJkCDIZ-NU"
+    }
+}

@@ -1,0 +1,563 @@
+{
+  "namespace": "playerlist",
+  "tab_playerlist": {
+    "type": "panel",
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "size": [
+      122,
+      "100% - 140px"
+    ],
+    "offset": [
+      0,
+      23
+    ],
+    "layer": 50,
+    "controls": [
+      {
+        "player_list_listing": {
+          "type": "panel",
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "controls": [
+            {
+              "player_count": {
+                "type": "image",
+                "anchor_from": "top_middle",
+                "anchor_to": "top_middle",
+                "size": [
+                  "100%",
+                  11
+                ],
+                "clips_children": true,
+                "texture": "textures/ui/White",
+                "color": [
+                  0,
+                  0,
+                  0
+                ],
+                "controls": [
+                  {
+                    "players_grid_count": {
+                      "type": "grid",
+                      "size": [
+                        "100%",
+                        "default"
+                      ],
+                      "grid_item_template": "playerlist.player_count_label",
+                      "grid_dimension_binding": "#players_grid_dimension",
+                      "collection_name": "players_collection",
+                      "anchor_to": "bottom_left",
+                      "anchor_from": "bottom_left",
+                      "bindings": [
+                        {
+                          "binding_name": "#players_grid_dimension",
+                          "binding_condition": "always"
+                        }
+                      ],
+                      "offset": [
+                        0,
+                        1
+                      ]
+                    }
+                  }
+                ],
+                "alpha": 0.8
+              }
+            },
+            {
+              "srclipt": {
+                "type": "input_panel",
+                "controls": [
+                  {
+                    "player_list_scrolling_panel@common.scrolling_panel": {
+                      "size": [
+                        "100%",
+                        "100% - 12px"
+                      ],
+                      "$show_background": false,
+                      "$scrolling_content": "playerlist.player_grid",
+                      "$always_handle_scrolling": true
+                    }
+                  }
+                ],
+                "anchor_from": "bottom_middle",
+                "anchor_to": "bottom_middle",
+                "offset": [
+                  0,
+                  5
+                ],
+                "bindings": [
+                  {
+                    "binding_type": "view",
+                    "source_control_name": "pl_retract",
+                    "source_property_name": "(not #toggle_state)",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "prevent_touch_input": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "rtc@playerlist.rtc": {
+          "layer": 185,
+          "anchor_from": "top_right",
+          "anchor_to": "top_right"
+        }
+      }
+    ],
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "player_list",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+  "rtc@common_buttons.light_content_button": {
+    "size": [
+      10,
+      10
+    ],
+    "controls": [
+      {
+        "rtc@common_toggles.light_ui_toggle": {
+          "$toggle_view_binding_name": "pl_retract",
+          "$default_texture": "textures/ui/Black",
+          "$hover_texture": "textures/ui/Black",
+          "$pressed_texture": "textures/ui/Black",
+          "$pressed_no_hover_texture": "textures/ui/Black"
+        }
+      }
+    ],
+    "$hover_border_visible": false,
+    "$default_border_visible": false,
+    "$button_content": "playerlist.retract_icon",
+    "offset": [
+      -0.5,
+      0.5
+    ]
+  },
+  "player_count_label": {
+    "type": "panel",
+    "size": [
+      "100%",
+      12
+    ],
+    "controls": [
+      {
+        "glyph_inventory": {
+          "type": "image",
+          "offset": [
+            2,
+            0
+          ],
+          "size": [
+            5,
+            5
+          ],
+          "anchor_from": "left_middle",
+          "anchor_to": "left_middle",
+          "texture": "textures/ui/glyph_inventory"
+        }
+      },
+      {
+        "label": {
+          "type": "label",
+          "size": [
+            "100% - 9px",
+            10
+          ],
+          "text": "#text",
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "bindings": [
+            {
+              "binding_type": "collection_details",
+              "binding_collection_name": "players_collection"
+            },
+            {
+              "binding_type": "collection",
+              "binding_collection_name": "players_collection",
+              "binding_name": "#collection_index"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "('§z' + (#collection_index + 1) + '§z' + ' Players')",
+              "target_property_name": "#text"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "player_grid": {
+    "type": "grid",
+    "size": [
+      "100%",
+      "100%c"
+    ],
+    "grid_item_template": "playerlist.player_list_label",
+    "grid_dimension_binding": "#players_grid_dimension",
+    "collection_name": "players_collection",
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "bindings": [
+      {
+        "binding_name": "#players_grid_dimension"
+      }
+    ],
+    "offset": [
+      0,
+      1.5
+    ]
+  },
+  "player_list_label": {
+    "type": "panel",
+    "size": [
+      122,
+      12
+    ],
+    "controls": [
+      {
+        "bga": {
+          "type": "image",
+          "texture": "textures/ui/black_ovr",
+          "alpha": 0.7,
+          "size": [
+            "100%",
+            "100%+2px"
+          ]
+        }
+      },
+      {
+        "player_list": {
+          "type": "stack_panel",
+          "orientation": "horizontal",
+          "controls": [
+            {
+              "padding_1": {
+                "type": "panel",
+                "size": [
+                  2,
+                  0
+                ]
+              }
+            },
+            {
+              "player_avatar": {
+                "type": "image",
+                "texture": "#texture",
+                "size": [
+                  10,
+                  10
+                ],
+                "texture_file_system": "#texture_source",
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "bindings": [
+                  {
+                    "binding_name": "#texture",
+                    "binding_type": "collection",
+                    "binding_collection_name": "players_collection"
+                  },
+                  {
+                    "binding_name": "#texture_source",
+                    "binding_name_override": "#texture_file_system",
+                    "binding_type": "collection",
+                    "binding_collection_name": "players_collection"
+                  },
+                  {
+                    "binding_name": "#gamerpic_visible",
+                    "binding_type": "collection",
+                    "binding_collection_name": "players_collection",
+                    "binding_name_override": "#visible"
+                  }
+                ],
+                "controls": [
+                  {
+                    "avatar_hover_button@common.button": {
+                      "layer": 9,
+                      "$pressed_button_name": "just_hover_no_anything_more_here",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "sound_volume": 0.0,
+                      "default_control": "",
+                      "pressed_control": "",
+                      "controls": [
+                        {
+                          "hover@common.empty_panel": {
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "controls": [
+                              {
+                                "av_bg": {
+                                  "type": "image",
+                                  "allow_clipping": false,
+                                  "texture": "textures/ui/.texture_assets/.hud_images/goldenBorder",
+                                  "size": [
+                                    "100%c+2px",
+                                    "100%c+2px"
+                                  ],
+                                  "anchor_from": "left_middle",
+                                  "anchor_to": "left_middle",
+                                  "offset": [
+                                    "-100%x - 2px",
+                                    0
+                                  ],
+                                  "layer": 25,
+                                  "controls": [
+                                    {
+                                      "hover_image_panel": {
+                                        "type": "panel",
+                                        "size": [
+                                          "100%c",
+                                          "100%c"
+                                        ],
+                                        "controls": [
+                                          {
+                                            "gmpc_hover_image": {
+                                              "type": "image",
+                                              "layer": 2,
+                                              "size": [
+                                                50,
+                                                50
+                                              ],
+                                              "texture": "#texture",
+                                              "texture_file_system": "#texture_source",
+                                              "bindings": [
+                                                {
+                                                  "binding_name": "#texture",
+                                                  "binding_type": "collection",
+                                                  "binding_collection_name": "players_collection"
+                                                },
+                                                {
+                                                  "binding_name": "#texture_source",
+                                                  "binding_name_override": "#texture_file_system",
+                                                  "binding_type": "collection",
+                                                  "binding_collection_name": "players_collection"
+                                                },
+                                                {
+                                                  "binding_name": "#gamerpic_visible",
+                                                  "binding_type": "collection",
+                                                  "binding_collection_name": "players_collection",
+                                                  "binding_name_override": "#visible"
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "white_border@common.white_border_slot": {
+                                  "layer": 2,
+                                  "size": [
+                                    "100% + 3px",
+                                    "100% + 3px"
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "player_avatar_switchonline": {
+                "type": "image",
+                "texture": "textures/ui/lan_icon",
+                "size": [
+                  10,
+                  10
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "bindings": [
+                  {
+                    "binding_name": "(not #gamerpic_visible)",
+                    "binding_type": "collection",
+                    "binding_collection_name": "players_collection",
+                    "binding_name_override": "#visible"
+                  }
+                ]
+              }
+            },
+            {
+              "padding_2": {
+                "type": "panel",
+                "size": [
+                  3,
+                  0
+                ]
+              }
+            },
+            {
+              "player_name": {
+                "type": "label",
+                "text": "#gamertag",
+                "bindings": [
+                  {
+                    "binding_name": "#gamertag",
+                    "binding_type": "collection",
+                    "binding_collection_name": "players_collection"
+                  }
+                ],
+                "controls": [
+                  {
+                    "hover_button@common.button": {
+                      "layer": 9,
+                      "$pressed_button_name": "just_hover_no_anything_more_here",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "sound_volume": 0.0,
+                      "default_control": "",
+                      "pressed_control": "",
+                      "controls": [
+                        {
+                          "hover@common.empty_panel": {
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "controls": [
+                              {
+                                "gamertag_hover_text": {
+                                  "type": "image",
+                                  "allow_clipping": false,
+                                  "alpha": 1.0,
+                                  "texture": "textures/ui/.texture_assets/.hud_images/goldenBorder",
+                                  "size": [
+                                    "100%c+8px",
+                                    "100%c+6px"
+                                  ],
+                                  "anchor_from": "right_middle",
+                                  "anchor_to": "right_middle",
+                                  "offset": [
+                                    "100%x - 6px",
+                                    2
+                                  ],
+                                  "layer": 186,
+                                  "controls": [
+                                    {
+                                      "hover_text_panel": {
+                                        "type": "panel",
+                                        "size": [
+                                          "100%c",
+                                          "100%c"
+                                        ],
+                                        "controls": [
+                                          {
+                                            "gmt_hover_text": {
+                                              "type": "label",
+                                              "layer": 187,
+                                              "color": [
+                                                1.0,
+                                                1.0,
+                                                1.0
+                                              ],
+                                              "shadow": false,
+                                              "text": "#gamertag",
+                                              "bindings": [
+                                                {
+                                                  "binding_collection_name": "players_collection",
+                                                  "binding_name": "#gamertag",
+                                                  "binding_type": "collection"
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "white_border@common.white_border_slot": {
+                                  "layer": 2,
+                                  "size": [
+                                    "100% + 3px",
+                                    "100% + 2px"
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "anchor_from": "left_middle",
+          "anchor_to": "left_middle",
+          "offset": [
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "retract_icon": {
+    "type": "panel",
+    "controls": [
+      {
+        "db_on": {
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "pl_retract",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#visible"
+            }
+          ],
+          "type": "image",
+          "texture": "textures/ui/.texture_assets/.hud_images/rtcic_d",
+          "size": [
+            9,
+            9
+          ]
+        }
+      },
+      {
+        "db_off": {
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "pl_retract",
+              "source_property_name": "(not #toggle_state)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "type": "image",
+          "texture": "textures/ui/.texture_assets/.hud_images/rtcic_u",
+          "size": [
+            9,
+            9
+          ]
+        }
+      }
+    ]
+  }
+}

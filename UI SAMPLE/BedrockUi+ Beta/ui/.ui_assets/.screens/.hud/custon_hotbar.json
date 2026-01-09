@@ -1,0 +1,1850 @@
+{
+  "namespace": "chotbar",
+  "custom_hotbar@t.p": {
+    "$hb_offset|default": [
+      -91,
+      -1.5
+    ],
+    "anchor_from": "bottom_middle",
+    "anchor_to": "bottom_middle",
+    "size": [
+      "100%cm",
+      "100%cm"
+    ],
+    "controls": [
+      {
+        "default@t.hsp": {
+          "size": [
+            "100%cm",
+            "100%cm"
+          ],
+          "controls": [
+            {
+              "hbb0@t.p": {
+                "size": [
+                  22,
+                  22
+                ],
+                "controls": [
+                  {
+                    "hehehhwh0@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_start)",
+                      "offset": [
+                        1,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb1@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb2@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb3@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb4@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb5@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb6@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb7@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb8@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hshsh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_end)",
+                      "offset": [
+                        -1.2,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb_inv@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hehehhwh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_end)",
+                      "offset": [
+                        -3,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ],
+                "ignored": "$is_windows"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "shihb_c",
+              "source_property_name": "(#slider_value = $section)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$section": 0
+        }
+      },
+      {
+        "1@t.hsp": {
+          "size": [
+            "100%cm",
+            "100%cm"
+          ],
+          "controls": [
+            {
+              "hbb0@t.p": {
+                "size": [
+                  22,
+                  22
+                ],
+                "controls": [
+                  {
+                    "hehehhwh0@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_start)",
+                      "offset": [
+                        1,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb1@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb2@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb3@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb4@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb5@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb6@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb7@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb8@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hshsh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_end)",
+                      "offset": [
+                        -1.2,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb_inv@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hehehhwh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_inv)",
+                      "offset": [
+                        -3,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ],
+                "ignored": "$is_windows"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "shihb_c",
+              "source_property_name": "(#slider_value = $section)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$section": 1
+        }
+      },
+      {
+        "2@t.hsp": {
+          "size": [
+            "100%cm",
+            "100%cm"
+          ],
+          "controls": [
+            {
+              "hbb0@t.p": {
+                "size": [
+                  22,
+                  22
+                ],
+                "controls": [
+                  {
+                    "hehehhwh0@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_start)",
+                      "offset": [
+                        1,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb1@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb2@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb3@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb4@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb5@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb6@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb7@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb8@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hshsh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_end)",
+                      "offset": [
+                        -1.2,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb_inv@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hehehhwh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_inv)",
+                      "offset": [
+                        -3,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ],
+                "ignored": "$is_windows"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "shihb_c",
+              "source_property_name": "(#slider_value = $section)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$section": 2
+        }
+      },
+      {
+        "3@t.hsp": {
+          "size": [
+            "100%cm",
+            "100%cm"
+          ],
+          "controls": [
+            {
+              "hbb0@t.p": {
+                "size": [
+                  22,
+                  22
+                ],
+                "controls": [
+                  {
+                    "hehehhwh0@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_start)",
+                      "offset": [
+                        1,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb1@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb2@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb3@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb4@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb5@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb6@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb7@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb8@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hshsh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_end)",
+                      "offset": [
+                        -1.2,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb_inv@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hehehhwh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_inv)",
+                      "offset": [
+                        -3,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ],
+                "ignored": "$is_windows"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "shihb_c",
+              "source_property_name": "(#slider_value = $section)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$section": 3
+        }
+      },
+      {
+        "4@t.hsp": {
+          "size": [
+            "100%cm",
+            "100%cm"
+          ],
+          "controls": [
+            {
+              "hbb0@t.p": {
+                "size": [
+                  22,
+                  22
+                ],
+                "controls": [
+                  {
+                    "hehehhwh0@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_start)",
+                      "offset": [
+                        1,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb1@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb2@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb3@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb4@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb5@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb6@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb7@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb8@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hshsh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_end)",
+                      "offset": [
+                        -1.2,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb_inv@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hehehhwh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_inv)",
+                      "offset": [
+                        -3,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ],
+                "ignored": "$is_windows"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "shihb_c",
+              "source_property_name": "(#slider_value = $section)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$section": 4
+        }
+      },
+      {
+        "5@t.hsp": {
+          "size": [
+            "100%cm",
+            "100%cm"
+          ],
+          "controls": [
+            {
+              "hbb0@t.p": {
+                "size": [
+                  22,
+                  22
+                ],
+                "controls": [
+                  {
+                    "hehehhwh0@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_start)",
+                      "offset": [
+                        1,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb1@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb2@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb3@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb4@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb5@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb6@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb7@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb8@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hshsh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_end)",
+                      "offset": [
+                        -1.2,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb_inv@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hehehhwh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_inv)",
+                      "offset": [
+                        -3,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ],
+                "ignored": "$is_windows"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "shihb_c",
+              "source_property_name": "(#slider_value = $section)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$section": 5
+        }
+      },
+      {
+        "6@t.hsp": {
+          "size": [
+            "100%cm",
+            "100%cm"
+          ],
+          "controls": [
+            {
+              "hbb0@t.p": {
+                "size": [
+                  22,
+                  22
+                ],
+                "controls": [
+                  {
+                    "hehehhwh0@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_start)",
+                      "offset": [
+                        1,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb1@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb2@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb3@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb4@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb5@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb6@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb7@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb8@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hshsh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_end)",
+                      "offset": [
+                        -1.2,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb_inv@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hehehhwh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_inv)",
+                      "offset": [
+                        -3,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ],
+                "ignored": "$is_windows"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "shihb_c",
+              "source_property_name": "(#slider_value = $section)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$section": 6
+        }
+      },
+      {
+        "7@t.hsp": {
+          "size": [
+            "100%cm",
+            "100%cm"
+          ],
+          "controls": [
+            {
+              "hbb0@t.p": {
+                "size": [
+                  22,
+                  22
+                ],
+                "controls": [
+                  {
+                    "hehehhwh0@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_start)",
+                      "offset": [
+                        1,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb1@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb2@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb3@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb4@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb5@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb6@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb7@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb8@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hshsh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_end)",
+                      "offset": [
+                        -1.2,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb_inv@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hehehhwh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_inv)",
+                      "offset": [
+                        -3,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ],
+                "ignored": "$is_windows"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "shihb_c",
+              "source_property_name": "(#slider_value = $section)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$section": 7
+        }
+      },
+      {
+        "8@t.hsp": {
+          "size": [
+            "100%cm",
+            "100%cm"
+          ],
+          "controls": [
+            {
+              "hbb0@t.p": {
+                "size": [
+                  22,
+                  22
+                ],
+                "controls": [
+                  {
+                    "hehehhwh0@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_start)",
+                      "offset": [
+                        1,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb1@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb2@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb3@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb4@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb5@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb6@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb7@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb8@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hshsh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_end)",
+                      "offset": [
+                        -1.2,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb_inv@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hehehhwh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_inv)",
+                      "offset": [
+                        -3,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ],
+                "ignored": "$is_windows"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "shihb_c",
+              "source_property_name": "(#slider_value = $section)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$section": 8
+        }
+      },
+      {
+        "9@t.hsp": {
+          "size": [
+            "100%cm",
+            "100%cm"
+          ],
+          "controls": [
+            {
+              "hbb0@t.p": {
+                "size": [
+                  22,
+                  22
+                ],
+                "controls": [
+                  {
+                    "hehehhwh0@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_start)",
+                      "offset": [
+                        1,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb1@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb2@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb3@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb4@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb5@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb6@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb7@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb8@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hshsh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_end)",
+                      "offset": [
+                        -1.2,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb_inv@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hehehhwh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_inv)",
+                      "offset": [
+                        -3,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ],
+                "ignored": "$is_windows"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "shihb_c",
+              "source_property_name": "(#slider_value = $section)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$section": 9
+        }
+      },
+      {
+        "10@t.hsp": {
+          "size": [
+            "100%cm",
+            "100%cm"
+          ],
+          "controls": [
+            {
+              "hbb0@t.p": {
+                "size": [
+                  22,
+                  22
+                ],
+                "controls": [
+                  {
+                    "hehehhwh0@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_start)",
+                      "offset": [
+                        1,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb1@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb2@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb3@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb4@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb5@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb6@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb7@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb8@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hshsh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_end)",
+                      "offset": [
+                        -1.2,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb_inv@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hehehhwh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_inv)",
+                      "offset": [
+                        -3,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ],
+                "ignored": "$is_windows"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "shihb_c",
+              "source_property_name": "(#slider_value = $section)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$section": 10
+        }
+      },
+      {
+        "12@t.hsp": {
+          "size": [
+            "100%cm",
+            "100%cm"
+          ],
+          "controls": [
+            {
+              "hbb0@t.p": {
+                "size": [
+                  22,
+                  22
+                ],
+                "controls": [
+                  {
+                    "hehehhwh0@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_start)",
+                      "offset": [
+                        1,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb1@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb2@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb3@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb4@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb5@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb6@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb7@t.i": {
+                "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_mid)",
+                "size": [
+                  20,
+                  22
+                ]
+              }
+            },
+            {
+              "hbb8@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hshsh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_end)",
+                      "offset": [
+                        -1.2,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "hbb_inv@t.p": {
+                "size": [
+                  "100%c",
+                  "100%c"
+                ],
+                "controls": [
+                  {
+                    "hehehhwh8@t.i": {
+                      "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_inv)",
+                      "offset": [
+                        -3,
+                        0
+                      ],
+                      "size": [
+                        22,
+                        22
+                      ]
+                    }
+                  }
+                ],
+                "ignored": "$is_windows"
+              }
+            }
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "shihb_c",
+              "source_property_name": "(#slider_value = $section)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "$section": 11
+        }
+      }
+    ],
+    "$is_windows|default": false,
+    "offset": "$hb_offset"
+  },
+  "custom_hotbar_win@chotbar.custom_hotbar": {
+    "$is_windows": true,
+    "$hb_offset": [
+      -81,
+      -1.5
+    ]
+  }
+}

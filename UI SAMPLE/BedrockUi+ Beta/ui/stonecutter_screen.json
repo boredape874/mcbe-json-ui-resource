@@ -1,0 +1,115 @@
+{
+  "stonecutter_label": {
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "input_item_slot": {
+    "$background_images": "common.custom_cell_image_panel",
+    "$custom_cell_texture": "textures/ui/Black"
+  },
+  "result_item_slot": {
+    "$background_images": "common.custom_cell_image_panel",
+    "$custom_cell_texture": "textures/ui/Black",
+    "offset": [
+      9,
+      -4.5
+    ]
+  },
+  "center_fold/center_bg": {
+    "texture": "textures/ui/Black"
+  },
+  "right_panel/common_panel": {
+    "$dialog_background": "stonecutter.bg_texture"
+  },
+  "bg_texture": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/container/stonecutter"
+  },
+  "arrow_icon": {
+    "texture": "textures/ui/Black",
+    "controls": [
+      {
+        "quick_crafting@uvi_buttons.light_glyph_button": {
+          "$icon": "textures/ui/arrowDown",
+          "button_mappings": [
+            {
+              "from_button_id": "button.menu_select",
+              "mapping_type": "double_pressed",
+              "to_button_id": "button.container_auto_place"
+            }
+          ],
+          "property_bag": {
+            "#collection_name": "stonecutter_result_items"
+          },
+          "size": [
+            32,
+            12
+          ],
+          "$use_hover_text": true,
+          "$cthvtxt": "inventory.quick_craft.tip",
+          "$hvofs": [
+            12,
+            4
+          ]
+        }
+      }
+    ],
+    "anchor_from": "right_middle",
+    "anchor_to": "right_middle",
+    "offset": [
+      67,
+      16.5
+    ]
+  },
+  "top_half_stack_panel/padding_1": {
+    "size": [
+      36,
+      0
+    ]
+  },
+  "top_half_stack_panel/padding_2": {
+    "size": [
+      36,
+      0
+    ]
+  },
+  "right_panel/stonecutter_screen_inventory/stonecutter_label": {
+    "offset": [
+      0,
+      -3
+    ]
+  },
+  "right_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "close@common.close_button_pl": {
+              "offset": [
+                102,
+                -72
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "toolbar_panel/toolbar_background": {
+    "controls": []
+  },
+  "toolbar_background": {
+    "texture": "textures/ui/Black"
+  },
+  "input_slots_stack_panel": {
+    "offset": [
+      -2,
+      -4.5
+    ]
+  }
+}

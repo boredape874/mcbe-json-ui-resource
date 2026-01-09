@@ -1,0 +1,251 @@
+{
+  "namespace": "bossbar",
+  "ender_dragon_progress_bar_for_collections": {
+    "controls": [
+      {
+        "ender_dragon_empty_progress_bar@bossbar.ender_dragon_empty_progress_bar": {
+          "layer": 1
+        }
+      },
+      {
+        "ender_dragon_filled_progress_bar_for_collections@bossbar.ender_dragon_filled_progress_bar_for_collections": {
+          "layer": 2
+        }
+      }
+    ],
+    "type": "panel",
+    "anchor_to": "top_middle",
+    "anchor_from": "top_middle",
+    "size": [
+      262,
+      41
+    ]
+  },
+  "ender_dragon_empty_progress_bar": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/.bossbar/ender_dragon_empty_progress_bar",
+    "size": [
+      270,
+      35
+    ],
+    "controls": [
+      {
+        "drghd": {
+          "type": "image",
+          "texture": "textures/ui/.texture_assets/.bossbar/dragonhead",
+          "size": [
+            29,
+            35
+          ],
+          "layer": 3
+        }
+      }
+    ]
+  },
+  "ender_dragon_filled_progress_bar_for_collections@ender_dragon_filled_progress_bar": {
+    "clip_pixelperfect": false,
+    "bindings": [
+      {
+        "binding_name": "#progress_percentage",
+        "binding_name_override": "#clip_ratio",
+        "binding_type": "collection",
+        "binding_collection_name": "$progress_bar_collection"
+      }
+    ]
+  },
+  "ender_dragon_filled_progress_bar": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/.bossbar/ender_dragon_filled_progress_bar",
+    "clip_direction": "left",
+    "bindings": [
+      {
+        "binding_name": "#progress_percentage",
+        "binding_name_override": "#clip_ratio"
+      }
+    ],
+    "offset": [
+      0.5,
+      -1
+    ],
+    "size": [
+      181,
+      5
+    ]
+  },
+  "wither_progress_bar_for_collections": {
+    "controls": [
+      {
+        "wither_empty_progress_bar@bossbar.wither_empty_progress_bar": {
+          "layer": 1
+        }
+      },
+      {
+        "wither_filled_progress_bar_for_collections@bossbar.wither_filled_progress_bar_for_collections": {
+          "layer": 2
+        }
+      }
+    ],
+    "type": "panel",
+    "anchor_to": "top_middle",
+    "anchor_from": "top_middle",
+    "size": [
+      192,
+      20
+    ]
+  },
+  "wither_empty_progress_bar": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/.bossbar/wither_empty_progress_bar",
+    "size": [
+      208,
+      17
+    ],
+    "controls": [
+      {
+        "wthhd": {
+          "type": "image",
+          "texture": "textures/ui/.texture_assets/.bossbar/witherhead",
+          "layer": 3,
+          "size": [
+            62,
+            36
+          ]
+        }
+      },
+      {
+        "wthhd": {
+          "type": "image",
+          "texture": "textures/ui/.texture_assets/.bossbar/witheroverlay",
+          "layer": 3,
+          "size": [
+            180,
+            17
+          ]
+        }
+      },
+      {
+        "wthhdyy": {
+          "type": "image",
+          "texture": "textures/ui/.texture_assets/.bossbar/withereye",
+          "layer": 4,
+          "size": [
+            51,
+            12
+          ],
+          "bindings": [
+            {
+              "binding_name": "#progress_percentage",
+              "binding_name_override": "#clip_ratio",
+              "binding_type": "collection",
+              "binding_collection_name": "$progress_bar_collection"
+            }
+          ],
+          "clip_pixelperfect": false,
+          "clip_direction": "down",
+          "offset": [
+            0,
+            -6
+          ]
+        }
+      }
+    ]
+  },
+  "wither_filled_progress_bar_for_collections@wither_filled_progress_bar": {
+    "clip_pixelperfect": false,
+    "bindings": [
+      {
+        "binding_name": "#progress_percentage",
+        "binding_name_override": "#clip_ratio",
+        "binding_type": "collection",
+        "binding_collection_name": "$progress_bar_collection"
+      }
+    ]
+  },
+  "wither_filled_progress_bar": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/.bossbar/wither_filled_progress_bar",
+    "clip_direction": "left",
+    "bindings": [
+      {
+        "binding_name": "#progress_percentage",
+        "binding_name_override": "#clip_ratio"
+      }
+    ],
+    "size": [
+      172,
+      8
+    ],
+    "offset": [
+      0,
+      -0.5
+    ]
+  },
+  "raid_progress_bar_for_collections": {
+    "controls": [
+      {
+        "raid_empty_progress_bar@bossbar.raid_empty_progress_bar": {
+          "layer": 1
+        }
+      },
+      {
+        "raid_filled_progress_bar_for_collections@bossbar.raid_filled_progress_bar_for_collections": {
+          "layer": 2
+        }
+      }
+    ],
+    "type": "panel",
+    "anchor_to": "top_middle",
+    "anchor_from": "top_middle",
+    "size": [
+      200,
+      21
+    ]
+  },
+  "raid_empty_progress_bar": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/.bossbar/raid_empty_progress_bar",
+    "size": [
+      237,
+      19
+    ],
+    "controls": [
+      {
+        "rdovr": {
+          "type": "image",
+          "texture": "textures/ui/.texture_assets/.bossbar/raidoverlay",
+          "layer": 3
+        }
+      }
+    ]
+  },
+  "raid_filled_progress_bar_for_collections@raid_filled_progress_bar": {
+    "clip_pixelperfect": false,
+    "bindings": [
+      {
+        "binding_name": "#progress_percentage",
+        "binding_name_override": "#clip_ratio",
+        "binding_type": "collection",
+        "binding_collection_name": "$progress_bar_collection"
+      }
+    ]
+  },
+  "raid_filled_progress_bar": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/.bossbar/raid_filled_progress_bar",
+    "clip_direction": "left",
+    "bindings": [
+      {
+        "binding_name": "#progress_percentage",
+        "binding_name_override": "#clip_ratio"
+      }
+    ],
+    "size": [
+      183,
+      9
+    ],
+    "offset": [
+      16,
+      0
+    ]
+  }
+}

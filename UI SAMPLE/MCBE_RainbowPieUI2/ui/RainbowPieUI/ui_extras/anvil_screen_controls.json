@@ -1,0 +1,446 @@
+// VERSION: 2.11.10550.1 (v1.21.113)
+{
+  "namespace": "rainbowpieui_anvil",
+
+  "anvil_item_slot": {
+    "type": "panel",
+    "controls": [
+      {
+        "container_item@rainbowpie_ui_inventory_and_container.container_item": {
+          "anchor_to": "center",
+          "anchor_from": "center"
+        }
+      }
+    ]
+  },
+
+  "anvil_root_panel@common.root_panel": {
+    "size": [ 168, 161 ],
+    "controls": [
+      { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+      { "gamepad_cursor@common.gamepad_cursor_button": {} },
+      { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+      {
+        "inventory_ui_panel": {
+          "type": "panel",
+          "size": [ "100%", "100%" ],
+          "anims": [
+            "@rainbowpie_ui_animations.container_panel_exit_animation_push",
+            "@rainbowpie_ui_animations.container_panel_exit_animation_pop",
+            "@rainbowpie_ui_animations.container_panel_entrance_animation_push",
+            "@rainbowpie_ui_animations.container_panel_entrance_animation_pop"
+          ],
+          "animation_reset_name": "screen_animation_reset",
+          "controls": [
+            {
+              "anvil_background_icon@rainbowpie_ui_inventory.background_icon": {
+                "size": "$rainbowpie_ui_theme_inventory_bgicon_anvil_size",
+                "offset": "$rainbowpie_ui_theme_inventory_bgicon_anvil_offset",
+                "anchor_to": "$rainbowpie_ui_theme_inventory_bgicon_anvil_anchor",
+                "anchor_from": "$rainbowpie_ui_theme_inventory_bgicon_anvil_anchor",
+                "texture": "$rainbowpie_ui_theme_inventory_bgicon_anvil_texture",
+                "alpha": "$rainbowpie_ui_theme_inventory_bgicon_anvil_alpha",
+                "fill": "$rainbowpie_ui_theme_inventory_bgicon_anvil_fill"
+              }
+            },
+            {
+              "background_icon@rainbowpie_ui_inventory.background_icon": {}
+            },
+            {
+              "inventory_header@rainbowpie_ui_inventory.header": {
+                "size": [ "100%", "14.28571428571429%" ],
+                "offset": [ 0, 0 ],
+                "anchor_to": "top_middle",
+                "anchor_from": "top_middle",
+                "$rainbowpie_localui_inventoryheader_title": "container.repair",
+                "$rainbowpie_localui_inventoryheader_title_border1_size": [ "2.380952380952381%", 0 ],
+                "$rainbowpie_localui_inventoryheader_title_border2_size": [ "2.380952380952381%", 0 ]
+              }
+            },
+            {
+              "common_panel@common.common_panel": {
+                "$dialog_background": "rainbowpie_ui_common.inventory_background",
+                "$show_close_button": false,
+                "size": [ "100%", "100% - 14.28571428571429%" ],
+                "anchor_to": "bottom_middle",
+                "anchor_from": "bottom_middle"
+              }
+            },
+            {
+              "top_half_panel": {
+                "type": "panel",
+                "anchor_to": "bottom_middle",
+                "anchor_from": "bottom_middle",
+                "size": [ "96.42857142857143%", "33.54037267080745%" ], // 162x54
+                "offset": [ 0, "-50.31055900621118%" ],
+                "controls": [
+                  {
+                    "text_edit_control@anvil.text_edit_control": {
+                      "anchor_to": "top_left",
+                      "anchor_from": "top_left",
+                      "size": [ "100% - 105.5555555555556%y", "33.33333333333333%" ],
+                      "$edit_box_indent_size": [ "100%", "100%" ]
+                    }
+                  },
+                  {
+                    "maximized_input_button@rainbowpieui_anvil.maximized_input_toggle_base": {
+                      "$button_image_size": [ "100%", "100%" ],
+                      "anchor_from": "top_right",
+                      "anchor_to": "top_right",
+                      "size": [ "100%y", "33.33333333333333%" ],
+                      "$toggle_group_forced_index": 1000,
+                      "$toggle_view_binding_name": "maximized_input",
+                      "bindings": [
+                        {
+                          "binding_type": "view",
+                          "source_control_name": "maximized_input",
+                          "source_property_name": "(not #toggle_state)",
+                          "target_property_name": "#enabled"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "recipe_grid": {
+                      "type": "grid",
+                      "size": [ "83%", "33.33333333333333%" ],
+                      "offset": [ 0, "-14.81481481481481%" ],
+                      "anchor_from": "bottom_middle",
+                      "anchor_to": "bottom_middle",
+                      "grid_dimensions": [ 5, 1 ],
+                      "controls": [
+                        {
+                          "input_item_slot@rainbowpieui_anvil.anvil_item_slot": {
+                            "grid_position": [ 0, 0 ],
+                            "$item_collection_name": "anvil_input_items",
+                  
+                            "$focus_id_binding_type": "none",
+                            "$focus_id": "anvil_input",
+                  
+                            "$focus_override_right_binding_type": "none",
+                            "$focus_override_right": "anvil_material"
+                          }
+                        },
+                        {
+                          "plus": {
+                            "type": "panel",
+                            "grid_position": [ 1, 0 ],
+                            "controls": [
+                              {
+                                "plus_sign_icon@anvil.plus_sign_icon": {
+                                  "layer": 3,
+                                  "size": [ "100%y", "72.22222222222222%" ]
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "material_item_slot@rainbowpieui_anvil.anvil_item_slot": {
+                            "grid_position": [ 2, 0 ],
+                            "$item_collection_name": "anvil_material_items",
+                  
+                            "$focus_id_binding_type": "none",
+                            "$focus_id": "anvil_material",
+                  
+                            "$focus_override_left_binding_type": "none",
+                            "$focus_override_left": "anvil_input",
+                  
+                            "$focus_override_right_binding_type": "none",
+                            "$focus_override_right": "anvil_result"
+                          }
+                        },
+                        {
+                          "yields": {
+                            "type": "panel",
+                            "grid_position": [ 3, 0 ],
+                            "controls": [
+                              {
+                                "arrow_icon@anvil.arrow_icon": {
+                                  "layer": 3,
+                                  "size": [ "150%y", "66.66666666666667%" ]
+                                }
+                              },
+                              {
+                                "cross_out_icon@anvil.cross_out_icon": {
+                                  "layer": 4,
+                                  "size": [ "150%y", "66.66666666666667%" ]
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "result_item_slot@rainbowpieui_anvil.anvil_item_slot": {
+                            "grid_position": [ 4, 0 ],
+                            "$item_collection_name": "anvil_result_items",
+                            "$button_ref": "anvil.anvil_output_slot_button",
+                  
+                            "$focus_id_binding_type": "none",
+                            "$focus_id": "anvil_result",
+                  
+                            "$focus_override_left_binding_type": "none",
+                            "$focus_override_left": "anvil_material"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "cost_label_0@anvil.cost_label": {
+                      "offset": [ 0, 2 ],
+                      "color": "$anvil_cost_fail_text_color",
+                      "bindings": [
+                        {
+                          "binding_name": "#cost_text",
+                          "binding_name_override": "#text"
+                        },
+                        {
+                          "binding_name": "#cost_text_red",
+                          "binding_name_override": "#visible"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "cost_label_1@anvil.cost_label": {
+                      "offset": [ 0, 2 ],
+                      "color": "$anvil_cost_success_text_color",
+                      "bindings": [
+                        {
+                          "binding_name": "#cost_text",
+                          "binding_name_override": "#text"
+                        },
+                        {
+                          "binding_name": "#cost_text_green",
+                          "binding_name_override": "#visible"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "inventory@rainbowpie_ui_inventory_and_container.inventory_panel_bottom_half": {
+                "anchor_to": "bottom_middle",
+                "anchor_from": "bottom_middle",
+                "size": [ "96.42857142857143%", "33.54037267080745%" ],
+                "offset": [ 0, "-14.90683229813665%" ]
+              }
+            },
+            {
+              "hotbar@rainbowpie_ui_inventory_and_container.hotbar_grid_template": {
+                "anchor_to": "bottom_middle",
+                "anchor_from": "bottom_middle",
+                "size": [ "96.42857142857143%", "11.18012422360248%" ],
+                "offset": [ 0, "-1.863354037267081%" ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+
+  "maximized_input_dialog_panel": {
+    "type": "panel",
+    "size": [ "100%", "100%" ],
+    "controls": [
+      {
+        "modal_input_panel@rainbowpieui_anvil.modal_input_panel": {
+          "controls": [
+            {
+              "maximized_input_dialog@rainbowpieui_anvil.maximized_input_dialog": {}
+            }
+          ]
+        }
+      }
+    ],
+    "visible": false,
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "maximized_input",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+
+  "modal_input_panel@common.input_panel": {
+    "size": [ "100%", "100%" ],
+    "layer": 100,
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "button.menu_select",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_secondary_select",
+        "to_button_id": "button.menu_secondary_select",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_ok",
+        "to_button_id": "button.menu_ok",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_cancel",
+        "to_button_id": "button.menu_cancel",
+        "mapping_type": "global"
+      },
+      {
+        "from_button_id": "button.menu_up",
+        "to_button_id": "button.menu_up",
+        "mapping_type": "global",
+        "scope": "view"
+      },
+      {
+        "from_button_id": "button.menu_down",
+        "to_button_id": "button.menu_down",
+        "mapping_type": "global",
+        "scope": "view"
+      },
+      {
+        "from_button_id": "button.menu_left",
+        "to_button_id": "button.menu_left",
+        "mapping_type": "global",
+        "scope": "view"
+      },
+      {
+        "from_button_id": "button.menu_right",
+        "to_button_id": "button.menu_right",
+        "mapping_type": "global",
+        "scope": "view"
+      }
+    ]
+  },
+
+  "maximized_input_dialog@rainbowpie_ui_dialog.dialog_panel": {
+    "$rainbowpie_localui_dialogheader_title": "tile.anvil.name",
+    "$rainbowpie_localui_dialogheader_extra_controls": "rainbowpieui_anvil.maximized_input_dialog_button",
+    "$rainbowpie_localui_dialogheader_show_close": false,
+    "$rainbowpie_localui_dialog_content": "rainbowpieui_anvil.maximized_input_dialog_content",
+    "size": "$extra_large_screen_size",
+    "max_size": "$extra_large_max_screen_size",
+    "layer": 110
+  },
+
+  "maximized_input_dialog_button": {
+    "type": "panel",
+    "size": [ "100%c", "100%" ],
+    "controls": [
+      {
+        "stack_panel": {
+          "type": "stack_panel",
+          "orientation": "horizontal",
+          "size": [ "100%c", "100%" ],
+          "controls": [
+            {
+              "minimized_input_button@rainbowpieui_anvil.maximized_input_toggle_base": {
+                "$toggle_focus_enabled": false,
+                "$rainbowpie_localui_button_default_alpha": 0.0,
+                "$rainbowpie_localui_button_hover_color": "$rainbowpie_ui_theme_closebutton_hover_background_color",
+                "$rainbowpie_localui_button_hover_alpha": "$rainbowpie_ui_theme_closebutton_hover_background_alpha",
+                "$rainbowpie_localui_button_pressed_color": "$rainbowpie_ui_theme_closebutton_pressed_background_color",
+                "$rainbowpie_localui_button_pressed_alpha": "$rainbowpie_ui_theme_closebutton_pressed_background_alpha",
+                "$button_content": "rainbowpieui_anvil.close_button_icon",
+                "$button_image_size": [ "100%", "100%" ],
+                "size": [ "100%y", "100%" ],
+                "$toggle_group_forced_index": 1001,
+                "$toggle_view_binding_name": "minimized_input",
+                "$button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.menu_select",
+                    "mapping_type": "pressed"
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.menu_select",
+                    "mapping_type": "pressed"
+                  },
+                  {
+                    "from_button_id": "button.menu_cancel",
+                    "to_button_id": "button.menu_select",
+                    "mapping_type": "global"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+
+  "maximized_input_dialog_content": {
+    "type": "panel",
+    "size": [ "100%", "100%" ],
+    "controls": [
+      {
+        "anvil_multiline_text_edit_box@rainbowpieui_anvil.anvil_multiline_text_edit_box": {}
+      }
+    ]
+  },
+
+  "anvil_multiline_text_edit_box@common.multiline_text_edit_box": {
+    "$rainbowpie_localui_editbox_enabled": true,
+    "$edit_box_indent_size": [ "100%", "100%" ],
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "layer": 1,
+    "size": [ "100% - 4px", "100% - 4px" ],
+    "offset": [ 0, 0 ],
+    "max_length": 32500,
+    "property_bag": {
+      "#property_field": "#item_name"
+    },
+    "$text_edit_binding_name": "#text_box_item_name",
+    "$place_holder_text": "Enter your content here..."
+  },
+
+  "close_button_icon": {
+    "type": "image",
+    "size": [ 15, 15 ],
+    "layer": 2,
+    "texture": "($rainbowpie_ui_path_theme + '/icon/global/close_button/close')",
+    "color": "$rainbowpie_localui_button_text_color"
+  },
+
+  "maximize_icon": {
+    "type": "image",
+    "size": [ "150%", "150%" ],
+    "texture": "($rainbowpie_ui_path_theme + '/icon/global/maximize_icon')"
+  },
+
+  "maximized_input_toggle_base@common_toggles.light_ui_toggle": {
+    "$unchecked_control": "rainbowpie_ui_toggle.toggle_content_button_unchecked",
+    "$checked_control": "rainbowpie_ui_toggle.toggle_content_button_checked",
+    "$unchecked_hover_control": "rainbowpie_ui_toggle.toggle_content_button_unchecked_hover",
+    "$checked_hover_control": "rainbowpie_ui_toggle.toggle_content_button_checked_hover",
+    "$unchecked_locked_control": "rainbowpie_ui_toggle.toggle_content_button_unchecked_locked",
+    "$unchecked_locked_hover_control": "rainbowpie_ui_toggle.toggle_content_button_unchecked_locked_hover",
+    "$checked_locked_control": "rainbowpie_ui_toggle.toggle_content_button_checked_locked",
+    "$checked_locked_hover_control": "rainbowpie_ui_toggle.toggle_content_button_checked_locked_hover",
+    "$button_content": "rainbowpieui_anvil.maximize_icon",
+
+    "$button_type_panel": "common_buttons.new_ui_binding_button_label",
+    "$button_text_binding_type": "none",
+    "$button_binding_condition": "none",
+    "$button_text_grid_collection_name": "none",
+    "$button_text": "",
+    "$button_offset": [ 0, 0 ],
+
+    "$radio_toggle_group": true,
+    "$toggle_name": "rainbowpie_anvil_maximized_input",
+    "$toggle_group_default_selected": 1001,
+
+    "$toggle_group_forced_index": 0,
+
+    "$toggle_view_binding_name": ""
+  }
+}  

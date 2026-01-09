@@ -1,0 +1,12 @@
+{
+    "namespace": "server_form",
+    "third_party_server_screen": {
+        "button_mappings": []
+    },
+    "long_form": {
+        "$show_close_button": false
+    },
+    "custom_form": {
+        "$show_close_button": false
+    }
+}

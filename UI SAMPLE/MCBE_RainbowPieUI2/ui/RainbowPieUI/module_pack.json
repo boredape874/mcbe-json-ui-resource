@@ -1,0 +1,169 @@
+// VERSION: 2.11.10550.1 (v1.21.113)
+{
+  "namespace": "rainbowpieui_module_pack",
+
+  "module_list@rainbowpie_ui_module_list.module_list_panel": {
+    "controls": [
+      {
+        "chest_fastpick@rainbowpie_ui_module_list.module_item": {
+          "$module_icon_texture": "($rainbowpie_ui_path_home + '/icon/module')",
+          "$module_name": "Chest Fast Pickup",
+          "$module_version": "1.5",
+          "$module_author": "MintCoolMC",
+          "$module_description": "Quickly pick items from chest",
+          "$module_state_check": "$rainbowpie_ui_module_chest_fastpick",
+          "$module_max_engine_version": "999999",
+          "$module_max_engine_patch_version": "999999",
+          "$module_min_engine_version": "0",
+          "$module_min_engine_patch_version": "0",
+          "$module_variable_display": true,
+          "$module_variables": [
+            {
+              "redstone_blocks@rainbowpie_ui_module_list.module_variable_item": {
+                "$variable_name": "$rainbowpie_ui_moduleflag_chest_fastpick_redstone_blocks",
+                "$variable_name_display": "rainbowpie_ui_moduleflag_chest_fastpick_redstone_blocks",
+                "$variable_description": "Allow use fastpick in redstone blocks (hopper, dropper, dispenser, crafter)"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "hud_block_counter@rainbowpie_ui_module_list.module_item": {
+          "$module_icon_texture": "($rainbowpie_ui_path_home + '/module/hud_block_counter')",
+          "$module_name": "HUD Block Counter",
+          "$module_version": "2.1",
+          "$module_author": "MintCoolMC",
+          "$module_description": "Shows the total count of held blocks in the hotbar",
+          "$module_state_check": "$rainbowpie_ui_module_hud_block_counter",
+          "$module_max_engine_version": "999999",
+          "$module_max_engine_patch_version": "999999",
+          "$module_min_engine_version": "0",
+          "$module_min_engine_patch_version": "0"
+        }
+      },
+      {
+        "hud_bow_helper@rainbowpie_ui_module_list.module_item": {
+          "$module_icon_texture": "($rainbowpie_ui_path_home + '/module/hud_bow_helper')",
+          "$module_name": "HUD Bow Helper",
+          "$module_version": "2.0",
+          "$module_author": "MintCoolMC",
+          "$module_description": "Shows the total count of arrows in the inventory",
+          "$module_state_check": "$rainbowpie_ui_module_hud_bow_helper",
+          "$module_max_engine_version": "999999",
+          "$module_max_engine_patch_version": "999999",
+          "$module_min_engine_version": "0",
+          "$module_min_engine_patch_version": "0"
+        }
+      },
+      {
+        "hud_compass@rainbowpie_ui_module_list.module_item": {
+          "$module_icon_texture": "($rainbowpie_ui_path_home + '/module/hud_compass')",
+          "$module_name": "HUD Compass",
+          "$module_version": "1.0",
+          "$module_author": "MintCoolMC",
+          "$module_description": "Show clock & compass on the HUD when you have them in your inventory",
+          "$module_state_check": "$rainbowpie_ui_module_hud_compass",
+          "$module_max_engine_version": "999999",
+          "$module_max_engine_patch_version": "999999",
+          "$module_min_engine_version": "0",
+          "$module_min_engine_patch_version": "0"
+        }
+      },
+      {
+        "hud_selected_item_id@rainbowpie_ui_module_list.module_item": {
+          "$module_icon_texture": "($rainbowpie_ui_path_home + '/module/hud_selected_item_id')",
+          "$module_name": "HUD Selected Item ID",
+          "$module_version": "1.0",
+          "$module_author": "MintCoolMC",
+          "$module_description": "DEBUG",
+          "$module_state_check": "$rainbowpie_ui_module_hud_selected_item_id",
+          "$module_max_engine_version": "999999",
+          "$module_max_engine_patch_version": "999999",
+          "$module_min_engine_version": "0",
+          "$module_min_engine_patch_version": "0"
+        }
+      },
+      {
+        "inventory_actions@rainbowpie_ui_module_list.module_item": {
+          "$module_icon_texture": "($rainbowpie_ui_path_home + '/icon/module')",
+          "$module_name": "Inventory Actions",
+          "$module_version": "1.7",
+          "$module_author": "MintCoolMC",
+          "$module_description": "More Actions in inventory.",
+          "$module_state_check": "$rainbowpie_ui_module_inventory_actions",
+          "$module_max_engine_version": "999999",
+          "$module_max_engine_patch_version": "999999",
+          "$module_min_engine_version": "0",
+          "$module_min_engine_patch_version": "0",
+          "$module_variable_display": true,
+          "$module_variables": [
+            {
+              "delete_item_enabled@rainbowpie_ui_module_list.module_variable_item": {
+                "$variable_name": "$rainbowpie_ui_moduleflag_inventory_actions_delete_item_enabled",
+                "$variable_name_display": "rainbowpie_ui_moduleflag_inventory_actions_delete_item_enabled",
+                "$variable_description": "Enable delete item button in creative mode"
+              }
+            },
+            {
+              "delete_all_item_enabled@rainbowpie_ui_module_list.module_variable_item": {
+                "$variable_name": "$rainbowpie_ui_moduleflag_inventory_actions_delete_all_item_enabled",
+                "$variable_name_display": "rainbowpie_ui_moduleflag_inventory_actions_delete_all_item_enabled",
+                "$variable_description": "Enable delete all items button in creative mode"
+              }
+            },
+            {
+              "drop_item_enabled@rainbowpie_ui_module_list.module_variable_item": {
+                "$variable_name": "$rainbowpie_ui_moduleflag_inventory_actions_drop_item_enabled",
+                "$variable_name_display": "rainbowpie_ui_moduleflag_inventory_actions_drop_item_enabled",
+                "$variable_description": "Enable drop item button"
+              }
+            },
+            {
+              "drop_all_item_enabled@rainbowpie_ui_module_list.module_variable_item": {
+                "$variable_name": "$rainbowpie_ui_moduleflag_inventory_actions_drop_all_item_enabled",
+                "$variable_name_display": "rainbowpie_ui_moduleflag_inventory_actions_drop_all_item_enabled",
+                "$variable_description": "Enable drop all items button"
+              }
+            },
+            {
+              "quick_craft_enabled@rainbowpie_ui_module_list.module_variable_item": {
+                "$variable_name": "$rainbowpie_ui_moduleflag_inventory_actions_quick_craft_enabled",
+                "$variable_name_display": "rainbowpie_ui_moduleflag_inventory_actions_quick_craft_enabled",
+                "$variable_description": "Enable quick craft button"
+              }
+            },
+            {
+              "armor_switch_enabled@rainbowpie_ui_module_list.module_variable_item": {
+                "$variable_name": "$rainbowpie_ui_moduleflag_inventory_actions_armor_switch_enabled",
+                "$variable_name_display": "rainbowpie_ui_moduleflag_inventory_actions_armor_switch_enabled",
+                "$variable_description": "Enable armor switching"
+              }
+            },
+            {
+              "bce3269f@rainbowpie_ui_module_list.module_variable_item": {
+                "$variable_name": "$rainbowpie_ui_flag_bce3269f",
+                "$variable_name_display": "rainbowpie_ui_flag_bce3269f",
+                "$variable_description": "InventoryUI new touch mode drop"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "lib_hud_item@rainbowpie_ui_module_list.module_item": {
+          "$module_icon_texture": "($rainbowpie_ui_path_home + '/icon/module')",
+          "$module_name": "HUD Item Lib",
+          "$module_version": "2.1",
+          "$module_author": "MintCoolMC, 衡川(Crosmover)",
+          "$module_description": "module lib hud item",
+          "$module_state_check": true,
+          "$module_max_engine_version": "999999",
+          "$module_max_engine_patch_version": "999999",
+          "$module_min_engine_version": "0",
+          "$module_min_engine_patch_version": "0"
+        }
+      }
+    ]
+  }
+}

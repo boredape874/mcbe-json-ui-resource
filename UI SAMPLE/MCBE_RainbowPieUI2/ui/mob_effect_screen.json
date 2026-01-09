@@ -1,0 +1,8 @@
+// VERSION: 2.11.10550.1 (v1.21.113)
+{
+  "namespace": "mob_effect",
+  
+  "mob_effect_screen": {
+    "close_on_player_hurt": false
+  }
+}

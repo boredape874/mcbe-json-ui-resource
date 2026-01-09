@@ -1,0 +1,315 @@
+{
+  "selector_stack_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "fast_camera": {
+              "type": "stack_panel",
+              "size": [
+                "100%",
+                30
+              ],
+              "controls": [
+                {
+                  "first@settings_common.section_toggle_base": {
+                    "$toggle_name": "#thirdperson_radio_first",
+                    "$unchecked_control": "common_toggles.toggle_unchecked",
+                    "$checked_control": "common_toggles.toggle_unchecked",
+                    "$glyph_texture": "textures/ui/.texture_assets/settings/firstperson_glyph",
+                    "$glyph_color_texture": "textures/ui/.texture_assets/settings/firstperson_glyph_color",
+                    "$glyph_anchor_from": "center",
+                    "$glyph_anchor_to": "center",
+                    "$button_text": " ",
+                    "$glyph_offset": [
+                      "0%",
+                      0
+                    ],
+                    "$glyph_size": [
+                      20,
+                      20
+                    ],
+                    "size": [
+                      "33%+1px",
+                      30
+                    ]
+                  }
+                },
+                {
+                  "back@settings_common.section_toggle_base": {
+                    "$toggle_name": "#thirdperson_radio_third_back",
+                    "$unchecked_control": "common_toggles.toggle_unchecked",
+                    "$checked_control": "common_toggles.toggle_unchecked",
+                    "$glyph_texture": "textures/ui/.texture_assets/settings/thirdperson_glyph",
+                    "$glyph_color_texture": "textures/ui/.texture_assets/settings/thirdperson_back_glyph_color",
+                    "$glyph_anchor_from": "center",
+                    "$glyph_anchor_to": "center",
+                    "$button_text": " ",
+                    "$glyph_offset": [
+                      "0%",
+                      0
+                    ],
+                    "$glyph_size": [
+                      20,
+                      20
+                    ],
+                    "size": [
+                      "33%",
+                      30
+                    ]
+                  }
+                },
+                {
+                  "front@settings_common.section_toggle_base": {
+                    "$toggle_name": "#thirdperson_radio_third_front",
+                    "$unchecked_control": "common_toggles.toggle_unchecked",
+                    "$checked_control": "common_toggles.toggle_unchecked",
+                    "$glyph_texture": "textures/ui/.texture_assets/settings/thirdperson_glyph",
+                    "$glyph_color_texture": "textures/ui/.texture_assets/settings/thirdperson_glyph_color",
+                    "$glyph_anchor_from": "center",
+                    "$glyph_anchor_to": "center",
+                    "$button_text": " ",
+                    "$glyph_offset": [
+                      "0%",
+                      0
+                    ],
+                    "$glyph_size": [
+                      20,
+                      20
+                    ],
+                    "size": [
+                      "33%+1px",
+                      30
+                    ]
+                  }
+                }
+              ],
+              "orientation": "horizontal",
+              "ignored": "$is_pregame"
+            }
+          },
+          {
+            "pdghwqw2tq@t.p": {
+              "size": [
+                1,
+                2
+              ],
+              "ignored": "$is_pregame"
+            }
+          },
+          {
+            "difficullty_section_label": {
+              "type": "label",
+              "color": "$body_text_color",
+              "text": "options.difficulty",
+              "ignored": "$is_pregame"
+            }
+          },
+          {
+            "pdghww2tq@t.p": {
+              "size": [
+                1,
+                2
+              ],
+              "ignored": "$is_pregame"
+            }
+          },
+          {
+            "diff": {
+              "type": "stack_panel",
+              "size": [
+                "100%",
+                30
+              ],
+              "controls": [
+                {
+                  "peaceful@settings_common.fast_toggles": {
+                    "$toggle_name": "#world_difficulty_radio_peaceful",
+                    "$toggle_view_binding_name": "#world_difficulty_radio_peaceful",
+                    "$button_text": "options.difficulty.peaceful",
+                    "size": [
+                      "25%",
+                      30
+                    ],
+                    "$toggle_group_forced_index": 9996
+                  }
+                },
+                {
+                  "easy@settings_common.fast_toggles": {
+                    "$toggle_name": "#world_difficulty_radio_easy",
+                    "$toggle_view_binding_name": "#world_difficulty_radio_easy",
+                    "$button_text": "options.difficulty.easy",
+                    "size": [
+                      "25%",
+                      30
+                    ],
+                    "$toggle_group_forced_index": 9997
+                  }
+                },
+                {
+                  "normal@settings_common.fast_toggles": {
+                    "$toggle_name": "#world_difficulty_radio_normal",
+                    "$toggle_view_binding_name": "#world_difficulty_radio_normal",
+                    "$button_text": "options.difficulty.normal",
+                    "size": [
+                      "25%",
+                      30
+                    ],
+                    "$toggle_group_forced_index": 9998
+                  }
+                },
+                {
+                  "hard@settings_common.fast_toggles": {
+                    "$toggle_name": "#world_difficulty_radio_hard",
+                    "$toggle_view_binding_name": "#world_difficulty_radio_hard",
+                    "$button_text": "options.difficulty.hard",
+                    "size": [
+                      "25%",
+                      30
+                    ],
+                    "$toggle_group_forced_index": 9999
+                  }
+                }
+              ],
+              "orientation": "horizontal",
+              "ignored": "$is_pregame"
+            }
+          },
+          {
+            "pdghw2tq@t.p": {
+              "size": [
+                1,
+                3
+              ],
+              "ignored": "$is_pregame"
+            }
+          },
+          {
+            "option_toggle_hidehand@settings_common.option_toggle": {
+              "ignored": "$is_pregame",
+              "$option_label": "options.hidehand",
+              "$option_binding_name": "#hide_hand",
+              "$toggle_name": "hide_hand"
+            }
+          },
+          {
+            "option_toggle_hidehud@settings_common.option_toggle": {
+              "ignored": "$is_pregame",
+              "$option_label": "options.hidehud",
+              "$option_binding_name": "#hide_hud",
+              "$toggle_name": "hide_hud"
+            }
+          },
+          {
+            "option_toggle_use_touchpad@settings_common.option_toggle": {
+              "$option_label": "options.usetouchpad",
+              "$option_binding_name": "#split_controls",
+              "$option_enabled_binding_name": "#split_controls_enabled",
+              "$toggle_name": "split_controls",
+              "bindings": [
+                {
+                  "binding_name": "(not #touch_controls_v2)",
+                  "binding_name_override": "#visible"
+                }
+              ],
+              "ignored": "$is_pregame"
+            }
+          },
+          {
+            "fov_slider@settings_common.option_slider": {
+              "ignored": "$is_pregame",
+              "$option_label": "#field_of_view_slider_label",
+              "$slider_tts_text_value": "#field_of_view_text_value",
+              "$slider_name": "field_of_view",
+              "$slider_value_binding_name": "#field_of_view",
+              "$label_bindings": [
+                {
+                  "binding_name": "$option_label"
+                }
+              ]
+            }
+          },
+          {
+            "brightness_slider@settings_common.option_slider": {
+              "ignored": "$is_pregame",
+              "$option_label": "#gamma_slider_label",
+              "$slider_name": "gamma",
+              "$slider_value_binding_name": "#gamma",
+              "$slider_tts_text_value": "#gamma_text_value",
+              "$label_bindings": [
+                {
+                  "binding_name": "$option_label"
+                }
+              ]
+            }
+          },
+          {
+            "gui_scale_slider@settings_common.option_slider": {
+              "anchor_to": "top_middle",
+              "anchor_from": "top_middle",
+              "$option_label": "#gui_scale_slider_label",
+              "$slider_name": "gui_scale",
+              "$slider_value_binding_name": "#gui_scale",
+              "$slider_tts_text_value": "#gui_scale_text_value",
+              "$slider_steps_binding_name": "#gui_scale_steps",
+              "$label_bindings": [
+                {
+                  "binding_name": "$option_label"
+                }
+              ],
+              "bindings": [
+                {
+                  "binding_name": "#gui_scale_visible",
+                  "binding_name_override": "#visible"
+                }
+              ],
+              "controls": [
+                {
+                  "gui_scale_disabled_option@general_section.gui_scale_disabled_option": {
+                    "$gui_scale_disabled_option_visible": "#gui_scale_disabled_option_visible",
+                    "$gui_scale_disabled_option_is_hovered_button_event": "button.gui_scale_disabled_option_is_hovered",
+                    "$gui_scale_disabled_option_tooltip_visible": "#gui_scale_disabled_option_tooltip_visible"
+                  }
+                },
+                {
+                  "option_generic_core@settings_common.option_generic_core": {}
+                }
+              ]
+            }
+          },
+          {
+            "render_distance_slider@settings_common.option_slider": {
+              "ignored": "$is_pregame",
+              "$option_label": "#render_distance_slider_label",
+              "$slider_name": "render_distance",
+              "$slider_value_binding_name": "#render_distance",
+              "$slider_tts_text_value": "#render_distance_text_value",
+              "$slider_steps_binding_name": "#render_distance_steps",
+              "$label_bindings": [
+                {
+                  "binding_name": "$option_label"
+                }
+              ],
+              "controls": [
+                {
+                  "render_distance_warning@general_section.render_distance_warning": {}
+                },
+                {
+                  "option_generic_core@settings_common.option_generic_core": {}
+                }
+              ],
+              "bindings": [
+                {
+                  "binding_name": "#show_render_distance",
+                  "binding_name_override": "#visible"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

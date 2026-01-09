@@ -1,0 +1,41 @@
+{
+  "label": {
+    "type": "label",
+    "text": "#text",
+    "property_bag": {
+      "#string": "abcdef:/:ghijklmn",
+      "#length": 0,
+      "#search": 0,
+      "#separator": ":/:"
+    },
+    "bindings": [
+      {
+        "binding_condition": "always",
+        "binding_type": "view",
+        "source_property_name": "(#length + 1 * (not ((('%.' + #length + 's') * #string) = #string)))",
+        "target_property_name": "#length"
+      },
+      {
+        "binding_condition": "always",
+        "binding_type": "view",
+        "source_property_name": "(#search + 1 * (#search < #length and (('%.'+#search+'s') * #string = ('%.'+#search+'s') * #string - #separator) ))",
+        "target_property_name": "#search"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "((('%.'+#search+'s') * #string) - #separator)",
+        "target_property_name": "#value1"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(#string - ( ('%.'+#search+'s') * #string))",
+        "target_property_name": "#value2"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "('§avalue1:' + #value1 + '§r/' +'§bvalue2:' + #value2)",
+        "target_property_name": "#text"
+      }
+    ]
+  }
+}

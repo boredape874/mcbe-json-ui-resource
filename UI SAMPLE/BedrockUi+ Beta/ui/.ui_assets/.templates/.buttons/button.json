@@ -1,0 +1,256 @@
+{
+  "namespace": "uvi_buttons",
+  "icon_button@common_buttons.light_content_button": {
+    "$button_content": "uvi_buttons.icon_base",
+    "$focus_border_size": [
+      0,
+      0
+    ],
+    "$pressed_button_texture": "textures/ui/Black",
+    "$hover_button_texture": "textures/ui/Black",
+    "$default_button_texture": "textures/ui/Black"
+  },
+  "red_content_button@common_buttons.light_content_button": {
+    "$pressed_button_texture": "textures/ui/button_red_pressed",
+    "$hover_button_texture": "textures/ui/button_borderless_lighthover",
+    "$default_button_texture": "textures/ui/button_red"
+  },
+  "light_content_hud_button": {
+    "controls": [
+      {
+        "tg@common_buttons.light_content_button": {}
+      }
+    ]
+  },
+  "light_glyph_button@common_buttons.light_glyph_button": {
+    "$button_content": "uvi_buttons.glyph_icon"
+  },
+  "glyph_icon": {
+    "type": "image",
+    "texture": "$icon",
+    "$icon|defaut": "",
+    "controls": [
+      {
+        "hovertext@common.ct_hover": {
+          "ignored": "(not $use_hover_text)",
+          "$use_hover_text|default": false,
+          "anchor_from": "$hvach",
+          "anchor_to": "$hvach",
+          "$hvach|default": "top_left"
+        }
+      }
+    ]
+  },
+  "icon_base": {
+    "type": "panel",
+    "controls": [
+      {
+        "image_stroke1@common.img_stroke": {
+          "offset": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "image_stroke2@common.img_stroke": {
+          "offset": [
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "image_stroke3@common.img_stroke": {
+          "offset": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "image_strokeaa@common.img_stroke": {
+          "offset": [
+            1,
+            -1
+          ]
+        }
+      },
+      {
+        "image_stroke4@common.img_stroke": {
+          "offset": [
+            0,
+            -1
+          ]
+        }
+      },
+      {
+        "image_stroke5@common.img_stroke": {
+          "offset": [
+            -1,
+            -1
+          ]
+        }
+      },
+      {
+        "image_stroke6@common.img_stroke": {
+          "offset": [
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "image_stroke7@common.img_stroke": {
+          "offset": [
+            -1,
+            1
+          ]
+        }
+      },
+      {
+        "image_strokhobere1@common.hv_ic": {
+          "offset": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "image_strokehsh2@common.hv_ic": {
+          "offset": [
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "image_strokwbe3@common.hv_ic": {
+          "offset": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "image_sthvrokeaa@common.hv_ic": {
+          "offset": [
+            1,
+            -1
+          ]
+        }
+      },
+      {
+        "image_sthvroke4@common.hv_ic": {
+          "offset": [
+            0,
+            -1
+          ]
+        }
+      },
+      {
+        "image_srtroke5@common.hv_ic": {
+          "offset": [
+            -1,
+            -1
+          ]
+        }
+      },
+      {
+        "image_hstroke6@common.hv_ic": {
+          "offset": [
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "image_stro1ke7@common.hv_ic": {
+          "offset": [
+            -1,
+            1
+          ]
+        }
+      },
+      {
+        "image_panel@t.i": {
+          "texture": "$icon",
+          "$icon|default": "textures/ui/arrow",
+          "layer": 12
+        }
+      },
+      {
+        "image_hover@t.i": {
+          "texture": "$icon",
+          "$icon|default": "textures/ui/arrow",
+          "visible": "($hover_state or $pressed_state)",
+          "color": "$hover_color_image",
+          "layer": 13
+        }
+      },
+      {
+        "label@t.l": {
+          "text": "$button_text",
+          "$button_text|default": "",
+          "$text_offset|default": [
+            0,
+            12
+          ],
+          "color": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "font_type": "$font",
+          "offset": "$text_offset",
+          "layer": 14
+        }
+      }
+    ],
+    "$hover_color_image|default": [
+      0.0,
+      0.9,
+      0.0
+    ]
+  },
+  "hovertext_content_button@common_buttons.light_content_button": {
+    "size": [
+      16,
+      16
+    ],
+    "$button_pressed_offset": [
+      0,
+      0
+    ],
+    "$button_content": "uvi_buttons.hover_icon",
+    "$border_visible": false,
+    "$default_state_border_visible": false,
+    "$hover_state_border_visible": false,
+    "$pressed_state_border_visible": false,
+    "$locked_state_border_visible": false,
+    "sound_volume": 0.0,
+    "$default_button_texture": "textures/ui/null",
+    "$hover_button_texture": "textures/ui/null",
+    "$pressed_button_texture": "textures/ui/null",
+    "$pressed_button_name": "($name+'_button_hover')",
+    "prevent_touch_input": true
+  },
+  "hover_icon": {
+    "type": "image",
+    "texture": "$icon",
+    "$icon|default": "",
+    "controls": [
+      {
+        "hover@common.ct_hover": {
+          "$hvofs": [
+            9,
+            9
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left"
+        }
+      }
+    ],
+    "size": "$icon_size"
+  }
+}

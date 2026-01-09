@@ -1,0 +1,135 @@
+{
+  "smoker_screen": {
+    "variables": [
+      {
+        "requires": "$desktop_screen",
+        "$screen_content": "smoker.smoker_panel",
+        "$screen_bg_content": "common.screen_background",
+        "$gamepad_cursor": true,
+        "$screen_background_alpha": 0.4
+      },
+      {
+        "requires": "$pocket_screen",
+        "$screen_content": "furnace_pocket.furnace_panel",
+        "$gamepad_cursor": false
+      }
+    ]
+  },
+  "smoker_panel": {
+    "type": "panel",
+    "controls": [
+      {
+        "container_gamepad_helpers@common.container_gamepad_helpers": {}
+      },
+      {
+        "flying_item_renderer@common.flying_item_renderer": {
+          "layer": 11
+        }
+      },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {}
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {}
+      },
+      {
+        "root_panel@common.root_panel": {
+          "layer": 1,
+          "controls": [
+            {
+              "common_panel@common.common_panel": {
+                "$show_close_button": false,
+                "$dialog_background": "smoker.bg_texture"
+              }
+            },
+            {
+              "furnace_screen_inventory": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  {
+                    "smoker_panel_top_half@smoker.smoker_panel_top_half": {}
+                  },
+                  {
+                    "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {}
+                  },
+                  {
+                    "hotbar_grid@common.hotbar_grid_template": {}
+                  },
+                  {
+                    "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {}
+                  }
+                ]
+              }
+            },
+            {
+              "inventory_selected_icon_button@common.inventory_selected_icon_button": {}
+            },
+            {
+              "gamepad_cursor@common.gamepad_cursor_button": {}
+            }
+          ]
+        }
+      },
+      {
+        "close@common.close_button_pl": {
+          "offset": [
+            99,
+            -74
+          ]
+        }
+      }
+    ]
+  },
+  "bg_texture": {
+    "type": "image",
+    "texture": "textures/ui/.texture_assets/container/smoker"
+  },
+  "smoker_panel_top_half": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "50% - 12px"
+    ],
+    "offset": [
+      0,
+      7
+    ],
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "controls": [
+      {
+        "smoker_label@smoker_label": {}
+      },
+      {
+        "input@furnace.furnace_input_panel": {}
+      },
+      {
+        "furnace_arrow_empty_image@furnace.furnace_arrow_empty_image": {
+          "anchor_to": "center",
+          "anchor_from": "center"
+        }
+      },
+      {
+        "furnace_arrow_full_image@furnace.furnace_arrow_full_image": {
+          "anchor_to": "center",
+          "anchor_from": "center"
+        }
+      },
+      {
+        "output@furnace.furnace_output_panel": {}
+      }
+    ]
+  },
+  "smoker_label": {
+    "type": "label",
+    "offset": [
+      0,
+      -3
+    ],
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "text": "ui.smoker.label",
+    "layer": 2
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "namespace": "menu_button",
+  "menu_button_group@common_toggles.light_text_toggle": {
+    "size": [
+      40,
+      20
+    ],
+    "$toggle_name": "menu_button_toggle",
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "$visible_when",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "$toggle_group_default_selected": 0,
+    "$radio_toggle_group": true
+  },
+  "menu_button_close@menu_buttton.menu_button_group": {
+    "$button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "button.menu_ok",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_ok",
+        "to_button_id": "button.menu_ok",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_cancel",
+        "to_button_id": "button.menu_ok",
+        "mapping_type": "global"
+      },
+      {
+        "from_button_id": "button.menu_exit",
+        "to_button_id": "button.menu_ok",
+        "mapping_type": "global"
+      }
+    ],
+    "$toggle_view_binding_name": "hud_menu_close",
+    "$visible_when": "hud_menu",
+    "$toggle_default_state": true,
+    "$toggle_group_forced_index": 0,
+    "$button_text": "Menu"
+  },
+  "menu_button_open@menu_button.menu_button_group": {
+    "$toggle_view_binding_name": "hud_menu",
+    "$visible_when": "hud_menu_close",
+    "$toggle_group_forced_index": 1,
+    "$button_text": "Menu"
+  }
+}

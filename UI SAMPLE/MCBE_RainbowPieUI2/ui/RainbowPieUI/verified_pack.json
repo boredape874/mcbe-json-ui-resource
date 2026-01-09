@@ -1,0 +1,53 @@
+// VERSION: 2.11.10550.1 (v1.21.113)
+{
+  "namespace": "rainbowpieui_verified_pack",
+
+  "verified_pack_list@rainbowpieui_manifest_validation.verified_pack_list_panel": {
+    "$rainbowpie_localui_packverifiy_item": [
+      {
+        "rainbowpie@rainbowpieui_manifest_validation.verified_pack_item": {
+          "$rainbowpie_localui_packverifiy_packuuid": "$mintui_pack_uuid",
+          "$rainbowpie_localui_packverifiy_packname": "Rainbow Pie UI",
+          "$rainbowpie_localui_packverifiy_packauther": "Sunny Pokie"
+        }
+      },
+      {
+        "old_rainbowpie@rainbowpieui_manifest_validation.verified_pack_item": {
+          "$rainbowpie_localui_packverifiy_packuuid": "2a6c2264-0401-4cd8-aad8-824fa7672084",
+          "$rainbowpie_localui_packverifiy_packname": "Rainbow Pie UI (Old)",
+          "$rainbowpie_localui_packverifiy_packauther": "MintCoolMC"
+        }
+      },
+      {
+        "dabuui@rainbowpieui_manifest_validation.verified_pack_item": {
+          "$rainbowpie_localui_packverifiy_packuuid": "4d24c49f-6893-408d-88d7-99b8cea7dce3",
+          "$rainbowpie_localui_packverifiy_packname": "护眼大补丸",
+          "$rainbowpie_localui_packverifiy_packauther": "黑山大叔 橘猫sama"
+        }
+      }
+    ]
+  },
+
+  "verified_pack_description@rainbowpieui_manifest_validation.verified_pack_description_panel": {
+    "controls": [
+      {
+        "rainbowpie@rainbowpieui_manifest_validation.verified_pack_description_item": {
+          "$rainbowpie_localui_packverifiy_packuuid": "$mintui_pack_uuid",
+          "$rainbowpie_localui_packverifiy_packdesc": "Rainbow Pie UI\nAuthor: §bMintraspberry Cool §r(Aka. §dSunny Pokie§r)\nWebsite: §ehttps://mintraspberry.cool/rainbowpieui§r\nGitHub: §ehttps://github.com/MintCoolMC/MCBE_RainbowPieUI2§r\nSupport this project: §ehttps://mintraspberry.cool/donate§r"
+        }
+      },
+      {
+        "old_rainbowpie@rainbowpieui_manifest_validation.verified_pack_description_item": {
+          "$rainbowpie_localui_packverifiy_packuuid": "2a6c2264-0401-4cd8-aad8-824fa7672084",
+          "$rainbowpie_localui_packverifiy_packdesc": "Rainbow Pie UI By Mintraspberry Cool\n§cDO NOT USE WITH NEW PACK!!!§r\nWebsite: §ehttps://mintraspberry.cool/rainbowpieui"
+        }
+      },
+      {
+        "dabuui@rainbowpieui_manifest_validation.verified_pack_description_item": {
+          "$rainbowpie_localui_packverifiy_packuuid": "4d24c49f-6893-408d-88d7-99b8cea7dce3",
+          "$rainbowpie_localui_packverifiy_packdesc": "§b护眼大补丸§r\nB站作者@黑山大叔 @橘猫sama\n§7(此资源包与Rainbow Pie UI互相兼容)§r\n§7(This resource pack is compatible with Rainbow Pie ​​UI)§r"
+        }
+      }
+    ]
+  }
+}
